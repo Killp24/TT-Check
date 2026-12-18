@@ -728,8 +728,8 @@ function alignPasteTimes(matches, fixtures, opts) {
   return { off: pick.off, hits: pick.hits, date: pick.date, unique: tiedOff.length === 1 };
 }
 
-// Favorite record over the recent window, for a display flag only. It does not move the win chance.
-// sign 1 is playing above Elo, sign -1 is playing below. Ban-list players keep their own flag.
+// Favorite record over the recent month. sign 1 is playing above Elo, sign -1 below.
+// Ban-list players keep their own flag. When clear, monthMarkShift feeds the win chance.
 function dataMark(s, onBan) {
   if (onBan || !s) return null;
   const n = s.moN || 0;
@@ -739,6 +739,24 @@ function dataMark(s, onBan) {
   if (rate <= -0.2) return { sign: -1, n, w: s.moW, diff, rate };
   if (rate >= 0.2) return { sign: 1, n, w: s.moW, diff, rate };
   return null;
+}
+
+// Logit shift for Est when a player is clearly above or below Elo as favorite this month.
+function monthMarkShift(s, onBan, prior) {
+  const m = dataMark(s, onBan);
+  if (!m) return null;
+  const shift = shrunkShift(m.n, m.w, s.moE, prior == null ? 80 : prior);
+  if (Math.abs(shift) < 0.02) return null;
+  return { shift, sign: m.sign, n: m.n, w: m.w, diff: m.diff, rate: m.rate };
+}
+
+// How much recent form moves Est. Walk-forward form mode uses any |shift| ≥ 0.03.
+// When that gate is off, clear hot/cold (|diff| ≥ 1.5 and |shift| ≥ 0.02) still prices in.
+function pricedFormShift(diff, shift, formMode) {
+  if (shift == null || shift !== shift || diff == null || diff !== diff) return 0;
+  if (formMode && formMode !== "off") return Math.abs(shift) >= 0.03 ? shift : 0;
+  if (Math.abs(diff) >= 1.5 && Math.abs(shift) >= 0.02) return shift;
+  return 0;
 }
 
 // How old the official results list is. Past 40 minutes, the last match may not be in it yet.
@@ -930,7 +948,7 @@ function goSide(p, ev) {
 // Hot recent form against cold recent form.
 // diff is wins minus Elo. shift is the shrunk recent-form move.
 // Hot is at least 1.5 wins above Elo with a shift of 0.02. Cold is the mirror.
-// Returns "A" or "B" for the hot player. Display only. It does not move the win chance.
+// Used for Legendary / Worry tags. Clear form also moves Est via pricedFormShift.
 function formTemper(diff, shift) {
   if (diff == null || shift == null || diff !== diff || shift !== shift) return "";
   if (Math.abs(diff) < 1.5 || Math.abs(shift) < 0.02) return "";

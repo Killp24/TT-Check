@@ -6,7 +6,7 @@ const vm = require("node:vm");
 const ctx = { Date, Math, Number };
 vm.runInNewContext(readFileSync(__dirname + "/settle.js", "utf8"), ctx);
 
-const { parlayTicketStatus, parlayPayoutOdds, decisionSnapshot, settleParlayLegs, shrunkShift, fitWinCurve, applyWinCurve, recentShift, chooseNudge, bestBlendWeight, logitBlend, fitSessionShifts, sessionBin, bothPrices, pricePairMatch, pairPlusOdds, betOnFlaggedPlus, roiOf, setsFromScore, recentShape, formEdgeSide, recentStatRows, recentLead, fieldShape, fieldSide, fieldStat, favoriteShape, favoriteSide, favoriteStat, sessionStat, bookKey, upsertBookPrice, latestByBook, trimBookList, bestBookSide, matchPlayerName, parseBookPaste, alignPasteTimes, pickFixture, dataMark, resultsAge, activePlayerFlag, prunePlayerFlags, flagLeft, localDayKey, betsOnDay, betBackupText, parseBetBackup, bookFadesRating, coldSlates, eloMove, blendShifts, worryPlayer, goSide, legendarySide, legendaryGold, legendaryHigh, unionMeetings, seriesLead, seriesLeadGate, lastSweep, rematchFlag, careerH2hShift } = ctx;
+const { parlayTicketStatus, parlayPayoutOdds, decisionSnapshot, settleParlayLegs, shrunkShift, fitWinCurve, applyWinCurve, recentShift, chooseNudge, bestBlendWeight, logitBlend, fitSessionShifts, sessionBin, bothPrices, pricePairMatch, pairPlusOdds, betOnFlaggedPlus, roiOf, setsFromScore, recentShape, formEdgeSide, recentStatRows, recentLead, fieldShape, fieldSide, fieldStat, favoriteShape, favoriteSide, favoriteStat, sessionStat, bookKey, upsertBookPrice, latestByBook, trimBookList, bestBookSide, matchPlayerName, parseBookPaste, alignPasteTimes, pickFixture, dataMark, monthMarkShift, pricedFormShift, resultsAge, activePlayerFlag, prunePlayerFlags, flagLeft, localDayKey, betsOnDay, betBackupText, parseBetBackup, bookFadesRating, coldSlates, eloMove, blendShifts, worryPlayer, goSide, legendarySide, legendaryGold, legendaryHigh, unionMeetings, seriesLead, seriesLeadGate, lastSweep, rematchFlag, careerH2hShift } = ctx;
 
 test("a lost leg settles the ticket and leaves the other legs alone", () => {
   const bet = {
@@ -561,6 +561,29 @@ test("a month of favorite results flags playing above or below Elo, and skips th
   assert.equal(dataMark({ moN: 10, moW: 3, moE: 7.4 }, true), null);
   assert.equal(dataMark({ moN: 7, moW: 1, moE: 5 }, false), null);
   assert.equal(dataMark({ moN: 10, moW: 6, moE: 5.5 }, false), null);
+});
+
+test("clear month marks produce a priced shift, and thin or ban-list marks do not", () => {
+  const down = monthMarkShift({ moN: 10, moW: 3, moE: 7.4 }, false);
+  assert.ok(down);
+  assert.equal(down.sign, -1);
+  assert.ok(down.shift < -0.02);
+  const up = monthMarkShift({ moN: 12, moW: 10, moE: 6.2 }, false);
+  assert.ok(up);
+  assert.equal(up.sign, 1);
+  assert.ok(up.shift > 0.02);
+  assert.equal(monthMarkShift({ moN: 10, moW: 3, moE: 7.4 }, true), null);
+  assert.equal(monthMarkShift({ moN: 10, moW: 6, moE: 5.5 }, false), null);
+});
+
+test("priced form uses clear hot or cold when the form mode gate is off", () => {
+  assert.ok(pricedFormShift(2.1, 0.08, "off") > 0);
+  assert.ok(pricedFormShift(-2.1, -0.08, "off") < 0);
+  assert.equal(pricedFormShift(0.8, 0.08, "off"), 0);
+  assert.equal(pricedFormShift(2.1, 0.01, "off"), 0);
+  assert.ok(pricedFormShift(0.8, 0.04, "plain") > 0);
+  assert.equal(pricedFormShift(0.8, 0.02, "plain"), 0);
+  assert.equal(pricedFormShift(null, 0.1, "off"), 0);
 });
 
 test("a short paste keeps the sportsbook clock from the last full list", () => {
