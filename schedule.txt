@@ -1,292 +1,937 @@
 # Match schedule from tt-series.com, Polish time (updated automatically)
 # date | time | tournament | player 1 | player 2 | result
-2026-11-05 | 05:00 | morning tournament HSC – TT Elite Series | David Petr | Kuzmicz Jakub | 2:3
-2026-11-05 | 05:00 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Vincenec Oliver | 3:1
-2026-11-05 | 05:00 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Klocek Kamil | 3:0
-2026-11-05 | 05:10 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Tkaczyk Henryk | 3:2
-2026-11-05 | 05:25 | morning tournament HSC – TT Elite Series | Michna Dawid | Kolodziej Krystian | 1:3
-2026-11-05 | 05:25 | morning tournament OSP – TT Elite Series | Kurek Pawel | Baron Mariusz | 0:3
-2026-11-05 | 05:25 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Iwasyszyn Wojciech | 0:3
-2026-11-05 | 05:35 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Lebek Marian | 2:3
-2026-11-05 | 05:40 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Poliniewicz Grzegorz | 3:1
-2026-11-05 | 05:45 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Braun Josef | 1:3
-2026-11-05 | 05:50 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Pruszkowski Jakub | 1:3
-2026-11-05 | 05:50 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Krcil Frantisek | 0:3
-2026-11-05 | 05:55 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Kapik Krzysztof | 3:1
-2026-11-05 | 06:00 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Idaczyk Rafal | 3:0
-2026-11-05 | 06:10 | morning tournament HSC – TT Elite Series | David Petr | Michna Dawid | 3:2
-2026-11-05 | 06:10 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Kurek Pawel | 3:1
-2026-11-05 | 06:10 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Wisniewski Bartlomiej | 2:3
-2026-11-05 | 06:15 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Olbrycht Michal | 3:1
-2026-11-05 | 06:25 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Wiciok Piotr | 1:3
-2026-11-05 | 06:30 | morning tournament HSC – TT Elite Series | Braun Josef | Kuzmicz Jakub | 0:3
-2026-11-05 | 06:30 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Staszczyk Konrad | 0:3
-2026-11-05 | 06:30 | morning tournament OSP – TT Elite Series | Pruszkowski Jakub | Vincenec Oliver | 1:3
-2026-11-05 | 06:30 | morning tournament OSP2 (WB) – TT Elite Series | Krcil Frantisek | Klocek Kamil | 3:1
-2026-11-05 | 06:50 | morning tournament Blachownia – TT Elite Series | Idaczyk Rafal | Tkaczyk Henryk | 3:2
-2026-11-05 | 06:50 | morning tournament HSC2 – TT Elite Series | Olbrycht Michal | Poliniewicz Grzegorz | 1:3
-2026-11-05 | 06:55 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Kolodziej Krystian | 3:1
-2026-11-05 | 06:55 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Baron Mariusz | 3:2
-2026-11-05 | 06:55 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Iwasyszyn Wojciech | 3:1
-2026-11-05 | 07:05 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Kapik Krzysztof | 3:0
-2026-11-05 | 07:10 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Lebek Marian | 3:1
-2026-11-05 | 07:15 | morning tournament HSC – TT Elite Series | Michna Dawid | Kuzmicz Jakub | 3:2
-2026-11-05 | 07:15 | morning tournament OSP – TT Elite Series | Kurek Pawel | Vincenec Oliver | 3:0
-2026-11-05 | 07:15 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Klocek Kamil | 3:1
-2026-11-05 | 07:25 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Poliniewicz Grzegorz | 2:3
-2026-11-05 | 07:30 | morning tournament poczesna | Oracz Lukasz | Nowak Jakub | 3:0
-2026-11-05 | 07:35 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Tkaczyk Henryk | 3:1
-2026-11-05 | 07:40 | morning tournament HSC – TT Elite Series | David Petr | Wiecek Adrian | 3:0
-2026-11-05 | 07:40 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Mitas Jacek | 1:3
-2026-11-05 | 07:40 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Sokolowski Oliwier | 3:2
-2026-11-05 | 07:40 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Sulkowski Karol | 3:1
-2026-11-05 | 07:55 | morning tournament poczesna | Schaniel Krzysztof | Slosarczyk Pawel | 1:3
-2026-11-05 | 08:00 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Krolak Arkadiusz | 3:1
-2026-11-05 | 08:00 | morning tournament HSC2 – TT Elite Series | Olbrycht Michal | Kapik Krzysztof | 3:1
-2026-11-05 | 08:05 | morning tournament HSC – TT Elite Series | Braun Josef | Kolodziej Krystian | 3:2
-2026-11-05 | 08:05 | morning tournament OSP – TT Elite Series | Pruszkowski Jakub | Baron Mariusz | 1:3
-2026-11-05 | 08:05 | morning tournament OSP2 (WB) – TT Elite Series | Krcil Frantisek | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 08:20 | morning tournament poczesna | Glanowski Waldemar | Jadach Oskar | 3:0
-2026-11-05 | 08:25 | morning tournament Blachownia – TT Elite Series | Idaczyk Rafal | Lebek Marian | 0:3
-2026-11-05 | 08:25 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Mitas Jacek | 3:2
-2026-11-05 | 08:30 | morning tournament HSC – TT Elite Series | Michna Dawid | Wiecek Adrian | 1:3
-2026-11-05 | 08:30 | morning tournament OSP – TT Elite Series | Kurek Pawel | Sokolowski Oliwier | 3:1
-2026-11-05 | 08:30 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Sulkowski Karol | 3:2
-2026-11-05 | 08:45 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Krolak Arkadiusz | 1:3
-2026-11-05 | 08:45 | morning tournament poczesna | Oracz Lukasz | Schaniel Krzysztof | 2:3
-2026-11-05 | 08:50 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Olbrycht Michal | 2:3
-2026-11-05 | 08:55 | morning tournament HSC – TT Elite Series | David Petr | Braun Josef | 3:1
-2026-11-05 | 08:55 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Pruszkowski Jakub | 3:2
-2026-11-05 | 08:55 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Krcil Frantisek | 3:0
-2026-11-05 | 09:10 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Idaczyk Rafal | 1:3
-2026-11-05 | 09:10 | morning tournament poczesna | Jadach Oskar | Nowak Jakub | 3:2
-2026-11-05 | 09:15 | morning tournament HSC2 – TT Elite Series | Kapik Krzysztof | Poliniewicz Grzegorz | 3:2
-2026-11-05 | 09:20 | morning tournament HSC – TT Elite Series | Kolodziej Krystian | Kuzmicz Jakub | 2:3
-2026-11-05 | 09:20 | morning tournament OSP – TT Elite Series | Baron Mariusz | Vincenec Oliver | 3:1
-2026-11-05 | 09:20 | morning tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Klocek Kamil | 1:3
-2026-11-05 | 09:30 | morning tournament poczesna | Glanowski Waldemar | Slosarczyk Pawel | 2:3
-2026-11-05 | 09:35 | morning tournament Blachownia – TT Elite Series | Lebek Marian | Tkaczyk Henryk | 2:3
-2026-11-05 | 09:40 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Olbrycht Michal | 1:3
-2026-11-05 | 09:40 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Krcil Frantisek | 1:3
-2026-11-05 | 09:45 | morning tournament HSC – TT Elite Series | Michna Dawid | Braun Josef | 3:0
-2026-11-05 | 09:45 | morning tournament OSP – TT Elite Series | Kurek Pawel | Pruszkowski Jakub | 3:0
-2026-11-05 | 09:55 | morning tournament poczesna | Schaniel Krzysztof | Nowak Jakub | 3:0
-2026-11-05 | 10:00 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Idaczyk Rafal | 3:1
-2026-11-05 | 10:05 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Kuzmicz Jakub | 1:3
-2026-11-05 | 10:05 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Poliniewicz Grzegorz | 0:3
-2026-11-05 | 10:10 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Vincenec Oliver | 3:1
-2026-11-05 | 10:10 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Klocek Kamil | 3:2
-2026-11-05 | 10:20 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Tkaczyk Henryk | 0:3
-2026-11-05 | 10:20 | morning tournament poczesna | Oracz Lukasz | Glanowski Waldemar | 3:1
-2026-11-05 | 10:30 | morning tournament HSC – TT Elite Series | David Petr | Kolodziej Krystian | 3:0
-2026-11-05 | 10:30 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kapik Krzysztof | 3:0
-2026-11-05 | 10:35 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Baron Mariusz | 0:3
-2026-11-05 | 10:35 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 10:45 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Lebek Marian | 3:0
-2026-11-05 | 10:45 | morning tournament poczesna | Jadach Oskar | Slosarczyk Pawel | 3:1
-2026-11-05 | 11:00 | afternoon tournament HSC – TT Elite Series | Braun Josef | Wiecek Adrian | 0:3
-2026-11-05 | 11:00 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Czerwinski Bartosz | 3:1
-2026-11-05 | 11:00 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Vincenec Oliver | 3:1
-2026-11-05 | 11:00 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Krcil Frantisek | 3:2
-2026-11-05 | 11:05 | morning tournament poczesna | Schaniel Krzysztof | Glanowski Waldemar | 3:1
-2026-11-05 | 11:20 | afternoon tournament HSC – TT Elite Series | David Petr | Michna Dawid | 2:3
-2026-11-05 | 11:20 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Mitas Jacek | 1:3
-2026-11-05 | 11:25 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Baron Mariusz | 1:3
-2026-11-05 | 11:25 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Stapor Rafal | 0:3
-2026-11-05 | 11:30 | morning tournament poczesna | Oracz Lukasz | Jadach Oskar | 1:3
-2026-11-05 | 11:40 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Kolodziej Krystian | 1:3
-2026-11-05 | 11:45 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Kapik Krzysztof | 3:1
-2026-11-05 | 11:50 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Sikon Mateusz | 1:3
-2026-11-05 | 11:50 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Sulkowski Bartek | 0:3
-2026-11-05 | 11:55 | morning tournament poczesna | Slosarczyk Pawel | Nowak Jakub | 2:3
-2026-11-05 | 12:00 | afternoon tournament HSC – TT Elite Series | Braun Josef | David Petr | 3:1
-2026-11-05 | 12:05 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Jendrzejewski Patryk | 1:3
-2026-11-05 | 12:10 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Kurek Pawel | 0:3
-2026-11-05 | 12:10 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 12:20 | morning tournament poczesna | Schaniel Krzysztof | Jadach Oskar | 0:3
-2026-11-05 | 12:25 | afternoon tournament HSC – TT Elite Series | Kolodziej Krystian | Wiecek Adrian | 2:3
-2026-11-05 | 12:30 | afternoon tournament HSC2 – TT Elite Series | Kapik Krzysztof | Czerwinski Bartosz | 3:0
-2026-11-05 | 12:35 | afternoon tournament OSP – TT Elite Series | Sikon Mateusz | Vincenec Oliver | 2:3
-2026-11-05 | 12:35 | afternoon tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Krcil Frantisek | 3:0
-2026-11-05 | 12:40 | morning tournament poczesna | Glanowski Waldemar | Nowak Jakub | 2:3
-2026-11-05 | 12:50 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Michna Dawid | 1:3
-2026-11-05 | 12:55 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Mitas Jacek | 1:3
-2026-11-05 | 13:00 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Baron Mariusz | 2:3
-2026-11-05 | 13:00 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Stapor Rafal | 3:1
-2026-11-05 | 13:05 | morning tournament poczesna | Oracz Lukasz | Slosarczyk Pawel | 3:2
-2026-11-05 | 13:15 | afternoon tournament HSC – TT Elite Series | David Petr | Wiecek Adrian | 3:1
-2026-11-05 | 13:20 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Czerwinski Bartosz | 3:2
-2026-11-05 | 13:25 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Vincenec Oliver | 1:3
-2026-11-05 | 13:25 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Krcil Frantisek | 1:3
-2026-11-05 | 13:30 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Nowak Jakub | 0:3
-2026-11-05 | 13:40 | afternoon tournament HSC – TT Elite Series | Braun Josef | Wloczko Krzysztof | 3:2
-2026-11-05 | 13:45 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Kuzmicz Jakub | 0:3
-2026-11-05 | 13:50 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Sokolowski Oliwier | 1:3
-2026-11-05 | 13:50 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Minda Michal | 1:3
-2026-11-05 | 13:55 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Slosarczyk Pawel | 0:3
-2026-11-05 | 14:05 | afternoon tournament HSC – TT Elite Series | Kolodziej Krystian | Michna Dawid | 1:3
-2026-11-05 | 14:10 | afternoon tournament HSC2 – TT Elite Series | Kapik Krzysztof | Mitas Jacek | 0:3
-2026-11-05 | 14:15 | afternoon tournament OSP – TT Elite Series | Sikon Mateusz | Baron Mariusz | 0:3
-2026-11-05 | 14:15 | afternoon tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Stapor Rafal | 2:3
-2026-11-05 | 14:20 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Oracz Lukasz | 3:1
-2026-11-05 | 14:30 | afternoon tournament HSC – TT Elite Series | David Petr | Wloczko Krzysztof | 3:1
-2026-11-05 | 14:35 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kuzmicz Jakub | 3:2
-2026-11-05 | 14:40 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Sokolowski Oliwier | 3:1
-2026-11-05 | 14:40 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Minda Michal | 3:2
-2026-11-05 | 14:45 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Schaniel Krzysztof | 3:2
-2026-11-05 | 14:55 | afternoon tournament HSC – TT Elite Series | Braun Josef | Kolodziej Krystian | 3:2
-2026-11-05 | 15:00 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Kapik Krzysztof | 2:3
-2026-11-05 | 15:05 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Sikon Mateusz | 3:0
-2026-11-05 | 15:05 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Sulkowski Bartek | 1:3
-2026-11-05 | 15:10 | afternoon tournament Poczesna – TT Elite Series | Oracz Lukasz | Nowak Jakub | 3:2
-2026-11-05 | 15:20 | afternoon tournament HSC – TT Elite Series | Michna Dawid | Wiecek Adrian | 3:1
-2026-11-05 | 15:25 | afternoon tournament HSC2 – TT Elite Series | Mitas Jacek | Czerwinski Bartosz | 3:2
-2026-11-05 | 15:30 | afternoon tournament OSP – TT Elite Series | Baron Mariusz | Vincenec Oliver | 2:3
-2026-11-05 | 15:30 | afternoon tournament OSP2 (WB) – TT Elite Series | Stapor Rafal | Krcil Frantisek | 2:3
-2026-11-05 | 15:30 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Slosarczyk Pawel | 2:3
-2026-11-05 | 15:45 | afternoon tournament HSC – TT Elite Series | David Petr | Kolodziej Krystian | 1:3
-2026-11-05 | 15:50 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kapik Krzysztof | 3:1
-2026-11-05 | 15:55 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Sikon Mateusz | 3:0
-2026-11-05 | 15:55 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Sulkowski Bartek | 3:1
-2026-11-05 | 15:55 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Nowak Jakub | 1:3
-2026-11-05 | 16:10 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Wiecek Adrian | 2:3
-2026-11-05 | 16:15 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Czerwinski Bartosz | 2:3
-2026-11-05 | 16:20 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Vincenec Oliver | 3:1
-2026-11-05 | 16:20 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Krcil Frantisek | 3:2
-2026-11-05 | 16:20 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Glanowski Waldemar | 3:0
-2026-11-05 | 16:35 | afternoon tournament HSC – TT Elite Series | Braun Josef | Michna Dawid | 0:3
-2026-11-05 | 16:35 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Mitas Jacek | 3:1
-2026-11-05 | 16:40 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Baron Mariusz | 3:0
-2026-11-05 | 16:40 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Stapor Rafal | 2:3
-2026-11-05 | 16:45 | afternoon tournament Poczesna – TT Elite Series | Oracz Lukasz | Slosarczyk Pawel | 3:0
-2026-11-05 | 17:00 | evening tournament HSC – TT Elite Series | Kolek Maciej | Solilo Dominik | 3:0
-2026-11-05 | 17:00 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Michalik Jerzy | 1:3
-2026-11-05 | 17:00 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Wnek Stanislaw | 3:1
-2026-11-05 | 17:05 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Glanowski Waldemar | 3:2
-2026-11-05 | 17:10 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Jurowicz Grzegorz | 3:0
-2026-11-05 | 17:25 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Mugowski Arkadiusz | 1:3
-2026-11-05 | 17:25 | evening tournament OSP – TT Elite Series | Fomin Andriej | Zmijewski Artur | 1:3
-2026-11-05 | 17:25 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Rolak Jaroslaw | 3:1
-2026-11-05 | 17:30 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Oracz Lukasz | 3:1
-2026-11-05 | 17:35 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Tkocz Marek | 0:3
-2026-11-05 | 17:45 | evening tournament HSC – TT Elite Series | Stapor Rafal | Zochniak Jakub | 1:3
-2026-11-05 | 17:50 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Zelezik Jacek | 3:2
-2026-11-05 | 17:50 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Lukaszewski Mikolaj | 2:3
-2026-11-05 | 17:55 | afternoon tournament Poczesna – TT Elite Series | Slosarczyk Pawel | Nowak Jakub | 3:0
-2026-11-05 | 18:00 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Skotniczny Rafal | 3:0
-2026-11-05 | 18:05 | evening tournament HSC – TT Elite Series | Kolek Maciej | Kukawka Milosz | 1:3
-2026-11-05 | 18:15 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Fomin Andriej | 1:3
-2026-11-05 | 18:15 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Kowalczyk Marcin | 1:3
-2026-11-05 | 18:20 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Oracz Lukasz | 0:3
-2026-11-05 | 18:25 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Urban Wojciech | 0:3
-2026-11-05 | 18:30 | evening tournament HSC – TT Elite Series | Zochniak Jakub | Solilo Dominik | 3:2
-2026-11-05 | 18:35 | evening tournament OSP – TT Elite Series | Zelezik Jacek | Michalik Jerzy | 2:3
-2026-11-05 | 18:35 | evening tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Wnek Stanislaw | 0:3
-2026-11-05 | 18:40 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Nowak Jakub | 3:0
-2026-11-05 | 18:50 | evening tournament Blachownia – TT Elite Series | Skotniczny Rafal | Jurowicz Grzegorz | 3:0
-2026-11-05 | 18:55 | evening tournament HSC – TT Elite Series | Stapor Rafal | Mugowski Arkadiusz | 3:0
-2026-11-05 | 18:55 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Zmijewski Artur | 3:1
-2026-11-05 | 18:55 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Rolak Jaroslaw | 3:1
-2026-11-05 | 19:05 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Slosarczyk Pawel | 0:3
-2026-11-05 | 19:10 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Tkocz Marek | 3:1
-2026-11-05 | 19:20 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Solilo Dominik | 2:3
-2026-11-05 | 19:20 | evening tournament OSP – TT Elite Series | Fomin Andriej | Michalik Jerzy | 3:2
-2026-11-05 | 19:20 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Wnek Stanislaw | 0:3
-2026-11-05 | 19:30 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Kubiak Artur | 2:3
-2026-11-05 | 19:35 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Jurowicz Grzegorz | 1:3
-2026-11-05 | 19:40 | evening tournament HSC – TT Elite Series | Kolek Maciej | Stapor Rafal | 3:2
-2026-11-05 | 19:45 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Nocun Zbigniew | 3:2
-2026-11-05 | 19:45 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Mrugala Bartlomiej | 1:3
-2026-11-05 | 19:55 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Bladziak Krzysztof | 3:0
-2026-11-05 | 20:00 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Adach Rafal | 0:3
-2026-11-05 | 20:05 | evening tournament HSC – TT Elite Series | Zochniak Jakub | Mugowski Arkadiusz | 1:3
-2026-11-05 | 20:10 | evening tournament OSP – TT Elite Series | Zelezik Jacek | Zmijewski Artur | 3:2
-2026-11-05 | 20:10 | evening tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Rolak Jaroslaw | 1:3
-2026-11-05 | 20:20 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Molenda Dariusz | 0:3
-2026-11-05 | 20:25 | evening tournament Blachownia – TT Elite Series | Skotniczny Rafal | Tkocz Marek | 0:3
-2026-11-05 | 20:30 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Stapor Rafal | 3:2
-2026-11-05 | 20:30 | evening tournament OSP – TT Elite Series | Fomin Andriej | Nocun Zbigniew | 0:3
-2026-11-05 | 20:30 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Mrugala Bartlomiej | 3:0
-2026-11-05 | 20:45 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Adach Rafal | 3:2
-2026-11-05 | 20:45 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Machelski Michal | 3:1
-2026-11-05 | 20:50 | evening tournament HSC – TT Elite Series | Kolek Maciej | Zochniak Jakub | 3:2
-2026-11-05 | 20:55 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Zelezik Jacek | 0:3
-2026-11-05 | 20:55 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Lukaszewski Mikolaj | 3:0
-2026-11-05 | 21:10 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Skotniczny Rafal | 3:2
-2026-11-05 | 21:10 | evening tournament Poczesna – TT Elite Series | Molenda Dariusz | Kubiak Artur | 3:0
-2026-11-05 | 21:15 | evening tournament HSC – TT Elite Series | Mugowski Arkadiusz | Solilo Dominik | 0:3
-2026-11-05 | 21:20 | evening tournament OSP – TT Elite Series | Zmijewski Artur | Michalik Jerzy | 3:1
-2026-11-05 | 21:20 | evening tournament OSP2 (WB) – TT Elite Series | Rolak Jaroslaw | Wnek Stanislaw | 3:0
-2026-11-05 | 21:30 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Bladziak Krzysztof | 3:0
-2026-11-05 | 21:35 | evening tournament Blachownia – TT Elite Series | Tkocz Marek | Jurowicz Grzegorz | 1:3
-2026-11-05 | 21:40 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Zochniak Jakub | 1:3
-2026-11-05 | 21:40 | evening tournament OSP – TT Elite Series | Fomin Andriej | Zelezik Jacek | 3:1
-2026-11-05 | 21:40 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Lukaszewski Mikolaj | 1:3
-2026-11-05 | 21:55 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Kubiak Artur | 3:2
-2026-11-05 | 22:00 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Skotniczny Rafal | 3:1
-2026-11-05 | 22:05 | evening tournament HSC – TT Elite Series | Stapor Rafal | Solilo Dominik | 1:3
-2026-11-05 | 22:05 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Michalik Jerzy | 1:3
-2026-11-05 | 22:05 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Wnek Stanislaw | 1:3
-2026-11-05 | 22:20 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Jurowicz Grzegorz | 0:3
-2026-11-05 | 22:20 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Staniczek Adam | 0:3
-2026-11-05 | 22:30 | evening tournament HSC – TT Elite Series | Kolek Maciej | Mugowski Arkadiusz | 1:3
-2026-11-05 | 22:30 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Zmijewski Artur | 2:3
-2026-11-05 | 22:30 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Rolak Jaroslaw | 2:3
-2026-11-05 | 22:45 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Tkocz Marek | 3:1
-2026-11-05 | 22:45 | evening tournament Poczesna – TT Elite Series | Molenda Dariusz | Bladziak Krzysztof | 3:0
-2026-11-05 | 23:00 | night tournament HSC – TT Elite Series | Rudomina Kamil | Kolek Maciej | 2:3
-2026-11-05 | 23:00 | night tournament OSP – TT Elite Series | Zelezik Jacek | Michalik Jerzy | 3:0
-2026-11-05 | 23:05 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Staniczek Adam | 1:3
-2026-11-05 | 23:05 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Rolak Jaroslaw | 3:2
-2026-11-05 | 23:10 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Jurowicz Grzegorz | 2:3
-2026-11-05 | 23:20 | night tournament OSP – TT Elite Series | Fomin Andriej | Zmijewski Artur | 2:3
-2026-11-05 | 23:25 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Kukawka Milosz | 0:3
-2026-11-05 | 23:30 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Molenda Dariusz | 0:3
-2026-11-05 | 23:30 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Mrugala Bartlomiej | 2:3
-2026-11-05 | 23:35 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Lebek Marian | 3:0
-2026-11-05 | 23:45 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Skorupa Jakub | 3:1
-2026-11-05 | 23:50 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Glanowski Jakub | 2:3
-2026-11-05 | 23:55 | evening tournament Poczesna – TT Elite Series | Bladziak Krzysztof | Kubiak Artur | 1:3
-2026-11-05 | 23:55 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Lukaszewski Mikolaj | 3:2
-2026-11-06 | 00:00 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Adamus Kacper | 3:0
-2026-11-06 | 00:10 | night tournament HSC – TT Elite Series | Kolek Maciej | Kukawka Milosz | 3:1
-2026-11-06 | 00:10 | night tournament OSP – TT Elite Series | Zelezik Jacek | Fomin Andriej | 1:3
-2026-11-06 | 00:15 | night tournament OSP2 (WB) – TT Elite Series | Rolak Jaroslaw | Mrugala Bartlomiej | 0:3
-2026-11-06 | 00:20 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Molenda Dariusz | 0:3
-2026-11-06 | 00:25 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Koczyba Mariusz | 1:3
-2026-11-06 | 00:35 | night tournament HSC – TT Elite Series | Glanowski Jakub | Kolek Maciej | 3:2
-2026-11-06 | 00:35 | night tournament OSP – TT Elite Series | Skorupa Jakub | Michalik Jerzy | 2:3
-2026-11-06 | 00:35 | night tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Rolak Jaroslaw | 3:2
-2026-11-06 | 00:40 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Kubiak Artur | 2:3
-2026-11-06 | 00:50 | night tournament Blachownia – TT Elite Series | Adamus Kacper | Jurowicz Grzegorz | 3:0
-2026-11-06 | 00:55 | night tournament HSC – TT Elite Series | Rudomina Kamil | Kukawka Milosz | 2:3
-2026-11-06 | 00:55 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Zmijewski Artur | 1:3
-2026-11-06 | 00:55 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Mrugala Bartlomiej | 2:3
-2026-11-06 | 01:05 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Bladziak Krzysztof | 0:3
-2026-11-06 | 01:10 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Lebek Marian | 1:3
-2026-11-06 | 01:20 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Kolek Maciej | 1:3
-2026-11-06 | 01:20 | night tournament OSP – TT Elite Series | Fomin Andriej | Michalik Jerzy | 3:2
-2026-11-06 | 01:20 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Rolak Jaroslaw | 3:0
-2026-11-06 | 01:35 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Jurowicz Grzegorz | 0:3
-2026-11-06 | 01:45 | night tournament HSC – TT Elite Series | Rudomina Kamil | Glanowski Jakub | 3:2
-2026-11-06 | 01:45 | night tournament OSP – TT Elite Series | Zelezik Jacek | Nocun Zbigniew | 3:1
-2026-11-06 | 01:45 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Lukaszewski Mikolaj | 3:1
-2026-11-06 | 02:00 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Tkocz Marek | 0:3
-2026-11-06 | 02:10 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Rudomina Kamil | 3:0
-2026-11-06 | 02:10 | night tournament OSP – TT Elite Series | Skorupa Jakub | Zmijewski Artur | 0:3
-2026-11-06 | 02:10 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Wnek Stanislaw | 3:1
-2026-11-06 | 02:25 | night tournament Blachownia – TT Elite Series | Adamus Kacper | Lebek Marian | 3:1
-2026-11-06 | 02:35 | night tournament HSC – TT Elite Series | Glanowski Jakub | Kukawka Milosz | 1:3
-2026-11-06 | 02:35 | night tournament OSP – TT Elite Series | Fomin Andriej | Nocun Zbigniew | 2:3
-2026-11-06 | 02:35 | night tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Mrugala Bartlomiej | 3:0
-2026-11-06 | 02:45 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Tkocz Marek | 1:3
-2026-11-06 | 03:00 | night tournament OSP – TT Elite Series | Zelezik Jacek | Skorupa Jakub | 1:3
-2026-11-06 | 03:10 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Adamus Kacper | 3:0
-2026-11-06 | 03:25 | night tournament OSP – TT Elite Series | Zmijewski Artur | Michalik Jerzy | 1:3
-2026-11-06 | 03:35 | night tournament Blachownia – TT Elite Series | Lebek Marian | Jurowicz Grzegorz | 0:3
-2026-11-06 | 03:45 | night tournament OSP – TT Elite Series | Fomin Andriej | Skorupa Jakub | 3:1
-2026-11-06 | 04:00 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Adamus Kacper | 0:3
-2026-11-06 | 04:10 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Michalik Jerzy | 3:0
-2026-11-06 | 04:20 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Jurowicz Grzegorz | 3:0
-2026-11-06 | 04:35 | night tournament OSP – TT Elite Series | Zelezik Jacek | Zmijewski Artur | 3:1
-2026-11-06 | 04:45 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Lebek Marian | 2:3
+2026-12-17 | 01:30 | POCZESNA | Stechly Witold | Zelezik Jacek | 2:3
+2026-12-17 | 01:55 | POCZESNA | Skupinski Arkadiusz | Zmijewski Artur | 1:3
+2026-12-17 | 02:20 | POCZESNA | Fomin Andriej | Warzecha Miroslaw | 0:3
+2026-12-17 | 02:45 | POCZESNA | Stechly Witold | Skupinski Arkadiusz | 2:3
+2026-12-17 | 03:10 | POCZESNA | Warzecha Miroslaw | Zelezik Jacek | 2:3
+2026-12-17 | 03:30 | POCZESNA | Fomin Andriej | Zmijewski Artur | 3:1
+2026-12-17 | 03:55 | POCZESNA | Skupinski Arkadiusz | Zelezik Jacek | 1:3
+2026-12-17 | 04:20 | POCZESNA | Stechly Witold | Fomin Andriej | 0:3
+2026-12-17 | 04:45 | POCZESNA | Warzecha Miroslaw | Zmijewski Artur | 1:3
+2026-12-17 | 05:00 | HSC | Mlynarski Filip | Kuzmicz Jakub | 2:3
+2026-12-17 | 05:00 | HSC2 | Sulkowski Bartek | Minda Michal | 3:1
+2026-12-17 | 05:00 | OSP | Sikon Mateusz | Urban Wojciech | 3:2
+2026-12-17 | 05:00 | OSP2 | Wisniewski Bartlomiej | Warpas Blazej | 3:1
+2026-12-17 | 05:05 | POCZESNA | Skupinski Arkadiusz | Fomin Andriej | 0:3
+2026-12-17 | 05:10 | BLACHOWNIA | Sokolowski Oliwier | Lebek Marian | 1:3
+2026-12-17 | 05:20 | HSC2 | Blocho Przemyslaw | Solilo Dominik | 2:3
+2026-12-17 | 05:25 | HSC | Kapik Krzysztof | Kolodziej Krystian | 3:1
+2026-12-17 | 05:25 | OSP | Krolak Arkadiusz | Schaniel Krzysztof | 0:3
+2026-12-17 | 05:25 | OSP2 | Skorski Michal | Klocek Kamil | 1:3
+2026-12-17 | 05:30 | POCZESNA | Stechly Witold | Warzecha Miroslaw | 1:3
+2026-12-17 | 05:35 | BLACHOWNIA | Baron Mariusz | Goniowski Piotr | 3:0
+2026-12-17 | 05:40 | HSC2 | Filbrandt Tomasz | Czerwinski Bartosz | 3:1
+2026-12-17 | 05:45 | HSC | Kwapis Jakub | Poliniewicz Grzegorz | 1:3
+2026-12-17 | 05:50 | OSP | Adach Rafal | Glanowski Waldemar | 2:3
+2026-12-17 | 05:50 | OSP2 | Adamus Mariusz | Adamus Kacper | 0:3
+2026-12-17 | 05:55 | POCZESNA | Zmijewski Artur | Zelezik Jacek | 3:0
+2026-12-17 | 06:00 | BLACHOWNIA | Tkaczyk Henryk | Skotniczny Rafal | 3:1
+2026-12-17 | 06:00 | HSC2 | Sulkowski Bartek | Blocho Przemyslaw | 3:2
+2026-12-17 | 06:10 | HSC | Mlynarski Filip | Kapik Krzysztof | 2:3
+2026-12-17 | 06:10 | OSP | Sikon Mateusz | Krolak Arkadiusz | 0:3
+2026-12-17 | 06:10 | OSP2 | Wisniewski Bartlomiej | Skorski Michal | 0:3
+2026-12-17 | 06:20 | POCZESNA | Skupinski Arkadiusz | Warzecha Miroslaw | 0:3
+2026-12-17 | 06:25 | BLACHOWNIA | Sokolowski Oliwier | Baron Mariusz | 3:1
+2026-12-17 | 06:25 | HSC2 | Czerwinski Bartosz | Minda Michal | 2:3
+2026-12-17 | 06:30 | HSC | Poliniewicz Grzegorz | Kuzmicz Jakub | 1:3
+2026-12-17 | 06:30 | OSP | Glanowski Waldemar | Urban Wojciech | 1:3
+2026-12-17 | 06:30 | OSP2 | Adamus Kacper | Warpas Blazej | 1:3
+2026-12-17 | 06:40 | POCZESNA | Fomin Andriej | Zelezik Jacek | 3:1
+2026-12-17 | 06:50 | BLACHOWNIA | Skotniczny Rafal | Lebek Marian | 0:3
+2026-12-17 | 06:50 | HSC2 | Filbrandt Tomasz | Solilo Dominik | 3:0
+2026-12-17 | 06:55 | HSC | Kwapis Jakub | Kolodziej Krystian | 0:3
+2026-12-17 | 06:55 | OSP | Adach Rafal | Schaniel Krzysztof | 0:3
+2026-12-17 | 06:55 | OSP2 | Adamus Mariusz | Klocek Kamil | 2:3
+2026-12-17 | 07:05 | POCZESNA | Stechly Witold | Zmijewski Artur | 1:3
+2026-12-17 | 07:10 | BLACHOWNIA | Tkaczyk Henryk | Goniowski Piotr | 3:0
+2026-12-17 | 07:15 | HSC | Kapik Krzysztof | Kuzmicz Jakub | 2:3
+2026-12-17 | 07:15 | HSC2 | Blocho Przemyslaw | Minda Michal | 3:2
+2026-12-17 | 07:15 | OSP | Krolak Arkadiusz | Urban Wojciech | 2:3
+2026-12-17 | 07:15 | OSP2 | Skorski Michal | Warpas Blazej | 1:3
+2026-12-17 | 07:30 | POCZESNA | Panczyk Adrian | Slawinski Kacper | 0:3
+2026-12-17 | 07:35 | BLACHOWNIA | Baron Mariusz | Lebek Marian | 1:3
+2026-12-17 | 07:35 | HSC2 | Sulkowski Bartek | Filbrandt Tomasz | 3:1
+2026-12-17 | 07:40 | HSC | Mlynarski Filip | Kwapis Jakub | 0:3
+2026-12-17 | 07:40 | OSP | Sikon Mateusz | Adach Rafal | 1:3
+2026-12-17 | 07:40 | OSP2 | Wisniewski Bartlomiej | Adamus Mariusz | 1:3
+2026-12-17 | 07:55 | POCZESNA | Juzek Sebastian | Slosarczyk Pawel | 3:1
+2026-12-17 | 08:00 | BLACHOWNIA | Sokolowski Oliwier | Tkaczyk Henryk | 1:3
+2026-12-17 | 08:00 | HSC2 | Czerwinski Bartosz | Solilo Dominik | 0:3
+2026-12-17 | 08:05 | HSC | Poliniewicz Grzegorz | Kolodziej Krystian | 0:3
+2026-12-17 | 08:05 | OSP | Glanowski Waldemar | Schaniel Krzysztof | 2:3
+2026-12-17 | 08:05 | OSP2 | Adamus Kacper | Klocek Kamil | 2:3
+2026-12-17 | 08:20 | POCZESNA | Oracz Lukasz | Ptak Wiktor | 0:3
+2026-12-17 | 08:25 | BLACHOWNIA | Skotniczny Rafal | Goniowski Piotr | 3:0
+2026-12-17 | 08:25 | HSC2 | Blocho Przemyslaw | Filbrandt Tomasz | 3:0
+2026-12-17 | 08:30 | HSC | Kapik Krzysztof | Kwapis Jakub | 0:3
+2026-12-17 | 08:30 | OSP | Krolak Arkadiusz | Adach Rafal | 3:1
+2026-12-17 | 08:30 | OSP2 | Skorski Michal | Adamus Mariusz | 3:2
+2026-12-17 | 08:45 | BLACHOWNIA | Baron Mariusz | Tkaczyk Henryk | 3:2
+2026-12-17 | 08:45 | POCZESNA | Panczyk Adrian | Juzek Sebastian | 1:3
+2026-12-17 | 08:50 | HSC2 | Sulkowski Bartek | Czerwinski Bartosz | 3:0
+2026-12-17 | 08:55 | HSC | Mlynarski Filip | Poliniewicz Grzegorz | 1:3
+2026-12-17 | 08:55 | OSP | Sikon Mateusz | Glanowski Waldemar | 3:1
+2026-12-17 | 08:55 | OSP2 | Wisniewski Bartlomiej | Adamus Kacper | 2:3
+2026-12-17 | 09:10 | BLACHOWNIA | Sokolowski Oliwier | Skotniczny Rafal | 3:0
+2026-12-17 | 09:10 | POCZESNA | Ptak Wiktor | Slawinski Kacper | 2:3
+2026-12-17 | 09:15 | HSC2 | Solilo Dominik | Minda Michal | 0:3
+2026-12-17 | 09:20 | HSC | Kolodziej Krystian | Kuzmicz Jakub | 2:3
+2026-12-17 | 09:20 | OSP | Schaniel Krzysztof | Urban Wojciech | 3:0
+2026-12-17 | 09:20 | OSP2 | Klocek Kamil | Warpas Blazej | 3:1
+2026-12-17 | 09:30 | POCZESNA | Oracz Lukasz | Slosarczyk Pawel | 3:2
+2026-12-17 | 09:35 | BLACHOWNIA | Goniowski Piotr | Lebek Marian | 3:0
+2026-12-17 | 09:40 | HSC2 | Blocho Przemyslaw | Czerwinski Bartosz | 0:3
+2026-12-17 | 09:40 | OSP2 | Skorski Michal | Adamus Kacper | 3:1
+2026-12-17 | 09:45 | HSC | Kapik Krzysztof | Poliniewicz Grzegorz | 3:2
+2026-12-17 | 09:45 | OSP | Krolak Arkadiusz | Glanowski Waldemar | 3:0
+2026-12-17 | 09:55 | POCZESNA | Juzek Sebastian | Slawinski Kacper | 1:3
+2026-12-17 | 10:00 | BLACHOWNIA | Baron Mariusz | Skotniczny Rafal | 0:3
+2026-12-17 | 10:05 | HSC | Kwapis Jakub | Kuzmicz Jakub | 3:0
+2026-12-17 | 10:05 | HSC2 | Filbrandt Tomasz | Minda Michal | 3:1
+2026-12-17 | 10:10 | OSP | Adach Rafal | Urban Wojciech | 0:3
+2026-12-17 | 10:10 | OSP2 | Adamus Mariusz | Warpas Blazej | 0:3
+2026-12-17 | 10:20 | BLACHOWNIA | Tkaczyk Henryk | Lebek Marian | 3:0
+2026-12-17 | 10:20 | POCZESNA | Panczyk Adrian | Oracz Lukasz | 1:3
+2026-12-17 | 10:30 | HSC | Mlynarski Filip | Kolodziej Krystian | 1:3
+2026-12-17 | 10:30 | HSC2 | Sulkowski Bartek | Solilo Dominik | 1:3
+2026-12-17 | 10:35 | OSP | Sikon Mateusz | Schaniel Krzysztof | 2:3
+2026-12-17 | 10:35 | OSP2 | Wisniewski Bartlomiej | Klocek Kamil | 1:3
+2026-12-17 | 10:45 | BLACHOWNIA | Sokolowski Oliwier | Goniowski Piotr | 0:3
+2026-12-17 | 10:45 | POCZESNA | Ptak Wiktor | Slosarczyk Pawel | 3:2
+2026-12-17 | 11:00 | HSC | Kwapis Jakub | Kuzmicz Jakub | 1:3
+2026-12-17 | 11:00 | HSC2 | Filbrandt Tomasz | Kolek Maciej | 1:3
+2026-12-17 | 11:00 | OSP | Glanowski Waldemar | Urban Wojciech | 3:2
+2026-12-17 | 11:00 | OSP2 | Adamus Kacper | Warpas Blazej | 0:3
+2026-12-17 | 11:05 | POCZESNA | Juzek Sebastian | Oracz Lukasz | 3:2
+2026-12-17 | 11:20 | HSC | Mlynarski Filip | Staszczyk Konrad | 3:0
+2026-12-17 | 11:20 | HSC2 | Solilo Dominik | Stapor Rafal | 3:1
+2026-12-17 | 11:25 | OSP | Krolak Arkadiusz | Schaniel Krzysztof | 0:3
+2026-12-17 | 11:25 | OSP2 | Adamus Mariusz | Klocek Kamil | 0:3
+2026-12-17 | 11:30 | POCZESNA | Panczyk Adrian | Ptak Wiktor | 2:3
+2026-12-17 | 11:40 | HSC | Kolodziej Krystian | Jadczyk Marcin | 0:3
+2026-12-17 | 11:45 | HSC2 | Zochniak Jakub | Sulkowski Bartek | 3:1
+2026-12-17 | 11:50 | OSP | Adach Rafal | Sikon Mateusz | 1:3
+2026-12-17 | 11:50 | OSP2 | Skorski Michal | Wisniewski Bartlomiej | 2:3
+2026-12-17 | 11:55 | POCZESNA | Slosarczyk Pawel | Slawinski Kacper | 1:3
+2026-12-17 | 12:00 | HSC | Kwapis Jakub | Mlynarski Filip | 3:1
+2026-12-17 | 12:05 | HSC2 | Filbrandt Tomasz | Solilo Dominik | 0:3
+2026-12-17 | 12:10 | OSP | Glanowski Waldemar | Krolak Arkadiusz | 1:3
+2026-12-17 | 12:10 | OSP2 | Adamus Kacper | Adamus Mariusz | 3:1
+2026-12-17 | 12:20 | POCZESNA | Juzek Sebastian | Ptak Wiktor | 1:3
+2026-12-17 | 12:25 | HSC | Jadczyk Marcin | Kuzmicz Jakub | 1:3
+2026-12-17 | 12:30 | HSC2 | Sulkowski Bartek | Kolek Maciej | 1:3
+2026-12-17 | 12:35 | OSP | Sikon Mateusz | Urban Wojciech | 3:0
+2026-12-17 | 12:35 | OSP2 | Wisniewski Bartlomiej | Warpas Blazej | 3:0
+2026-12-17 | 12:40 | POCZESNA | Oracz Lukasz | Slawinski Kacper | 3:0
+2026-12-17 | 12:50 | HSC | Kolodziej Krystian | Staszczyk Konrad | 3:0
+2026-12-17 | 12:55 | HSC2 | Zochniak Jakub | Stapor Rafal | 2:3
+2026-12-17 | 13:00 | OSP | Adach Rafal | Schaniel Krzysztof | 1:3
+2026-12-17 | 13:00 | OSP2 | Skorski Michal | Klocek Kamil | 3:1
+2026-12-17 | 13:05 | POCZESNA | Panczyk Adrian | Slosarczyk Pawel | 3:2
+2026-12-17 | 13:15 | HSC | Mlynarski Filip | Kuzmicz Jakub | 3:1
+2026-12-17 | 13:20 | HSC2 | Solilo Dominik | Kolek Maciej | 1:3
+2026-12-17 | 13:25 | OSP | Krolak Arkadiusz | Urban Wojciech | 1:3
+2026-12-17 | 13:25 | OSP2 | Adamus Mariusz | Warpas Blazej | 1:3
+2026-12-17 | 13:30 | POCZESNA | Ptak Wiktor | Slawinski Kacper | 2:3
+2026-12-17 | 13:40 | HSC | Kwapis Jakub | Kolodziej Krystian | 1:3
+2026-12-17 | 13:45 | HSC2 | Filbrandt Tomasz | Zochniak Jakub | 3:2
+2026-12-17 | 13:50 | OSP | Glanowski Waldemar | Adach Rafal | 3:1
+2026-12-17 | 13:50 | OSP2 | Adamus Kacper | Skorski Michal | 1:3
+2026-12-17 | 13:55 | POCZESNA | Juzek Sebastian | Slosarczyk Pawel | 1:3
+2026-12-17 | 14:05 | HSC | Jadczyk Marcin | Staszczyk Konrad | 2:3
+2026-12-17 | 14:10 | HSC2 | Sulkowski Bartek | Stapor Rafal | 3:1
+2026-12-17 | 14:15 | OSP | Sikon Mateusz | Schaniel Krzysztof | 3:2
+2026-12-17 | 14:15 | OSP2 | Wisniewski Bartlomiej | Klocek Kamil | 3:0
+2026-12-17 | 14:20 | POCZESNA | Oracz Lukasz | Panczyk Adrian | 2:3
+2026-12-17 | 14:30 | HSC | Mlynarski Filip | Kolodziej Krystian | 1:3
+2026-12-17 | 14:35 | HSC2 | Solilo Dominik | Zochniak Jakub | 2:3
+2026-12-17 | 14:40 | OSP | Krolak Arkadiusz | Adach Rafal | 2:3
+2026-12-17 | 14:40 | OSP2 | Adamus Mariusz | Skorski Michal | 1:3
+2026-12-17 | 14:45 | POCZESNA | Ptak Wiktor | Juzek Sebastian | 1:3
+2026-12-17 | 14:55 | HSC | Kwapis Jakub | Jadczyk Marcin | 3:2
+2026-12-17 | 15:00 | HSC2 | Filbrandt Tomasz | Sulkowski Bartek | 3:2
+2026-12-17 | 15:05 | OSP | Krolak Arkadiusz | Sikon Mateusz | 2:3
+2026-12-17 | 15:05 | OSP2 | Adamus Kacper | Wisniewski Bartlomiej | 1:3
+2026-12-17 | 15:10 | POCZESNA | Panczyk Adrian | Slawinski Kacper | 1:3
+2026-12-17 | 15:20 | HSC | Staszczyk Konrad | Kuzmicz Jakub | 3:0
+2026-12-17 | 15:25 | HSC2 | Stapor Rafal | Kolek Maciej | 3:1
+2026-12-17 | 15:30 | OSP | Schaniel Krzysztof | Urban Wojciech | 3:1
+2026-12-17 | 15:30 | OSP2 | Klocek Kamil | Warpas Blazej | 2:3
+2026-12-17 | 15:30 | POCZESNA | Oracz Lukasz | Slosarczyk Pawel | 3:0
+2026-12-17 | 15:45 | HSC | Mlynarski Filip | Jadczyk Marcin | 2:3
+2026-12-17 | 15:50 | HSC2 | Solilo Dominik | Sulkowski Bartek | 1:3
+2026-12-17 | 15:55 | OSP | Glanowski Waldemar | Sikon Mateusz | 1:3
+2026-12-17 | 15:55 | OSP2 | Adamus Mariusz | Wisniewski Bartlomiej | 1:3
+2026-12-17 | 15:55 | POCZESNA | Juzek Sebastian | Slawinski Kacper | 1:3
+2026-12-17 | 16:10 | HSC | Kolodziej Krystian | Kuzmicz Jakub | 3:2
+2026-12-17 | 16:15 | HSC2 | Zochniak Jakub | Kolek Maciej | 3:1
+2026-12-17 | 16:20 | OSP | Adach Rafal | Urban Wojciech | 1:3
+2026-12-17 | 16:20 | OSP2 | Skorski Michal | Warpas Blazej | 3:1
+2026-12-17 | 16:20 | POCZESNA | Ptak Wiktor | Oracz Lukasz | 0:3
+2026-12-17 | 16:35 | HSC | Kwapis Jakub | Staszczyk Konrad | 1:3
+2026-12-17 | 16:35 | HSC2 | Filbrandt Tomasz | Stapor Rafal | 1:3
+2026-12-17 | 16:40 | OSP | Glanowski Waldemar | Schaniel Krzysztof | 3:0
+2026-12-17 | 16:40 | OSP2 | Adamus Kacper | Klocek Kamil | 3:1
+2026-12-17 | 16:45 | POCZESNA | Panczyk Adrian | Slosarczyk Pawel | 2:3
+2026-12-17 | 17:00 | HSC | Kujawa Filip | Sulkowski Karol | 3:1
+2026-12-17 | 17:00 | OSP | Uniszewski Mariusz | Michalik Jerzy | 3:0
+2026-12-17 | 17:00 | OSP2 | Rolak Jaroslaw | Eliasz Adrian | 3:1
+2026-12-17 | 17:05 | POCZESNA | Juzek Sebastian | Oracz Lukasz | 2:3
+2026-12-17 | 17:10 | BLACHOWNIA | Sikora Fabian | Lukaszewski Mikolaj | 2:3
+2026-12-17 | 17:25 | HSC | Rudomina Kamil | Pilch Aleksander | 0:3
+2026-12-17 | 17:25 | OSP | Zelezik Jacek | Lamer Maciej | 3:2
+2026-12-17 | 17:25 | OSP2 | Pelczar Dawid | Mrugala Bartlomiej | 0:3
+2026-12-17 | 17:30 | POCZESNA | Ptak Wiktor | Panczyk Adrian | 3:2
+2026-12-17 | 17:35 | BLACHOWNIA | Jurowicz Grzegorz | Tkocz Marek | 3:2
+2026-12-17 | 17:45 | HSC | Poloszczanski Dawid | Stapor Rafal | 2:3
+2026-12-17 | 17:50 | OSP | Machelski Michal | Lewczuk Miroslaw | 1:3
+2026-12-17 | 17:50 | OSP2 | Kotwica Dawid | Strus Piotr | 3:1
+2026-12-17 | 17:55 | POCZESNA | Slosarczyk Pawel | Slawinski Kacper | 1:3
+2026-12-17 | 18:00 | BLACHOWNIA | Tkaczyk Henryk | Koczyba Mariusz | 3:2
+2026-12-17 | 18:05 | HSC | Kujawa Filip | Rudomina Kamil | 2:3
+2026-12-17 | 18:15 | OSP | Uniszewski Mariusz | Zelezik Jacek | 2:3
+2026-12-17 | 18:15 | OSP2 | Rolak Jaroslaw | Pelczar Dawid | 3:0
+2026-12-17 | 18:20 | POCZESNA | Juzek Sebastian | Panczyk Adrian | 3:0
+2026-12-17 | 18:25 | BLACHOWNIA | Sikora Fabian | Jurowicz Grzegorz | 3:0
+2026-12-17 | 18:30 | HSC | Stapor Rafal | Sulkowski Karol | 3:0
+2026-12-17 | 18:35 | OSP | Lewczuk Miroslaw | Michalik Jerzy | 3:2
+2026-12-17 | 18:35 | OSP2 | Strus Piotr | Eliasz Adrian | 0:3
+2026-12-17 | 18:40 | POCZESNA | Oracz Lukasz | Slawinski Kacper | 3:1
+2026-12-17 | 18:50 | BLACHOWNIA | Koczyba Mariusz | Lukaszewski Mikolaj | 1:3
+2026-12-17 | 18:55 | HSC | Poloszczanski Dawid | Pilch Aleksander | 1:3
+2026-12-17 | 18:55 | OSP | Machelski Michal | Lamer Maciej | 3:1
+2026-12-17 | 18:55 | OSP2 | Kotwica Dawid | Mrugala Bartlomiej | 3:1
+2026-12-17 | 19:05 | POCZESNA | Ptak Wiktor | Slosarczyk Pawel | 3:1
+2026-12-17 | 19:10 | BLACHOWNIA | Tkaczyk Henryk | Tkocz Marek | 1:3
+2026-12-17 | 19:20 | HSC | Rudomina Kamil | Sulkowski Karol | 3:0
+2026-12-17 | 19:20 | OSP | Zelezik Jacek | Michalik Jerzy | 3:2
+2026-12-17 | 19:20 | OSP2 | Pelczar Dawid | Eliasz Adrian | 0:3
+2026-12-17 | 19:30 | POCZESNA | Zmijewski Artur | Skorupa Jakub | 3:1
+2026-12-17 | 19:35 | BLACHOWNIA | Jurowicz Grzegorz | Lukaszewski Mikolaj | 1:3
+2026-12-17 | 19:40 | HSC | Kujawa Filip | Poloszczanski Dawid | 3:1
+2026-12-17 | 19:45 | OSP | Uniszewski Mariusz | Machelski Michal | 3:2
+2026-12-17 | 19:45 | OSP2 | Rolak Jaroslaw | Kotwica Dawid | 3:2
+2026-12-17 | 19:55 | POCZESNA | Zawistowski Krystian | Bartosik Dominik | 3:1
+2026-12-17 | 20:00 | BLACHOWNIA | Sikora Fabian | Tkaczyk Henryk | 3:1
+2026-12-17 | 20:05 | HSC | Stapor Rafal | Pilch Aleksander | 2:3
+2026-12-17 | 20:10 | OSP | Lewczuk Miroslaw | Lamer Maciej | 3:0
+2026-12-17 | 20:10 | OSP2 | Strus Piotr | Mrugala Bartlomiej | 0:3
+2026-12-17 | 20:20 | POCZESNA | Zielinski Marcin | Molenda Dariusz | 3:0
+2026-12-17 | 20:25 | BLACHOWNIA | Koczyba Mariusz | Tkocz Marek | 2:3
+2026-12-17 | 20:30 | HSC | Rudomina Kamil | Poloszczanski Dawid | 3:2
+2026-12-17 | 20:30 | OSP | Zelezik Jacek | Machelski Michal | 2:3
+2026-12-17 | 20:30 | OSP2 | Pelczar Dawid | Kotwica Dawid | 0:3
+2026-12-17 | 20:45 | BLACHOWNIA | Jurowicz Grzegorz | Tkaczyk Henryk | 3:2
+2026-12-17 | 20:45 | POCZESNA | Zmijewski Artur | Zawistowski Krystian | 1:3
+2026-12-17 | 20:50 | HSC | Kujawa Filip | Stapor Rafal | 3:1
+2026-12-17 | 20:55 | OSP | Uniszewski Mariusz | Lewczuk Miroslaw | 1:3
+2026-12-17 | 20:55 | OSP2 | Rolak Jaroslaw | Strus Piotr | 3:0
+2026-12-17 | 21:10 | BLACHOWNIA | Sikora Fabian | Koczyba Mariusz | 0:3
+2026-12-17 | 21:10 | POCZESNA | Molenda Dariusz | Skorupa Jakub | 3:2
+2026-12-17 | 21:15 | HSC | Pilch Aleksander | Sulkowski Karol | 3:1
+2026-12-17 | 21:20 | OSP | Lamer Maciej | Michalik Jerzy | 1:3
+2026-12-17 | 21:20 | OSP2 | Mrugala Bartlomiej | Eliasz Adrian | 1:3
+2026-12-17 | 21:30 | POCZESNA | Zielinski Marcin | Bartosik Dominik | 3:1
+2026-12-17 | 21:35 | BLACHOWNIA | Tkocz Marek | Lukaszewski Mikolaj | 2:3
+2026-12-17 | 21:40 | HSC | Rudomina Kamil | Stapor Rafal | 0:3
+2026-12-17 | 21:40 | OSP | Zelezik Jacek | Lewczuk Miroslaw | 3:2
+2026-12-17 | 21:40 | OSP2 | Pelczar Dawid | Strus Piotr | 3:1
+2026-12-17 | 21:55 | POCZESNA | Zawistowski Krystian | Skorupa Jakub | 3:1
+2026-12-17 | 22:00 | BLACHOWNIA | Jurowicz Grzegorz | Koczyba Mariusz | 3:2
+2026-12-17 | 22:05 | HSC | Poloszczanski Dawid | Sulkowski Karol | 3:0
+2026-12-17 | 22:05 | OSP | Machelski Michal | Michalik Jerzy | 2:3
+2026-12-17 | 22:05 | OSP2 | Kotwica Dawid | Eliasz Adrian | 3:1
+2026-12-17 | 22:20 | BLACHOWNIA | Tkaczyk Henryk | Lukaszewski Mikolaj | 0:3
+2026-12-17 | 22:20 | POCZESNA | Zmijewski Artur | Zielinski Marcin | 0:3
+2026-12-17 | 22:30 | HSC | Kujawa Filip | Pilch Aleksander | 2:3
+2026-12-17 | 22:30 | OSP | Uniszewski Mariusz | Lamer Maciej | 3:0
+2026-12-17 | 22:30 | OSP2 | Rolak Jaroslaw | Mrugala Bartlomiej | 3:0
+2026-12-17 | 22:45 | BLACHOWNIA | Sikora Fabian | Tkocz Marek | 1:3
+2026-12-17 | 22:45 | POCZESNA | Molenda Dariusz | Bartosik Dominik | 3:1
+2026-12-17 | 23:00 | HSC | Sulkowski Karol | Pilch Aleksander | 1:3
+2026-12-17 | 23:00 | OSP | Lewczuk Miroslaw | Michalik Jerzy | 1:3
+2026-12-17 | 23:05 | OSP2 | Pelczar Dawid | Rolak Jaroslaw | 3:2
+2026-12-17 | 23:05 | POCZESNA | Zawistowski Krystian | Zielinski Marcin | 0:3
+2026-12-17 | 23:10 | BLACHOWNIA | Sokolowski Oliwier | Lukaszewski Mikolaj | 1:3
+2026-12-17 | 23:20 | OSP | Zelezik Jacek | Lamer Maciej | 1:3
+2026-12-17 | 23:25 | HSC | Kujawa Filip | Poloszczanski Dawid | 3:1
+2026-12-17 | 23:30 | OSP2 | Eliasz Adrian | Mrugala Bartlomiej | 2:3
+2026-12-17 | 23:30 | POCZESNA | Zmijewski Artur | Molenda Dariusz | 0:3
+2026-12-17 | 23:35 | BLACHOWNIA | Jurowicz Grzegorz | Tkocz Marek | 0:3
+2026-12-17 | 23:45 | OSP | Machelski Michal | Uniszewski Mariusz | 3:1
+2026-12-17 | 23:50 | HSC | Kujawa Filip | Rudomina Kamil | 3:0
+2026-12-17 | 23:55 | OSP2 | Eliasz Adrian | Kotwica Dawid | 3:1
+2026-12-17 | 23:55 | POCZESNA | Bartosik Dominik | Skorupa Jakub | 0:3
+2026-12-18 | 00:00 | BLACHOWNIA | Lebek Marian | Sikora Fabian | 2:3
+2026-12-18 | 00:10 | HSC | Pilch Aleksander | Poloszczanski Dawid | 2:3
+2026-12-18 | 00:10 | OSP | Lewczuk Miroslaw | Zelezik Jacek | 1:3
+2026-12-18 | 00:15 | OSP2 | Rolak Jaroslaw | Mrugala Bartlomiej | 3:0
+2026-12-18 | 00:20 | POCZESNA | Zawistowski Krystian | Molenda Dariusz | 0:3
+2026-12-18 | 00:25 | BLACHOWNIA | Sokolowski Oliwier | Jurowicz Grzegorz | 1:3
+2026-12-18 | 00:35 | HSC | Rudomina Kamil | Pilch Aleksander | 2:3
+2026-12-18 | 00:35 | OSP | Uniszewski Mariusz | Michalik Jerzy | 3:2
+2026-12-18 | 00:35 | OSP2 | Kotwica Dawid | Rolak Jaroslaw | 3:2
+2026-12-18 | 00:40 | POCZESNA | Zielinski Marcin | Skorupa Jakub | 3:1
+2026-12-18 | 00:50 | BLACHOWNIA | Sikora Fabian | Lukaszewski Mikolaj | 1:3
+2026-12-18 | 00:55 | HSC | Sulkowski Karol | Poloszczanski Dawid | 1:3
+2026-12-18 | 00:55 | OSP | Machelski Michal | Lamer Maciej | 2:3
+2026-12-18 | 00:55 | OSP2 | Pelczar Dawid | Mrugala Bartlomiej | 1:3
+2026-12-18 | 01:05 | POCZESNA | Zmijewski Artur | Bartosik Dominik | 3:2
+2026-12-18 | 01:10 | BLACHOWNIA | Lebek Marian | Tkocz Marek | 1:3
+2026-12-18 | 01:20 | HSC | Kujawa Filip | Pilch Aleksander | 0:3
+2026-12-18 | 01:20 | OSP | Zelezik Jacek | Michalik Jerzy | 0:3
+2026-12-18 | 01:20 | OSP2 | Eliasz Adrian | Rolak Jaroslaw | 3:0
+2026-12-18 | 01:30 | POCZESNA | Barton Aleksander | Skorupa Jakub | 2:3
+2026-12-18 | 01:35 | BLACHOWNIA | Jurowicz Grzegorz | Lukaszewski Mikolaj | 3:2
+2026-12-18 | 01:45 | HSC | Sulkowski Karol | Rudomina Kamil | 2:3
+2026-12-18 | 01:45 | OSP | Lewczuk Miroslaw | Machelski Michal | 2:3
+2026-12-18 | 01:45 | OSP2 | Pelczar Dawid | Kotwica Dawid | 3:1
+2026-12-18 | 01:55 | POCZESNA | Zawistowski Krystian | Bartosik Dominik | 3:0
+2026-12-18 | 02:00 | BLACHOWNIA | Sokolowski Oliwier | Lebek Marian | 0:3
+2026-12-18 | 02:10 | HSC | Kujawa Filip | Sulkowski Karol | 2:3
+2026-12-18 | 02:10 | OSP | Uniszewski Mariusz | Lamer Maciej | 3:1
+2026-12-18 | 02:10 | OSP2 | Eliasz Adrian | Pelczar Dawid | 3:1
+2026-12-18 | 02:20 | POCZESNA | Zielinski Marcin | Zmijewski Artur | 0:3
+2026-12-18 | 02:25 | BLACHOWNIA | Sikora Fabian | Tkocz Marek | 1:3
+2026-12-18 | 02:35 | HSC | Rudomina Kamil | Poloszczanski Dawid | 3:0
+2026-12-18 | 02:35 | OSP | Zelezik Jacek | Machelski Michal | 3:2
+2026-12-18 | 02:35 | OSP2 | Kotwica Dawid | Mrugala Bartlomiej | 1:3
+2026-12-18 | 02:45 | BLACHOWNIA | Jurowicz Grzegorz | Lebek Marian | 0:3
+2026-12-18 | 02:45 | POCZESNA | Barton Aleksander | Zawistowski Krystian | 1:3
+2026-12-18 | 03:00 | OSP | Lewczuk Miroslaw | Uniszewski Mariusz | 0:3
+2026-12-18 | 03:10 | BLACHOWNIA | Sokolowski Oliwier | Sikora Fabian | 3:1
+2026-12-18 | 03:10 | POCZESNA | Zmijewski Artur | Skorupa Jakub | 2:3
+2026-12-18 | 03:25 | OSP | Lamer Maciej | Michalik Jerzy | 3:1
+2026-12-18 | 03:30 | POCZESNA | Zielinski Marcin | Bartosik Dominik | 3:0
+2026-12-18 | 03:35 | BLACHOWNIA | Tkocz Marek | Lukaszewski Mikolaj | 3:0
+2026-12-18 | 03:45 | OSP | Zelezik Jacek | Uniszewski Mariusz | 3:2
+2026-12-18 | 03:50 | POCZESNA | Zawistowski Krystian | Skorupa Jakub | 3:0
+2026-12-18 | 04:00 | BLACHOWNIA | Jurowicz Grzegorz | Sikora Fabian | 0:3
+2026-12-18 | 04:10 | OSP | Machelski Michal | Michalik Jerzy | 3:1
+2026-12-18 | 04:10 | POCZESNA | Barton Aleksander | Zielinski Marcin | 0:3
+2026-12-18 | 04:20 | BLACHOWNIA | Lebek Marian | Lukaszewski Mikolaj | 0:3
+2026-12-18 | 04:30 | POCZESNA | Zmijewski Artur | Bartosik Dominik | 3:1
+2026-12-18 | 04:35 | OSP | Lewczuk Miroslaw | Lamer Maciej | 1:3
+2026-12-18 | 04:45 | BLACHOWNIA | Sokolowski Oliwier | Tkocz Marek | 3:0
+2026-12-18 | 04:50 | POCZESNA | Zawistowski Krystian | Zielinski Marcin | 1:3
+2026-12-18 | 05:00 | HSC | Poliniewicz Grzegorz | Zandecki Jan | 1:3
+2026-12-18 | 05:00 | HSC2 | Wos Alan | Zochniak Jakub | 1:3
+2026-12-18 | 05:00 | OSP | Ruszkiewicz Adam | Hetnar Krzysztof | 1:3
+2026-12-18 | 05:00 | OSP2 | Piecowski Miroslaw | Wasilewski Damian | 0:3
+2026-12-18 | 05:10 | BLACHOWNIA | Cesarz Milosz | Tkaczyk Henryk | 0:3
+2026-12-18 | 05:10 | POCZESNA | Barton Aleksander | Zmijewski Artur | 0:3
+2026-12-18 | 05:20 | HSC | Kosowski Jakub | Kolodziej Krystian | 3:1
+2026-12-18 | 05:20 | HSC2 | Kapik Krzysztof | Filbrandt Tomasz | 0:3
+2026-12-18 | 05:25 | OSP | Pruszkowski Jakub | Paszkiewicz Michal | 2:3
+2026-12-18 | 05:25 | OSP2 | Pisarczyk Tomasz | Skorski Michal | 3:2
+2026-12-18 | 05:30 | BLACHOWNIA | Fomin Yurij | Goniowski Piotr | 3:1
+2026-12-18 | 05:30 | POCZESNA | Bartosik Dominik | Skorupa Jakub | 0:3
+2026-12-18 | 05:40 | HSC | Cyrnek Piotr | Jadczyk Marcin | 3:1
+2026-12-18 | 05:40 | HSC2 | Kwapis Jakub | Sulkowski Bartek | 3:2
+2026-12-18 | 05:50 | BLACHOWNIA | Sokolowski Oliwier | Lebek Marian | 3:1
+2026-12-18 | 05:50 | OSP | Ptak Wiktor | Piechnik Roman | 3:0
+2026-12-18 | 05:50 | OSP2 | Klocek Kamil | Wrobel Dariusz | 1:3
+2026-12-18 | 05:50 | POCZESNA | Zawistowski Krystian | Zmijewski Artur | 3:2
+2026-12-18 | 06:00 | HSC | Poliniewicz Grzegorz | Kosowski Jakub | 1:3
+2026-12-18 | 06:00 | HSC2 | Wos Alan | Kapik Krzysztof | 3:1
+2026-12-18 | 06:10 | BLACHOWNIA | Cesarz Milosz | Fomin Yurij | 0:3
+2026-12-18 | 06:10 | OSP | Ruszkiewicz Adam | Pruszkowski Jakub | 3:2
+2026-12-18 | 06:10 | OSP2 | Piecowski Miroslaw | Pisarczyk Tomasz | 3:1
+2026-12-18 | 06:10 | POCZESNA | Zielinski Marcin | Skorupa Jakub | 3:1
+2026-12-18 | 06:20 | HSC | Jadczyk Marcin | Zandecki Jan | 1:3
+2026-12-18 | 06:20 | HSC2 | Sulkowski Bartek | Zochniak Jakub | 0:3
+2026-12-18 | 06:30 | BLACHOWNIA | Lebek Marian | Tkaczyk Henryk | 3:1
+2026-12-18 | 06:30 | OSP | Piechnik Roman | Hetnar Krzysztof | 3:2
+2026-12-18 | 06:30 | OSP2 | Wrobel Dariusz | Wasilewski Damian | 3:0
+2026-12-18 | 06:30 | POCZESNA | Barton Aleksander | Bartosik Dominik | 3:0
+2026-12-18 | 06:40 | HSC | Cyrnek Piotr | Kolodziej Krystian | 3:0
+2026-12-18 | 06:40 | HSC2 | Kwapis Jakub | Filbrandt Tomasz | 3:1
+2026-12-18 | 07:30 | BLACHOWNIA | Sokolowski Oliwier | Goniowski Piotr | 3:1
+2026-12-18 | 07:30 | HSC | Kosowski Jakub | Zandecki Jan | 0:3
+2026-12-18 | 07:30 | HSC2 | Kapik Krzysztof | Zochniak Jakub | 3:2
+2026-12-18 | 07:30 | OSP | Ptak Wiktor | Paszkiewicz Michal | 3:2
+2026-12-18 | 07:30 | OSP2 | Klocek Kamil | Skorski Michal | 2:3
+2026-12-18 | 07:30 | POCZESNA | Tobiasz Wojciech | Kurek Pawel | 3:0
+2026-12-18 | 07:50 | BLACHOWNIA | Fomin Yurij | Tkaczyk Henryk | 2:3
+2026-12-18 | 07:50 | HSC | Poliniewicz Grzegorz | Cyrnek Piotr | 0:3
+2026-12-18 | 07:50 | OSP | Pruszkowski Jakub | Hetnar Krzysztof | 3:1
+2026-12-18 | 07:50 | OSP2 | Pisarczyk Tomasz | Wasilewski Damian | 0:3
+2026-12-18 | 07:55 | HSC2 | Wos Alan | Kwapis Jakub | 2:3
+2026-12-18 | 07:55 | POCZESNA | Wiciok Piotr | Dlugaj Rafal | 0:3
+2026-12-18 | 08:10 | BLACHOWNIA | Cesarz Milosz | Sokolowski Oliwier | 3:2
+2026-12-18 | 08:10 | HSC | Jadczyk Marcin | Kolodziej Krystian | 0:3
+2026-12-18 | 08:10 | OSP | Ruszkiewicz Adam | Ptak Wiktor | 0:3
+2026-12-18 | 08:10 | OSP2 | Piecowski Miroslaw | Klocek Kamil | 0:3
+2026-12-18 | 08:15 | HSC2 | Sulkowski Bartek | Filbrandt Tomasz | 3:0
+2026-12-18 | 08:20 | POCZESNA | Nowak Jakub | Dlugaj Rafal | 0:3
+2026-12-18 | 08:30 | BLACHOWNIA | Lebek Marian | Goniowski Piotr | 0:3
+2026-12-18 | 08:30 | OSP | Piechnik Roman | Paszkiewicz Michal | 2:3
+2026-12-18 | 08:30 | OSP2 | Wrobel Dariusz | Skorski Michal | 0:3
+2026-12-18 | 08:35 | HSC | Kosowski Jakub | Cyrnek Piotr | 3:1
+2026-12-18 | 08:35 | HSC2 | Kapik Krzysztof | Kwapis Jakub | 1:3
+2026-12-18 | 08:45 | POCZESNA | Tobiasz Wojciech | Wiciok Piotr | 1:3
+2026-12-18 | 08:50 | BLACHOWNIA | Fomin Yurij | Sokolowski Oliwier | 3:1
+2026-12-18 | 08:50 | OSP | Pruszkowski Jakub | Ptak Wiktor | 2:3
+2026-12-18 | 08:50 | OSP2 | Pisarczyk Tomasz | Klocek Kamil | 0:3
+2026-12-18 | 08:55 | HSC2 | Wos Alan | Sulkowski Bartek | 0:3
+2026-12-18 | 09:00 | HSC | Poliniewicz Grzegorz | Jadczyk Marcin | 1:3
+2026-12-18 | 09:10 | BLACHOWNIA | Cesarz Milosz | Lebek Marian | 3:2
+2026-12-18 | 09:10 | OSP | Ruszkiewicz Adam | Piechnik Roman | 3:0
+2026-12-18 | 09:10 | OSP2 | Piecowski Miroslaw | Wrobel Dariusz | 0:3
+2026-12-18 | 09:10 | POCZESNA | Dlugaj Rafal | Kurek Pawel | 3:0
+2026-12-18 | 09:20 | HSC2 | Filbrandt Tomasz | Zochniak Jakub | 2:3
+2026-12-18 | 09:25 | HSC | Kolodziej Krystian | Zandecki Jan | 1:3
+2026-12-18 | 09:30 | OSP | Paszkiewicz Michal | Hetnar Krzysztof | 0:3
+2026-12-18 | 09:30 | OSP2 | Skorski Michal | Wasilewski Damian | 0:3
+2026-12-18 | 09:30 | POCZESNA | Nowak Jakub | Wrzalik Tomasz | 1:3
+2026-12-18 | 09:35 | BLACHOWNIA | Goniowski Piotr | Tkaczyk Henryk | 3:1
+2026-12-18 | 09:45 | HSC | Kosowski Jakub | Jadczyk Marcin | 
+2026-12-18 | 09:45 | HSC2 | Kapik Krzysztof | Sulkowski Bartek | 3:1
+2026-12-18 | 09:50 | OSP | Pruszkowski Jakub | Piechnik Roman | 0:3
+2026-12-18 | 09:50 | OSP2 | Pisarczyk Tomasz | Wrobel Dariusz | 0:3
+2026-12-18 | 09:55 | POCZESNA | Wiciok Piotr | Kurek Pawel | 
+2026-12-18 | 10:00 | BLACHOWNIA | Fomin Yurij | Lebek Marian | 
+2026-12-18 | 10:05 | HSC | Cyrnek Piotr | Zandecki Jan | 
+2026-12-18 | 10:10 | HSC2 | Kwapis Jakub | Zochniak Jakub | 
+2026-12-18 | 10:10 | OSP | Ptak Wiktor | Hetnar Krzysztof | 
+2026-12-18 | 10:10 | OSP2 | Klocek Kamil | Wasilewski Damian | 
+2026-12-18 | 10:20 | BLACHOWNIA | Sokolowski Oliwier | Tkaczyk Henryk | 
+2026-12-18 | 10:20 | POCZESNA | Tobiasz Wojciech | Nowak Jakub | 
+2026-12-18 | 10:30 | HSC | Poliniewicz Grzegorz | Kolodziej Krystian | 
+2026-12-18 | 10:35 | HSC2 | Wos Alan | Filbrandt Tomasz | 
+2026-12-18 | 10:35 | OSP | Ruszkiewicz Adam | Paszkiewicz Michal | 
+2026-12-18 | 10:35 | OSP2 | Piecowski Miroslaw | Skorski Michal | 
+2026-12-18 | 10:45 | BLACHOWNIA | Cesarz Milosz | Goniowski Piotr | 
+2026-12-18 | 10:45 | POCZESNA | Dlugaj Rafal | Wrzalik Tomasz | 
+2026-12-18 | 11:00 | HSC2 | Kwapis Jakub | Zochniak Jakub | 
+2026-12-18 | 11:00 | OSP | Piechnik Roman | Hetnar Krzysztof | 
+2026-12-18 | 11:00 | OSP2 | Mrugala Bartlomiej | Wasilewski Damian | 
+2026-12-18 | 11:05 | POCZESNA | Wiciok Piotr | Nowak Jakub | 
+2026-12-18 | 11:20 | HSC2 | Wos Alan | Kolek Maciej | 
+2026-12-18 | 11:25 | OSP | Pruszkowski Jakub | Paszkiewicz Michal | 
+2026-12-18 | 11:25 | OSP2 | Pisarczyk Tomasz | Skorski Michal | 
+2026-12-18 | 11:30 | POCZESNA | Tobiasz Wojciech | Dlugaj Rafal | 
+2026-12-18 | 11:45 | HSC2 | Poliniewicz Grzegorz | Filbrandt Tomasz | 
+2026-12-18 | 11:50 | OSP | Ptak Wiktor | Ruszkiewicz Adam | 
+2026-12-18 | 11:50 | OSP2 | Wisniewski Bartlomiej | Piecowski Miroslaw | 
+2026-12-18 | 11:55 | POCZESNA | Wrzalik Tomasz | Kurek Pawel | 
+2026-12-18 | 12:00 | HSC | Cyrnek Piotr | Zandecki Jan | 
+2026-12-18 | 12:05 | HSC2 | Kwapis Jakub | Wos Alan | 
+2026-12-18 | 12:10 | OSP | Piechnik Roman | Pruszkowski Jakub | 
+2026-12-18 | 12:10 | OSP2 | Mrugala Bartlomiej | Pisarczyk Tomasz | 
+2026-12-18 | 12:20 | POCZESNA | Wiciok Piotr | Wrzalik Tomasz | 
+2026-12-18 | 12:25 | HSC | Staszczyk Konrad | Kosowski Jakub | 
+2026-12-18 | 12:30 | HSC2 | Filbrandt Tomasz | Zochniak Jakub | 
+2026-12-18 | 12:35 | OSP | Ruszkiewicz Adam | Hetnar Krzysztof | 
+2026-12-18 | 12:35 | OSP2 | Piecowski Miroslaw | Wasilewski Damian | 
+2026-12-18 | 12:40 | POCZESNA | Nowak Jakub | Kurek Pawel | 
+2026-12-18 | 12:50 | HSC | Kolodziej Krystian | Jadczyk Marcin | 
+2026-12-18 | 12:55 | HSC2 | Poliniewicz Grzegorz | Kolek Maciej | 
+2026-12-18 | 13:00 | OSP | Ptak Wiktor | Paszkiewicz Michal | 
+2026-12-18 | 13:00 | OSP2 | Wisniewski Bartlomiej | Skorski Michal | 
+2026-12-18 | 13:05 | POCZESNA | Tobiasz Wojciech | Wrzalik Tomasz | 
+2026-12-18 | 13:15 | HSC | Cyrnek Piotr | Staszczyk Konrad | 
+2026-12-18 | 13:20 | HSC2 | Wos Alan | Zochniak Jakub | 
+2026-12-18 | 13:25 | OSP | Pruszkowski Jakub | Hetnar Krzysztof | 
+2026-12-18 | 13:25 | OSP2 | Pisarczyk Tomasz | Wasilewski Damian | 
+2026-12-18 | 13:30 | POCZESNA | Dlugaj Rafal | Kurek Pawel | 
+2026-12-18 | 13:40 | HSC | Jadczyk Marcin | Zandecki Jan | 
+2026-12-18 | 13:45 | HSC2 | Kwapis Jakub | Poliniewicz Grzegorz | 
+2026-12-18 | 13:50 | OSP | Piechnik Roman | Ptak Wiktor | 
+2026-12-18 | 13:50 | OSP2 | Mrugala Bartlomiej | Wisniewski Bartlomiej | 
+2026-12-18 | 13:55 | POCZESNA | Wiciok Piotr | Nowak Jakub | 
+2026-12-18 | 14:05 | HSC | Kolodziej Krystian | Kosowski Jakub | 
+2026-12-18 | 14:10 | HSC2 | Filbrandt Tomasz | Kolek Maciej | 
+2026-12-18 | 14:15 | OSP | Ruszkiewicz Adam | Paszkiewicz Michal | 
+2026-12-18 | 14:15 | OSP2 | Piecowski Miroslaw | Skorski Michal | 
+2026-12-18 | 14:20 | POCZESNA | Wrzalik Tomasz | Tobiasz Wojciech | 
+2026-12-18 | 14:30 | HSC | Staszczyk Konrad | Zandecki Jan | 
+2026-12-18 | 14:35 | HSC2 | Wos Alan | Poliniewicz Grzegorz | 
+2026-12-18 | 14:40 | OSP | Pruszkowski Jakub | Ptak Wiktor | 
+2026-12-18 | 14:40 | OSP2 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 
+2026-12-18 | 14:45 | POCZESNA | Dlugaj Rafal | Wiciok Piotr | 
+2026-12-18 | 14:55 | HSC | Cyrnek Piotr | Kolodziej Krystian | 
+2026-12-18 | 15:00 | HSC2 | Kwapis Jakub | Filbrandt Tomasz | 
+2026-12-18 | 15:05 | OSP | Piechnik Roman | Ruszkiewicz Adam | 
+2026-12-18 | 15:05 | OSP2 | Mrugala Bartlomiej | Piecowski Miroslaw | 
+2026-12-18 | 15:10 | POCZESNA | Tobiasz Wojciech | Kurek Pawel | 
+2026-12-18 | 15:20 | HSC | Jadczyk Marcin | Kosowski Jakub | 
+2026-12-18 | 15:25 | HSC2 | Kolek Maciej | Zochniak Jakub | 
+2026-12-18 | 15:30 | OSP | Paszkiewicz Michal | Hetnar Krzysztof | 
+2026-12-18 | 15:30 | OSP2 | Skorski Michal | Wasilewski Damian | 
+2026-12-18 | 15:30 | POCZESNA | Wrzalik Tomasz | Nowak Jakub | 
+2026-12-18 | 15:45 | HSC | Staszczyk Konrad | Kolodziej Krystian | 
+2026-12-18 | 15:50 | HSC2 | Wos Alan | Filbrandt Tomasz | 
+2026-12-18 | 15:55 | OSP | Pruszkowski Jakub | Ruszkiewicz Adam | 
+2026-12-18 | 15:55 | OSP2 | Pisarczyk Tomasz | Piecowski Miroslaw | 
+2026-12-18 | 15:55 | POCZESNA | Wiciok Piotr | Kurek Pawel | 
+2026-12-18 | 16:10 | HSC | Cyrnek Piotr | Jadczyk Marcin | 
+2026-12-18 | 16:15 | HSC2 | Poliniewicz Grzegorz | Zochniak Jakub | 
+2026-12-18 | 16:20 | OSP | Ptak Wiktor | Hetnar Krzysztof | 
+2026-12-18 | 16:20 | OSP2 | Wisniewski Bartlomiej | Wasilewski Damian | 
+2026-12-18 | 16:20 | POCZESNA | Dlugaj Rafal | Wrzalik Tomasz | 
+2026-12-18 | 16:35 | HSC | Kosowski Jakub | Zandecki Jan | 
+2026-12-18 | 16:35 | HSC2 | Kwapis Jakub | Kolek Maciej | 
+2026-12-18 | 16:40 | OSP | Piechnik Roman | Paszkiewicz Michal | 
+2026-12-18 | 16:40 | OSP2 | Mrugala Bartlomiej | Skorski Michal | 
+2026-12-18 | 16:45 | POCZESNA | Tobiasz Wojciech | Nowak Jakub | 
+2026-12-18 | 17:00 | HSC | Staszczyk Konrad | Jadczyk Marcin | 
+2026-12-18 | 17:00 | OSP | Oracz Lukasz | Juszczyk Krzysztof | 
+2026-12-18 | 17:00 | OSP2 | Francka Lukasz | Konopka Marcin | 
+2026-12-18 | 17:05 | POCZESNA | Wiciok Piotr | Wrzalik Tomasz | 
+2026-12-18 | 17:10 | BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 
+2026-12-18 | 17:25 | HSC | Kolodziej Krystian | Zandecki Jan | 
+2026-12-18 | 17:25 | OSP | Polok Pawel | Szymanski Igor | 
+2026-12-18 | 17:25 | OSP2 | Wolny Michal | Kordaszewski Tomasz | 
+2026-12-18 | 17:30 | POCZESNA | Dlugaj Rafal | Tobiasz Wojciech | 
+2026-12-18 | 17:35 | BLACHOWNIA | Zawistowski Krystian | Kubiak Artur | 
+2026-12-18 | 17:45 | HSC | Cyrnek Piotr | Kosowski Jakub | 
+2026-12-18 | 17:50 | OSP | Guzik Michal | Szlubowski Dariusz | 
+2026-12-18 | 17:50 | OSP2 | Malcher Marcin | Barton Aleksander | 
+2026-12-18 | 17:55 | POCZESNA | Nowak Jakub | Kurek Pawel | 
+2026-12-18 | 18:00 | BLACHOWNIA | Krutak Michal | Kwiatkowski Kacper | 
+2026-12-18 | 18:05 | HSC | Mugowski Arkadiusz | Sulkowski Karol | 
+2026-12-18 | 18:15 | OSP | Oracz Lukasz | Polok Pawel | 
+2026-12-18 | 18:15 | OSP2 | Francka Lukasz | Wolny Michal | 
+2026-12-18 | 18:20 | POCZESNA | Wiciok Piotr | Tobiasz Wojciech | 
+2026-12-18 | 18:25 | BLACHOWNIA | Pawlik Cezary | Zawistowski Krystian | 
+2026-12-18 | 18:30 | HSC | Pilch Aleksander | Rudomina Kamil | 
+2026-12-18 | 18:35 | OSP | Szlubowski Dariusz | Juszczyk Krzysztof | 
+2026-12-18 | 18:35 | OSP2 | Barton Aleksander | Konopka Marcin | 
+2026-12-18 | 18:40 | POCZESNA | Wrzalik Tomasz | Kurek Pawel | 
+2026-12-18 | 18:50 | BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-18 | 18:55 | HSC | Piotrowski Tadeusz | Wozniak Jakub | 
+2026-12-18 | 18:55 | OSP | Guzik Michal | Szymanski Igor | 
+2026-12-18 | 18:55 | OSP2 | Malcher Marcin | Kordaszewski Tomasz | 
+2026-12-18 | 19:05 | POCZESNA | Dlugaj Rafal | Nowak Jakub | 
+2026-12-18 | 19:10 | BLACHOWNIA | Krutak Michal | Kubiak Artur | 
+2026-12-18 | 19:20 | HSC | Mugowski Arkadiusz | Pilch Aleksander | 
+2026-12-18 | 19:20 | OSP | Polok Pawel | Juszczyk Krzysztof | 
+2026-12-18 | 19:20 | OSP2 | Wolny Michal | Konopka Marcin | 
+2026-12-18 | 19:30 | POCZESNA | Wiza Roman | Slosarczyk Pawel | 
+2026-12-18 | 19:35 | BLACHOWNIA | Zawistowski Krystian | Oracz Jacek | 
+2026-12-18 | 19:40 | HSC | Wozniak Jakub | Sulkowski Karol | 
+2026-12-18 | 19:45 | OSP | Oracz Lukasz | Guzik Michal | 
+2026-12-18 | 19:45 | OSP2 | Francka Lukasz | Malcher Marcin | 
+2026-12-18 | 19:55 | POCZESNA | Szymik Robert | Michalski Jakub | 
+2026-12-18 | 20:00 | BLACHOWNIA | Pawlik Cezary | Krutak Michal | 
+2026-12-18 | 20:05 | HSC | Piotrowski Tadeusz | Rudomina Kamil | 
+2026-12-18 | 20:10 | OSP | Szlubowski Dariusz | Szymanski Igor | 
+2026-12-18 | 20:10 | OSP2 | Barton Aleksander | Kordaszewski Tomasz | 
+2026-12-18 | 20:20 | POCZESNA | Fira Damian | Sawicki Grzegorz | 
+2026-12-18 | 20:25 | BLACHOWNIA | Kwiatkowski Kacper | Kubiak Artur | 
+2026-12-18 | 20:30 | HSC | Pilch Aleksander | Sulkowski Karol | 
+2026-12-18 | 20:30 | OSP | Polok Pawel | Guzik Michal | 
+2026-12-18 | 20:30 | OSP2 | Wolny Michal | Malcher Marcin | 
+2026-12-18 | 20:45 | BLACHOWNIA | Zawistowski Krystian | Krutak Michal | 
+2026-12-18 | 20:45 | POCZESNA | Wiza Roman | Szymik Robert | 
+2026-12-18 | 20:50 | HSC | Mugowski Arkadiusz | Piotrowski Tadeusz | 
+2026-12-18 | 20:55 | OSP | Oracz Lukasz | Szlubowski Dariusz | 
+2026-12-18 | 20:55 | OSP2 | Francka Lukasz | Barton Aleksander | 
+2026-12-18 | 21:10 | BLACHOWNIA | Pawlik Cezary | Kwiatkowski Kacper | 
+2026-12-18 | 21:10 | POCZESNA | Sawicki Grzegorz | Slosarczyk Pawel | 
+2026-12-18 | 21:15 | HSC | Wozniak Jakub | Rudomina Kamil | 
+2026-12-18 | 21:20 | OSP | Szymanski Igor | Juszczyk Krzysztof | 
+2026-12-18 | 21:20 | OSP2 | Kordaszewski Tomasz | Konopka Marcin | 
+2026-12-18 | 21:30 | POCZESNA | Fira Damian | Michalski Jakub | 
+2026-12-18 | 21:35 | BLACHOWNIA | Kubiak Artur | Oracz Jacek | 
+2026-12-18 | 21:40 | HSC | Pilch Aleksander | Piotrowski Tadeusz | 
+2026-12-18 | 21:40 | OSP | Polok Pawel | Szlubowski Dariusz | 
+2026-12-18 | 21:40 | OSP2 | Wolny Michal | Barton Aleksander | 
+2026-12-18 | 21:55 | POCZESNA | Szymik Robert | Slosarczyk Pawel | 
+2026-12-18 | 22:00 | BLACHOWNIA | Zawistowski Krystian | Kwiatkowski Kacper | 
+2026-12-18 | 22:05 | HSC | Mugowski Arkadiusz | Wozniak Jakub | 
+2026-12-18 | 22:05 | OSP | Guzik Michal | Juszczyk Krzysztof | 
+2026-12-18 | 22:05 | OSP2 | Malcher Marcin | Konopka Marcin | 
+2026-12-18 | 22:20 | BLACHOWNIA | Krutak Michal | Oracz Jacek | 
+2026-12-18 | 22:20 | POCZESNA | Wiza Roman | Fira Damian | 
+2026-12-18 | 22:30 | HSC | Rudomina Kamil | Sulkowski Karol | 
+2026-12-18 | 22:30 | OSP | Oracz Lukasz | Szymanski Igor | 
+2026-12-18 | 22:30 | OSP2 | Francka Lukasz | Kordaszewski Tomasz | 
+2026-12-18 | 22:45 | BLACHOWNIA | Pawlik Cezary | Kubiak Artur | 
+2026-12-18 | 22:45 | POCZESNA | Sawicki Grzegorz | Michalski Jakub | 
+2026-12-18 | 23:00 | HSC | Pilch Aleksander | Wozniak Jakub | 
+2026-12-18 | 23:00 | OSP | Adach Rafal | Juszczyk Krzysztof | 
+2026-12-18 | 23:05 | OSP2 | Przebierala Tomasz | Konopka Marcin | 
+2026-12-18 | 23:05 | POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-18 | 23:10 | BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-18 | 23:20 | HSC | Piotrowski Tadeusz | Sulkowski Karol | 
+2026-12-18 | 23:20 | OSP | Polok Pawel | Szymanski Igor | 
+2026-12-18 | 23:30 | OSP2 | Wolny Michal | Kordaszewski Tomasz | 
+2026-12-18 | 23:30 | POCZESNA | Wiza Roman | Sawicki Grzegorz | 
+2026-12-18 | 23:35 | BLACHOWNIA | Zawistowski Krystian | Kubiak Artur | 
+2026-12-18 | 23:45 | HSC | Mugowski Arkadiusz | Rudomina Kamil | 
+2026-12-18 | 23:45 | OSP | Guzik Michal | Oracz Lukasz | 
+2026-12-18 | 23:55 | OSP2 | Malcher Marcin | Francka Lukasz | 
+2026-12-18 | 23:55 | POCZESNA | Michalski Jakub | Slosarczyk Pawel | 
+2026-12-19 | 00:00 | BLACHOWNIA | Krutak Michal | Pawlik Cezary | 
+2026-12-19 | 00:05 | HSC | Pilch Aleksander | Rudomina Kamil | 
+2026-12-19 | 00:10 | OSP | Adach Rafal | Polok Pawel | 
+2026-12-19 | 00:15 | OSP2 | Przebierala Tomasz | Wolny Michal | 
+2026-12-19 | 00:20 | POCZESNA | Szymik Robert | Sawicki Grzegorz | 
+2026-12-19 | 00:25 | BLACHOWNIA | Kwiatkowski Kacper | Zawistowski Krystian | 
+2026-12-19 | 00:30 | HSC | Mugowski Arkadiusz | Wozniak Jakub | 
+2026-12-19 | 00:35 | OSP | Oracz Lukasz | Juszczyk Krzysztof | 
+2026-12-19 | 00:35 | OSP2 | Francka Lukasz | Konopka Marcin | 
+2026-12-19 | 00:40 | POCZESNA | Fira Damian | Slosarczyk Pawel | 
+2026-12-19 | 00:50 | BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 
+2026-12-19 | 00:50 | HSC | Mugowski Arkadiusz | Piotrowski Tadeusz | 
+2026-12-19 | 00:55 | OSP | Guzik Michal | Szymanski Igor | 
+2026-12-19 | 00:55 | OSP2 | Malcher Marcin | Kordaszewski Tomasz | 
+2026-12-19 | 01:05 | POCZESNA | Wiza Roman | Michalski Jakub | 
+2026-12-19 | 01:10 | BLACHOWNIA | Krutak Michal | Kubiak Artur | 
+2026-12-19 | 01:15 | HSC | Rudomina Kamil | Wozniak Jakub | 
+2026-12-19 | 01:20 | OSP | Polok Pawel | Juszczyk Krzysztof | 
+2026-12-19 | 01:20 | OSP2 | Wolny Michal | Konopka Marcin | 
+2026-12-19 | 01:30 | POCZESNA | Sawicki Grzegorz | Slosarczyk Pawel | 
+2026-12-19 | 01:35 | BLACHOWNIA | Zawistowski Krystian | Oracz Jacek | 
+2026-12-19 | 01:35 | HSC | Piotrowski Tadeusz | Rudomina Kamil | 
+2026-12-19 | 01:45 | OSP | Adach Rafal | Guzik Michal | 
+2026-12-19 | 01:45 | OSP2 | Przebierala Tomasz | Malcher Marcin | 
+2026-12-19 | 01:55 | HSC | Pilch Aleksander | Wozniak Jakub | 
+2026-12-19 | 01:55 | POCZESNA | Szymik Robert | Michalski Jakub | 
+2026-12-19 | 02:00 | BLACHOWNIA | Kwiatkowski Kacper | Krutak Michal | 
+2026-12-19 | 02:10 | OSP | Oracz Lukasz | Szymanski Igor | 
+2026-12-19 | 02:10 | OSP2 | Francka Lukasz | Kordaszewski Tomasz | 
+2026-12-19 | 02:20 | HSC | Mugowski Arkadiusz | Rudomina Kamil | 
+2026-12-19 | 02:20 | POCZESNA | Fira Damian | Wiza Roman | 
+2026-12-19 | 02:25 | BLACHOWNIA | Pawlik Cezary | Kubiak Artur | 
+2026-12-19 | 02:35 | OSP | Polok Pawel | Guzik Michal | 
+2026-12-19 | 02:35 | OSP2 | Wolny Michal | Malcher Marcin | 
+2026-12-19 | 02:45 | BLACHOWNIA | Zawistowski Krystian | Krutak Michal | 
+2026-12-19 | 02:45 | HSC | Pilch Aleksander | Piotrowski Tadeusz | 
+2026-12-19 | 02:45 | POCZESNA | Sawicki Grzegorz | Szymik Robert | 
+2026-12-19 | 03:00 | OSP | Adach Rafal | Oracz Lukasz | 
+2026-12-19 | 03:00 | OSP2 | Przebierala Tomasz | Francka Lukasz | 
+2026-12-19 | 03:10 | BLACHOWNIA | Kwiatkowski Kacper | Pawlik Cezary | 
+2026-12-19 | 03:10 | HSC | Mugowski Arkadiusz | Pilch Aleksander | 
+2026-12-19 | 03:10 | POCZESNA | Wiza Roman | Slosarczyk Pawel | 
+2026-12-19 | 03:25 | OSP | Szymanski Igor | Juszczyk Krzysztof | 
+2026-12-19 | 03:25 | OSP2 | Kordaszewski Tomasz | Konopka Marcin | 
+2026-12-19 | 03:30 | HSC | Piotrowski Tadeusz | Wozniak Jakub | 
+2026-12-19 | 03:30 | POCZESNA | Fira Damian | Michalski Jakub | 
+2026-12-19 | 03:35 | BLACHOWNIA | Kubiak Artur | Oracz Jacek | 
+2026-12-19 | 03:45 | OSP | Polok Pawel | Oracz Lukasz | 
+2026-12-19 | 03:50 | OSP2 | Wolny Michal | Francka Lukasz | 
+2026-12-19 | 03:55 | POCZESNA | Szymik Robert | Slosarczyk Pawel | 
+2026-12-19 | 04:00 | BLACHOWNIA | Zawistowski Krystian | Pawlik Cezary | 
+2026-12-19 | 04:10 | OSP | Guzik Michal | Juszczyk Krzysztof | 
+2026-12-19 | 04:10 | OSP2 | Malcher Marcin | Konopka Marcin | 
+2026-12-19 | 04:20 | BLACHOWNIA | Krutak Michal | Oracz Jacek | 
+2026-12-19 | 04:20 | POCZESNA | Sawicki Grzegorz | Fira Damian | 
+2026-12-19 | 04:30 | OSP2 | Przebierala Tomasz | Kordaszewski Tomasz | 
+2026-12-19 | 04:35 | OSP | Adach Rafal | Szymanski Igor | 
+2026-12-19 | 04:45 | BLACHOWNIA | Kwiatkowski Kacper | Kubiak Artur | 
+2026-12-19 | 04:45 | POCZESNA | Wiza Roman | Michalski Jakub | 
+2026-12-19 | 05:00 | HSC | Cyrnek Piotr | Kosowski Jakub | 
+2026-12-19 | 05:00 | HSC2 | Kolek Maciej | Kukawka Milosz | 
+2026-12-19 | 05:00 | OSP | Oracz Michal | Lukaszewski Mikolaj | 
+2026-12-19 | 05:00 | OSP2 | Szoltysek Artur | Eliasz Adrian | 
+2026-12-19 | 05:05 | POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-19 | 05:10 | BLACHOWNIA | Urban Wojciech | Kowalczyk Marcin | 
+2026-12-19 | 05:20 | HSC2 | Stapor Rafal | Wos Alan | 
+2026-12-19 | 05:25 | HSC | Petas Kacper | Zandecki Jan | 
+2026-12-19 | 05:25 | OSP | Lach Marcin | Wydmuch Mateusz | 
+2026-12-19 | 05:25 | OSP2 | Poloszczanski Dawid | Guminski Krzysztof | 
+2026-12-19 | 05:30 | POCZESNA | Sawicki Grzegorz | Wiza Roman | 
+2026-12-19 | 05:35 | BLACHOWNIA | Koczyba Mariusz | Adach Rafal | 
+2026-12-19 | 05:40 | HSC2 | Adamiak Grzegorz | Marchlewski Marcin | 
+2026-12-19 | 05:45 | HSC | Malachowski Michal | Spanik Tibor | 
+2026-12-19 | 05:50 | OSP | Adamus Mariusz | Skorko Bartlomiej | 
+2026-12-19 | 05:50 | OSP2 | Rolak Jaroslaw | Wisniewski Bartlomiej | 
+2026-12-19 | 05:55 | POCZESNA | Michalski Jakub | Slosarczyk Pawel | 
+2026-12-19 | 06:00 | BLACHOWNIA | Tkaczyk Henryk | Lojtek Tomasz | 
+2026-12-19 | 06:00 | HSC2 | Kolek Maciej | Stapor Rafal | 
+2026-12-19 | 06:10 | HSC | Cyrnek Piotr | Petas Kacper | 
+2026-12-19 | 06:10 | OSP | Oracz Michal | Lach Marcin | 
+2026-12-19 | 06:10 | OSP2 | Szoltysek Artur | Poloszczanski Dawid | 
+2026-12-19 | 06:20 | POCZESNA | Szymik Robert | Wiza Roman | 
+2026-12-19 | 06:25 | BLACHOWNIA | Urban Wojciech | Koczyba Mariusz | 
+2026-12-19 | 06:25 | HSC2 | Marchlewski Marcin | Kukawka Milosz | 
+2026-12-19 | 06:30 | HSC | Spanik Tibor | Kosowski Jakub | 
+2026-12-19 | 06:30 | OSP | Skorko Bartlomiej | Lukaszewski Mikolaj | 
+2026-12-19 | 06:30 | OSP2 | Wisniewski Bartlomiej | Eliasz Adrian | 
+2026-12-19 | 06:40 | POCZESNA | Fira Damian | Slosarczyk Pawel | 
+2026-12-19 | 06:50 | BLACHOWNIA | Lojtek Tomasz | Kowalczyk Marcin | 
+2026-12-19 | 06:50 | HSC2 | Adamiak Grzegorz | Wos Alan | 
+2026-12-19 | 06:55 | HSC | Malachowski Michal | Zandecki Jan | 
+2026-12-19 | 06:55 | OSP | Adamus Mariusz | Wydmuch Mateusz | 
+2026-12-19 | 06:55 | OSP2 | Rolak Jaroslaw | Guminski Krzysztof | 
+2026-12-19 | 07:05 | POCZESNA | Sawicki Grzegorz | Michalski Jakub | 
+2026-12-19 | 07:10 | BLACHOWNIA | Tkaczyk Henryk | Adach Rafal | 
+2026-12-19 | 07:15 | HSC | Petas Kacper | Kosowski Jakub | 
+2026-12-19 | 07:15 | HSC2 | Stapor Rafal | Kukawka Milosz | 
+2026-12-19 | 07:15 | OSP | Lach Marcin | Lukaszewski Mikolaj | 
+2026-12-19 | 07:15 | OSP2 | Poloszczanski Dawid | Eliasz Adrian | 
+2026-12-19 | 07:30 | POCZESNA | Szostok Sebastian | Buczynski Witold | 
+2026-12-19 | 07:35 | BLACHOWNIA | Koczyba Mariusz | Kowalczyk Marcin | 
+2026-12-19 | 07:35 | HSC2 | Kolek Maciej | Adamiak Grzegorz | 
+2026-12-19 | 07:40 | HSC | Cyrnek Piotr | Malachowski Michal | 
+2026-12-19 | 07:40 | OSP | Oracz Michal | Adamus Mariusz | 
+2026-12-19 | 07:40 | OSP2 | Szoltysek Artur | Rolak Jaroslaw | 
+2026-12-19 | 07:55 | POCZESNA | Malcherek Adam | Wieczerzak Jacek | 
+2026-12-19 | 08:00 | BLACHOWNIA | Urban Wojciech | Tkaczyk Henryk | 
+2026-12-19 | 08:00 | HSC2 | Marchlewski Marcin | Wos Alan | 
+2026-12-19 | 08:05 | HSC | Spanik Tibor | Zandecki Jan | 
+2026-12-19 | 08:05 | OSP | Skorko Bartlomiej | Wydmuch Mateusz | 
+2026-12-19 | 08:05 | OSP2 | Wisniewski Bartlomiej | Guminski Krzysztof | 
+2026-12-19 | 08:20 | POCZESNA | Piechnik Roman | Wydmuch Lukasz | 
+2026-12-19 | 08:25 | BLACHOWNIA | Lojtek Tomasz | Adach Rafal | 
+2026-12-19 | 08:25 | HSC2 | Stapor Rafal | Adamiak Grzegorz | 
+2026-12-19 | 08:30 | HSC | Petas Kacper | Malachowski Michal | 
+2026-12-19 | 08:30 | OSP | Lach Marcin | Adamus Mariusz | 
+2026-12-19 | 08:30 | OSP2 | Poloszczanski Dawid | Rolak Jaroslaw | 
+2026-12-19 | 08:45 | BLACHOWNIA | Koczyba Mariusz | Tkaczyk Henryk | 
+2026-12-19 | 08:45 | POCZESNA | Szostok Sebastian | Malcherek Adam | 
+2026-12-19 | 08:50 | HSC2 | Kolek Maciej | Marchlewski Marcin | 
+2026-12-19 | 08:55 | HSC | Cyrnek Piotr | Spanik Tibor | 
+2026-12-19 | 08:55 | OSP | Oracz Michal | Skorko Bartlomiej | 
+2026-12-19 | 08:55 | OSP2 | Szoltysek Artur | Wisniewski Bartlomiej | 
+2026-12-19 | 09:10 | BLACHOWNIA | Urban Wojciech | Lojtek Tomasz | 
+2026-12-19 | 09:10 | POCZESNA | Wydmuch Lukasz | Buczynski Witold | 
+2026-12-19 | 09:15 | HSC2 | Wos Alan | Kukawka Milosz | 
+2026-12-19 | 09:20 | HSC | Zandecki Jan | Kosowski Jakub | 
+2026-12-19 | 09:20 | OSP | Wydmuch Mateusz | Lukaszewski Mikolaj | 
+2026-12-19 | 09:20 | OSP2 | Guminski Krzysztof | Eliasz Adrian | 
+2026-12-19 | 09:30 | POCZESNA | Piechnik Roman | Wieczerzak Jacek | 
+2026-12-19 | 09:35 | BLACHOWNIA | Adach Rafal | Kowalczyk Marcin | 
+2026-12-19 | 09:40 | HSC2 | Stapor Rafal | Marchlewski Marcin | 
+2026-12-19 | 09:40 | OSP2 | Poloszczanski Dawid | Wisniewski Bartlomiej | 
+2026-12-19 | 09:45 | HSC | Petas Kacper | Spanik Tibor | 
+2026-12-19 | 09:45 | OSP | Lach Marcin | Skorko Bartlomiej | 
+2026-12-19 | 09:55 | POCZESNA | Malcherek Adam | Buczynski Witold | 
+2026-12-19 | 10:00 | BLACHOWNIA | Koczyba Mariusz | Lojtek Tomasz | 
+2026-12-19 | 10:05 | HSC | Malachowski Michal | Kosowski Jakub | 
+2026-12-19 | 10:05 | HSC2 | Adamiak Grzegorz | Kukawka Milosz | 
+2026-12-19 | 10:10 | OSP | Adamus Mariusz | Lukaszewski Mikolaj | 
+2026-12-19 | 10:10 | OSP2 | Rolak Jaroslaw | Eliasz Adrian | 
+2026-12-19 | 10:20 | BLACHOWNIA | Tkaczyk Henryk | Kowalczyk Marcin | 
+2026-12-19 | 10:20 | POCZESNA | Szostok Sebastian | Piechnik Roman | 
+2026-12-19 | 10:30 | HSC | Cyrnek Piotr | Zandecki Jan | 
+2026-12-19 | 10:30 | HSC2 | Kolek Maciej | Wos Alan | 
+2026-12-19 | 10:35 | OSP | Oracz Michal | Wydmuch Mateusz | 
+2026-12-19 | 10:35 | OSP2 | Szoltysek Artur | Guminski Krzysztof | 
+2026-12-19 | 10:45 | BLACHOWNIA | Urban Wojciech | Adach Rafal | 
+2026-12-19 | 10:45 | POCZESNA | Wydmuch Lukasz | Wieczerzak Jacek | 
+2026-12-19 | 11:00 | HSC | Spanik Tibor | Petas Kacper | 
+2026-12-19 | 11:00 | HSC2 | Marchlewski Marcin | Stapor Rafal | 
+2026-12-19 | 11:00 | OSP | Skorko Bartlomiej | Lukaszewski Mikolaj | 
+2026-12-19 | 11:00 | OSP2 | Wisniewski Bartlomiej | Eliasz Adrian | 
+2026-12-19 | 11:05 | POCZESNA | Malcherek Adam | Piechnik Roman | 
+2026-12-19 | 11:20 | HSC | Cyrnek Piotr | Malachowski Michal | 
+2026-12-19 | 11:20 | HSC2 | Wos Alan | Adamiak Grzegorz | 
+2026-12-19 | 11:25 | OSP | Lach Marcin | Wydmuch Mateusz | 
+2026-12-19 | 11:25 | OSP2 | Poloszczanski Dawid | Guminski Krzysztof | 
+2026-12-19 | 11:30 | POCZESNA | Szostok Sebastian | Wydmuch Lukasz | 
+2026-12-19 | 11:40 | HSC | Kosowski Jakub | Zandecki Jan | 
+2026-12-19 | 11:45 | HSC2 | Kukawka Milosz | Kolek Maciej | 
+2026-12-19 | 11:50 | OSP | Adamus Mariusz | Oracz Michal | 
+2026-12-19 | 11:50 | OSP2 | Rolak Jaroslaw | Szoltysek Artur | 
+2026-12-19 | 11:55 | POCZESNA | Wieczerzak Jacek | Buczynski Witold | 
+2026-12-19 | 12:00 | HSC | Spanik Tibor | Cyrnek Piotr | 
+2026-12-19 | 12:05 | HSC2 | Marchlewski Marcin | Wos Alan | 
+2026-12-19 | 12:10 | OSP | Skorko Bartlomiej | Lach Marcin | 
+2026-12-19 | 12:10 | OSP2 | Wisniewski Bartlomiej | Poloszczanski Dawid | 
+2026-12-19 | 12:20 | POCZESNA | Malcherek Adam | Wydmuch Lukasz | 
+2026-12-19 | 12:25 | HSC | Zandecki Jan | Petas Kacper | 
+2026-12-19 | 12:30 | HSC2 | Kolek Maciej | Stapor Rafal | 
+2026-12-19 | 12:35 | OSP | Oracz Michal | Lukaszewski Mikolaj | 
+2026-12-19 | 12:35 | OSP2 | Szoltysek Artur | Eliasz Adrian | 
+2026-12-19 | 12:40 | POCZESNA | Piechnik Roman | Buczynski Witold | 
+2026-12-19 | 12:50 | HSC | Kosowski Jakub | Malachowski Michal | 
+2026-12-19 | 12:55 | HSC2 | Kukawka Milosz | Adamiak Grzegorz | 
+2026-12-19 | 13:00 | OSP | Adamus Mariusz | Wydmuch Mateusz | 
+2026-12-19 | 13:00 | OSP2 | Rolak Jaroslaw | Guminski Krzysztof | 
+2026-12-19 | 13:05 | POCZESNA | Szostok Sebastian | Wieczerzak Jacek | 
+2026-12-19 | 13:15 | HSC | Cyrnek Piotr | Petas Kacper | 
+2026-12-19 | 13:20 | HSC2 | Wos Alan | Stapor Rafal | 
+2026-12-19 | 13:25 | OSP | Lach Marcin | Lukaszewski Mikolaj | 
+2026-12-19 | 13:25 | OSP2 | Poloszczanski Dawid | Eliasz Adrian | 
+2026-12-19 | 13:30 | POCZESNA | Wydmuch Lukasz | Buczynski Witold | 
+2026-12-19 | 13:40 | HSC | Spanik Tibor | Kosowski Jakub | 
+2026-12-19 | 13:45 | HSC2 | Marchlewski Marcin | Kukawka Milosz | 
+2026-12-19 | 13:50 | OSP | Skorko Bartlomiej | Adamus Mariusz | 
+2026-12-19 | 13:50 | OSP2 | Wisniewski Bartlomiej | Rolak Jaroslaw | 
+2026-12-19 | 13:55 | POCZESNA | Malcherek Adam | Wieczerzak Jacek | 
+2026-12-19 | 14:05 | HSC | Zandecki Jan | Malachowski Michal | 
+2026-12-19 | 14:10 | HSC2 | Kolek Maciej | Adamiak Grzegorz | 
+2026-12-19 | 14:15 | OSP | Oracz Michal | Wydmuch Mateusz | 
+2026-12-19 | 14:15 | OSP2 | Szoltysek Artur | Guminski Krzysztof | 
+2026-12-19 | 14:20 | POCZESNA | Piechnik Roman | Szostok Sebastian | 
+2026-12-19 | 14:30 | HSC | Cyrnek Piotr | Kosowski Jakub | 
+2026-12-19 | 14:35 | HSC2 | Wos Alan | Kukawka Milosz | 
+2026-12-19 | 14:40 | OSP | Lach Marcin | Adamus Mariusz | 
+2026-12-19 | 14:40 | OSP2 | Poloszczanski Dawid | Rolak Jaroslaw | 
+2026-12-19 | 14:45 | POCZESNA | Wydmuch Lukasz | Malcherek Adam | 
+2026-12-19 | 14:55 | HSC | Spanik Tibor | Zandecki Jan | 
+2026-12-19 | 15:00 | HSC2 | Marchlewski Marcin | Kolek Maciej | 
+2026-12-19 | 15:05 | OSP | Skorko Bartlomiej | Oracz Michal | 
+2026-12-19 | 15:05 | OSP2 | Wisniewski Bartlomiej | Szoltysek Artur | 
+2026-12-19 | 15:10 | POCZESNA | Szostok Sebastian | Buczynski Witold | 
+2026-12-19 | 15:20 | HSC | Malachowski Michal | Petas Kacper | 
+2026-12-19 | 15:25 | HSC2 | Adamiak Grzegorz | Stapor Rafal | 
+2026-12-19 | 15:30 | OSP | Wydmuch Mateusz | Lukaszewski Mikolaj | 
+2026-12-19 | 15:30 | OSP2 | Guminski Krzysztof | Eliasz Adrian | 
+2026-12-19 | 15:30 | POCZESNA | Piechnik Roman | Wieczerzak Jacek | 
+2026-12-19 | 15:45 | HSC | Cyrnek Piotr | Zandecki Jan | 
+2026-12-19 | 15:50 | HSC2 | Wos Alan | Kolek Maciej | 
+2026-12-19 | 15:55 | OSP | Lach Marcin | Oracz Michal | 
+2026-12-19 | 15:55 | OSP2 | Poloszczanski Dawid | Szoltysek Artur | 
+2026-12-19 | 15:55 | POCZESNA | Malcherek Adam | Buczynski Witold | 
+2026-12-19 | 16:10 | HSC | Kosowski Jakub | Petas Kacper | 
+2026-12-19 | 16:15 | HSC2 | Kukawka Milosz | Stapor Rafal | 
+2026-12-19 | 16:20 | OSP | Adamus Mariusz | Lukaszewski Mikolaj | 
+2026-12-19 | 16:20 | OSP2 | Rolak Jaroslaw | Eliasz Adrian | 
+2026-12-19 | 16:20 | POCZESNA | Wydmuch Lukasz | Piechnik Roman | 
+2026-12-19 | 16:35 | HSC | Spanik Tibor | Malachowski Michal | 
+2026-12-19 | 16:35 | HSC2 | Marchlewski Marcin | Adamiak Grzegorz | 
+2026-12-19 | 16:40 | OSP | Skorko Bartlomiej | Wydmuch Mateusz | 
+2026-12-19 | 16:40 | OSP2 | Wisniewski Bartlomiej | Guminski Krzysztof | 
+2026-12-19 | 16:45 | POCZESNA | Szostok Sebastian | Wieczerzak Jacek | 
+2026-12-19 | 17:00 | HSC | Piotrowski Tadeusz | Dabrowski Igor | 
+2026-12-19 | 17:00 | OSP | Panczyk Adrian | Malcher Krzysztof | 
+2026-12-19 | 17:00 | OSP2 | Bladziak Krzysztof | Pabjanczyk Slawomir | 
+2026-12-19 | 17:05 | POCZESNA | Malcherek Adam | Piechnik Roman | 
+2026-12-19 | 17:10 | BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 
+2026-12-19 | 17:25 | HSC | Sulkowski Karol | Mugowski Arkadiusz | 
+2026-12-19 | 17:25 | OSP | Gesiarz Piotr | Karpiuk Mateusz | 
+2026-12-19 | 17:25 | OSP2 | Kaminski Bogdan | Cierpial Maciej | 
+2026-12-19 | 17:30 | POCZESNA | Wydmuch Lukasz | Szostok Sebastian | 
+2026-12-19 | 17:35 | BLACHOWNIA | Zmijewski Artur | Skorupa Jakub | 
+2026-12-19 | 17:45 | HSC | Misiak Mateusz | Gronowski Wojciech | 
+2026-12-19 | 17:50 | OSP | Maszczynski Dariusz | Natkaniec Michal | 
+2026-12-19 | 17:50 | OSP2 | Barton Aleksander | Stechly Witold | 
+2026-12-19 | 17:55 | POCZESNA | Wieczerzak Jacek | Buczynski Witold | 
+2026-12-19 | 18:00 | BLACHOWNIA | Mucha Grzegorz | Kwiatkowski Kacper | 
+2026-12-19 | 18:05 | HSC | Piotrowski Tadeusz | Sulkowski Karol | 
+2026-12-19 | 18:15 | OSP | Panczyk Adrian | Gesiarz Piotr | 
+2026-12-19 | 18:15 | OSP2 | Bladziak Krzysztof | Kaminski Bogdan | 
+2026-12-19 | 18:20 | POCZESNA | Malcherek Adam | Szostok Sebastian | 
+2026-12-19 | 18:25 | BLACHOWNIA | Pawlik Cezary | Zmijewski Artur | 
+2026-12-19 | 18:30 | HSC | Gronowski Wojciech | Dabrowski Igor | 
+2026-12-19 | 18:35 | OSP | Natkaniec Michal | Malcher Krzysztof | 
+2026-12-19 | 18:35 | OSP2 | Stechly Witold | Pabjanczyk Slawomir | 
+2026-12-19 | 18:40 | POCZESNA | Piechnik Roman | Buczynski Witold | 
+2026-12-19 | 18:50 | BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-19 | 18:55 | HSC | Misiak Mateusz | Mugowski Arkadiusz | 
+2026-12-19 | 18:55 | OSP | Maszczynski Dariusz | Karpiuk Mateusz | 
+2026-12-19 | 18:55 | OSP2 | Barton Aleksander | Cierpial Maciej | 
+2026-12-19 | 19:05 | POCZESNA | Wydmuch Lukasz | Wieczerzak Jacek | 
+2026-12-19 | 19:10 | BLACHOWNIA | Mucha Grzegorz | Skorupa Jakub | 
+2026-12-19 | 19:20 | HSC | Sulkowski Karol | Dabrowski Igor | 
+2026-12-19 | 19:20 | OSP | Gesiarz Piotr | Malcher Krzysztof | 
+2026-12-19 | 19:20 | OSP2 | Kaminski Bogdan | Pabjanczyk Slawomir | 
+2026-12-19 | 19:30 | POCZESNA | Wiza Roman | Adach Rafal | 
+2026-12-19 | 19:35 | BLACHOWNIA | Zmijewski Artur | Oracz Jacek | 
+2026-12-19 | 19:40 | HSC | Piotrowski Tadeusz | Misiak Mateusz | 
+2026-12-19 | 19:45 | OSP | Panczyk Adrian | Maszczynski Dariusz | 
+2026-12-19 | 19:45 | OSP2 | Bladziak Krzysztof | Barton Aleksander | 
+2026-12-19 | 19:55 | POCZESNA | Szymik Robert | Sikon Mateusz | 
+2026-12-19 | 20:00 | BLACHOWNIA | Pawlik Cezary | Mucha Grzegorz | 
+2026-12-19 | 20:05 | HSC | Gronowski Wojciech | Mugowski Arkadiusz | 
+2026-12-19 | 20:10 | OSP | Natkaniec Michal | Karpiuk Mateusz | 
+2026-12-19 | 20:10 | OSP2 | Stechly Witold | Cierpial Maciej | 
+2026-12-19 | 20:20 | POCZESNA | Fira Damian | Sawicki Grzegorz | 
+2026-12-19 | 20:25 | BLACHOWNIA | Kwiatkowski Kacper | Skorupa Jakub | 
+2026-12-19 | 20:30 | HSC | Sulkowski Karol | Misiak Mateusz | 
+2026-12-19 | 20:30 | OSP | Gesiarz Piotr | Maszczynski Dariusz | 
+2026-12-19 | 20:30 | OSP2 | Kaminski Bogdan | Barton Aleksander | 
+2026-12-19 | 20:45 | BLACHOWNIA | Zmijewski Artur | Mucha Grzegorz | 
+2026-12-19 | 20:45 | POCZESNA | Wiza Roman | Szymik Robert | 
+2026-12-19 | 20:50 | HSC | Piotrowski Tadeusz | Gronowski Wojciech | 
+2026-12-19 | 20:55 | OSP | Panczyk Adrian | Natkaniec Michal | 
+2026-12-19 | 20:55 | OSP2 | Bladziak Krzysztof | Stechly Witold | 
+2026-12-19 | 21:10 | BLACHOWNIA | Pawlik Cezary | Kwiatkowski Kacper | 
+2026-12-19 | 21:10 | POCZESNA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-19 | 21:15 | HSC | Mugowski Arkadiusz | Dabrowski Igor | 
+2026-12-19 | 21:20 | OSP | Karpiuk Mateusz | Malcher Krzysztof | 
+2026-12-19 | 21:20 | OSP2 | Cierpial Maciej | Pabjanczyk Slawomir | 
+2026-12-19 | 21:30 | POCZESNA | Fira Damian | Sikon Mateusz | 
+2026-12-19 | 21:35 | BLACHOWNIA | Skorupa Jakub | Oracz Jacek | 
+2026-12-19 | 21:40 | HSC | Sulkowski Karol | Gronowski Wojciech | 
+2026-12-19 | 21:40 | OSP | Gesiarz Piotr | Natkaniec Michal | 
+2026-12-19 | 21:40 | OSP2 | Kaminski Bogdan | Stechly Witold | 
+2026-12-19 | 21:55 | POCZESNA | Szymik Robert | Adach Rafal | 
+2026-12-19 | 22:00 | BLACHOWNIA | Zmijewski Artur | Kwiatkowski Kacper | 
+2026-12-19 | 22:05 | HSC | Misiak Mateusz | Dabrowski Igor | 
+2026-12-19 | 22:05 | OSP | Maszczynski Dariusz | Malcher Krzysztof | 
+2026-12-19 | 22:05 | OSP2 | Barton Aleksander | Pabjanczyk Slawomir | 
+2026-12-19 | 22:20 | BLACHOWNIA | Mucha Grzegorz | Oracz Jacek | 
+2026-12-19 | 22:20 | POCZESNA | Wiza Roman | Fira Damian | 
+2026-12-19 | 22:30 | HSC | Piotrowski Tadeusz | Mugowski Arkadiusz | 
+2026-12-19 | 22:30 | OSP | Panczyk Adrian | Karpiuk Mateusz | 
+2026-12-19 | 22:30 | OSP2 | Bladziak Krzysztof | Cierpial Maciej | 
+2026-12-19 | 22:45 | BLACHOWNIA | Pawlik Cezary | Skorupa Jakub | 
+2026-12-19 | 22:45 | POCZESNA | Sawicki Grzegorz | Sikon Mateusz | 
+2026-12-19 | 23:00 | HSC | Dabrowski Igor | Mugowski Arkadiusz | 
+2026-12-19 | 23:00 | OSP | Natkaniec Michal | Malcher Krzysztof | 
+2026-12-19 | 23:05 | OSP2 | Kaminski Bogdan | Pabjanczyk Slawomir | 
+2026-12-19 | 23:05 | POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-19 | 23:10 | BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-19 | 23:20 | OSP | Gesiarz Piotr | Karpiuk Mateusz | 
+2026-12-19 | 23:25 | HSC | Piotrowski Tadeusz | Misiak Mateusz | 
+2026-12-19 | 23:30 | OSP2 | Bladziak Krzysztof | Cierpial Maciej | 
+2026-12-19 | 23:30 | POCZESNA | Wiza Roman | Sawicki Grzegorz | 
+2026-12-19 | 23:35 | BLACHOWNIA | Zmijewski Artur | Skorupa Jakub | 
+2026-12-19 | 23:45 | OSP | Maszczynski Dariusz | Panczyk Adrian | 
+2026-12-19 | 23:50 | HSC | Piotrowski Tadeusz | Gronowski Wojciech | 
+2026-12-19 | 23:55 | OSP2 | Bladziak Krzysztof | Barton Aleksander | 
+2026-12-19 | 23:55 | POCZESNA | Sikon Mateusz | Adach Rafal | 
+2026-12-20 | 00:00 | BLACHOWNIA | Mucha Grzegorz | Pawlik Cezary | 
+2026-12-20 | 00:10 | HSC | Mugowski Arkadiusz | Misiak Mateusz | 
+2026-12-20 | 00:10 | OSP | Natkaniec Michal | Gesiarz Piotr | 
+2026-12-20 | 00:15 | OSP2 | Pabjanczyk Slawomir | Cierpial Maciej | 
+2026-12-20 | 00:20 | POCZESNA | Szymik Robert | Sawicki Grzegorz | 
+2026-12-20 | 00:25 | BLACHOWNIA | Kwiatkowski Kacper | Zmijewski Artur | 
+2026-12-20 | 00:35 | HSC | Gronowski Wojciech | Mugowski Arkadiusz | 
+2026-12-20 | 00:35 | OSP | Panczyk Adrian | Malcher Krzysztof | 
+2026-12-20 | 00:35 | OSP2 | Barton Aleksander | Pabjanczyk Slawomir | 
+2026-12-20 | 00:40 | POCZESNA | Fira Damian | Adach Rafal | 
+2026-12-20 | 00:50 | BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 
+2026-12-20 | 00:55 | HSC | Dabrowski Igor | Misiak Mateusz | 
+2026-12-20 | 00:55 | OSP | Maszczynski Dariusz | Karpiuk Mateusz | 
+2026-12-20 | 00:55 | OSP2 | Kaminski Bogdan | Cierpial Maciej | 
+2026-12-20 | 01:05 | POCZESNA | Wiza Roman | Sikon Mateusz | 
+2026-12-20 | 01:10 | BLACHOWNIA | Mucha Grzegorz | Skorupa Jakub | 
+2026-12-20 | 01:20 | HSC | Piotrowski Tadeusz | Mugowski Arkadiusz | 
+2026-12-20 | 01:20 | OSP | Gesiarz Piotr | Malcher Krzysztof | 
+2026-12-20 | 01:20 | OSP2 | Bladziak Krzysztof | Pabjanczyk Slawomir | 
+2026-12-20 | 01:30 | POCZESNA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-20 | 01:35 | BLACHOWNIA | Zmijewski Artur | Oracz Jacek | 
+2026-12-20 | 01:45 | HSC | Dabrowski Igor | Gronowski Wojciech | 
+2026-12-20 | 01:45 | OSP | Natkaniec Michal | Maszczynski Dariusz | 
+2026-12-20 | 01:45 | OSP2 | Kaminski Bogdan | Barton Aleksander | 
+2026-12-20 | 01:55 | POCZESNA | Szymik Robert | Sikon Mateusz | 
+2026-12-20 | 02:00 | BLACHOWNIA | Kwiatkowski Kacper | Mucha Grzegorz | 
+2026-12-20 | 02:10 | HSC | Piotrowski Tadeusz | Dabrowski Igor | 
+2026-12-20 | 02:10 | OSP | Panczyk Adrian | Karpiuk Mateusz | 
+2026-12-20 | 02:10 | OSP2 | Bladziak Krzysztof | Kaminski Bogdan | 
+2026-12-20 | 02:20 | POCZESNA | Fira Damian | Wiza Roman | 
+2026-12-20 | 02:25 | BLACHOWNIA | Pawlik Cezary | Skorupa Jakub | 
+2026-12-20 | 02:35 | HSC | Gronowski Wojciech | Misiak Mateusz | 
+2026-12-20 | 02:35 | OSP | Gesiarz Piotr | Maszczynski Dariusz | 
+2026-12-20 | 02:35 | OSP2 | Barton Aleksander | Cierpial Maciej | 
+2026-12-20 | 02:45 | BLACHOWNIA | Zmijewski Artur | Mucha Grzegorz | 
+2026-12-20 | 02:45 | POCZESNA | Sawicki Grzegorz | Szymik Robert | 
+2026-12-20 | 03:00 | OSP | Natkaniec Michal | Panczyk Adrian | 
+2026-12-20 | 03:10 | BLACHOWNIA | Kwiatkowski Kacper | Pawlik Cezary | 
+2026-12-20 | 03:10 | POCZESNA | Wiza Roman | Adach Rafal | 
+2026-12-20 | 03:25 | OSP | Karpiuk Mateusz | Malcher Krzysztof | 
+2026-12-20 | 03:30 | POCZESNA | Fira Damian | Sikon Mateusz | 
+2026-12-20 | 03:35 | BLACHOWNIA | Skorupa Jakub | Oracz Jacek | 
+2026-12-20 | 03:45 | OSP | Gesiarz Piotr | Panczyk Adrian | 
+2026-12-20 | 03:55 | POCZESNA | Szymik Robert | Adach Rafal | 
+2026-12-20 | 04:00 | BLACHOWNIA | Zmijewski Artur | Pawlik Cezary | 
+2026-12-20 | 04:10 | OSP | Maszczynski Dariusz | Malcher Krzysztof | 
+2026-12-20 | 04:20 | BLACHOWNIA | Mucha Grzegorz | Oracz Jacek | 
+2026-12-20 | 04:20 | POCZESNA | Sawicki Grzegorz | Fira Damian | 
+2026-12-20 | 04:35 | OSP | Natkaniec Michal | Karpiuk Mateusz | 
+2026-12-20 | 04:45 | BLACHOWNIA | Kwiatkowski Kacper | Skorupa Jakub | 
+2026-12-20 | 04:45 | POCZESNA | Wiza Roman | Sikon Mateusz | 
+2026-12-20 | 05:05 | POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-20 | 05:30 | POCZESNA | Sawicki Grzegorz | Wiza Roman | 
+2026-12-20 | 05:55 | POCZESNA | Sikon Mateusz | Adach Rafal | 
+2026-12-20 | 06:20 | POCZESNA | Szymik Robert | Wiza Roman | 
+2026-12-20 | 06:40 | POCZESNA | Fira Damian | Adach Rafal | 
+2026-12-20 | 07:05 | POCZESNA | Sawicki Grzegorz | Sikon Mateusz | 

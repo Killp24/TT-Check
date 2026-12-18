@@ -1,380 +1,381 @@
-# Official TT Elite Series ranking as of 2026-11-04 (updated automatically)
-1	Folwarski Jakub	1468
-2	Felkel Grzegorz	1397
-3	David Petr	1357
-4	Wederlich Damian	1345
-5	Kosowski Jakub	1339
-6	Abbasi Amirreza	1338
-7	Braun Josef	1309
-8	Cyrnek Piotr	1307
-9	Petas Kacper	1302
-10	Grela Artur	1300
-11	Zandecki Jan	1297
-12	Stecyszyn Jakub	1291
-13	Wiecek Adrian	1283
-14	Sklensky Miroslav	1281
-15	Michna Dawid	1271
-16	Kulpa Konrad	1271
-17	Malachowski Michal	1269
-18	Baggaley Andrew	1266
-19	Spanik Tibor	1255
-20	Dosz Adam	1252
-21	Kolasa Szymon	1237
-22	Miastowski Maksymilian	1224
-23	Bak Daniel	1224
-24	Benes Michal	1221
-25	Golebiowski Mateusz	1203
-26	Jadczyk Marcin	1203
-27	Strowski Karol	1201
-28	Witkowski Antoni	1199
-29	Mlynarski Filip	1191
-30	Olejnik Martin	1170
-31	Gawlas Michal	1167
-32	Wloczko Krzysztof	1166
-33	Dosz Slawomir	1164
-34	Kolodziej Krystian	1162
-35	Horejsi Miroslav	1159
-36	Klos Patrik	1158
-37	Murawski Michal	1157
-38	Lovha Mykhailo	1157
-39	Chodorski Piotr	1155
-40	Kuzmicz Jakub	1151
-41	Domin Maciej	1151
-42	Nowalinski Maciej	1144
-43	Martinko Tomas	1143
-44	Glazowski Kacper	1133
-45	Lis Daniel	1131
-46	Poliniewicz Grzegorz	1126
-47	Gorak Daniel	1126
-48	Staszczyk Konrad	1125
-49	Prokopcov Dimitrij	1119
-50	Chrzescian Radoslaw	1106
-51	Jendrzejewski Patryk	1105
-52	Spychala Adrian	1099
-53	Olbrycht Michal	1097
-54	Balcerzak Marcin	1087
-55	Kwapis Jakub	1087
-56	Daniel Artur	1085
-57	Chmielowski Jakub	1084
-58	Vrablik Jiri	1083
-59	Urbanek Jan	1080
-60	Sokolowski Lukasz	1080
-61	Jarocki Lukasz	1078
-62	Nadolski Lukasz	1072
-63	Kapik Krzysztof	1067
-64	Szymanski Filip	1066
-65	Jadam Dawid	1062
-66	Filbrandt Tomasz	1052
-67	Sporek Szymon	1050
-68	Kolek Maciej	1046
-69	Kostal Daniel	1040
-70	Marek David	1035
-71	Kulczycki Alan	1031
-72	Rutkowski Mateusz	1030
-73	Seroka Szymon	1026
-74	Maslowski Jakub	1021
-75	Kosmal Dawid	1020
-76	Adamiak Grzegorz	1012
-77	Mitas Jacek	1010
-78	Marchlewski Marcin	1008
-79	Ufnal Mateusz	999
-80	Szurlej Kacper	987
-81	Lewandowski Patryk	981
-82	Wos Alan	972
-83	Czerwinski Bartosz	972
-84	Twardowski Szymon	971
-85	Sawczak Jr Milosz	967
-86	Perzynski Przemyslaw	959
-87	Kufel Karol	956
-88	Woskowicz Marcin	954
-89	Chlodnicki Piotr	954
-90	Wisniewski Karol	951
-91	Gromek Artur	944
-92	Pietraszko Lukasz	943
-93	Kurowski Kamil	937
-94	Kaczmarek Krzysztof	926
-95	Zochniak Jakub	926
-96	Blocho Przemyslaw	921
-97	Krzyzanowski Michal	913
-98	Kesik Gracjan	899
-99	Stapor Rafal	897
-100	Szafranek Piotr	897
-101	Belik Simon	893
-102	Niemiec Krzysztof	893
-103	Brud Szymon	890
-104	Czernik Mateusz	876
-105	Lilien Aleksander	873
-106	Utylski Rafal	870
-107	Nadolny Jakub	868
-108	Kostyk Kamil	864
-109	Sobel Artur	863
-110	Rudomina Kamil	858
-111	Linek Adam	851
-112	Malinowski Radoslaw	851
-113	Baran Sebastian	850
-114	Smoter Adam	848
-115	Makajew Maciej	839
-116	Witkowski Jakub	834
-117	Marcinowski Krzysztof	825
-118	Mleczko Bartlomiej	822
-119	Solilo Dominik	822
-120	Woskowicz Mateusz	819
-121	Kukawka Milosz	819
-122	Wasilewski Damian	818
-123	Sulkowski Bartek	814
-124	Piecowski Milosz	814
-125	Wandachowicz Michal	813
-126	Durda Michal	810
-127	Lamperski Jakub	807
-128	Minda Michal	803
-129	Piotrowski Tadeusz	803
-130	Murawski Daniel	802
-131	Durak Kamil	800
-132	Cichocki Aleksander	793
-133	Kwodawski Bartosz	792
-134	Kujawa Filip	791
-135	Glanowski Jakub	773
-136	Zemla Piotr	770
-137	Pawlowski Krzysztof	768
-138	Krawczyk Jakub	768
-139	Myszewski Adrian	768
-140	Wrobel Dariusz	766
-141	Baca Jaroslav	766
-142	Wozniak Jakub	765
-143	Maruszak Piotr	762
-144	Hetnar Krzysztof	761
-145	Krcil Frantisek	759
-146	Slawinski Kacper	756
-147	Radlo Szymon	754
-148	Dzida Karol	751
-149	Dabrowski Igor	750
-150	Sikora Filip	746
-151	Olejnik Mikolaj	743
-152	Jedrzejak Patryk	742
-153	Wawrosz Pavel	742
-154	Grela Pawel	742
-155	Pilch Aleksander	742
-156	Wichowski Grzegorz	740
-157	Michalczyk Jakub	740
-158	Gaik Krystian	738
-159	Szlubowski Dariusz	738
-160	Kotyl Krzysztof	737
-161	Kotyl Wojciech	737
-162	Sojka Stanislaw	736
-163	Cioch Blazej	731
-164	Niezgoda Rostislav	728
-165	Misiak Mateusz	722
-166	Nagel Kacper	721
-167	Gasiorski Pawel	720
-168	Wieczerzak Jacek	714
-169	Rusnak Ales	714
-170	Klag Wiktor	714
-171	Stodolica Mikolaj	713
-172	Kaczynski Piotr	713
-173	Pytlas Wojciech	712
-174	Kratochvil Michal	711
-175	Burkacki Mateusz	709
-176	Swider Dariusz	703
-177	Mugowski Arkadiusz	703
-178	Klocek Kamil	702
-179	Warpas Blazej	699
-180	Krukar Piotr	698
-181	Iwasyszyn Wojciech	697
-182	Kowol Marek	697
-183	Wojewodka Michal	695
-184	Nosiadek Jakub	694
-185	Oracz Michal	693
-186	Gronowski Wojciech	693
-187	Skop Szymon	692
-188	Lebek Marian	688
-189	Eliasz Adrian	688
-190	Kalinowski Mateusz	688
-191	Guzik Michal	687
-192	Makowski Kacper	685
-193	Trela Mateusz	684
-194	Witczak Filip	682
-195	Marchlewski Kacper	678
-196	Schaniel Krzysztof	678
-197	Szostok Sebastian	678
-198	Szymanski Igor	674
-199	Polok Pawel	674
-200	Lach Marcin	672
-201	Wojtaszczyk Wojciech	672
-202	Zagajewski Mateusz	671
-203	Skotniczny Rafal	671
-204	Marud Grzegorz	669
-205	Pisarczyk Tomasz	669
-206	Kasperski Adam	668
-207	Niemiec Rafal	664
-208	Idaczyk Dominik	662
-209	Gluszek Wojciech	660
-210	Skrla Jiri	657
-211	Mrugala Bartlomiej	655
-212	Golaszewski Kuba	654
-213	Guminski Krzysztof	653
-214	Strus Piotr	652
-215	Szymik Robert	648
-216	Zwolinski Mariusz	647
-217	Kostepski Robert	641
-218	Glica Rafal	633
-219	Dlugaj Rafal	633
-220	Szoltysek Artur	631
-221	Jozefiak Michal	631
-222	Tkocz Marek	629
-223	Smolka Kamil	628
-224	Morawiec Daniel	627
-225	Kotwica Dawid	626
-226	Sinicki Maciej	625
-227	Kowalczyk Marcin	622
-228	Paszkiewicz Michal	621
-229	Sulkowski Karol	620
-230	Ruszkiewicz Adam	620
-231	Skorski Michal	618
-232	Przewlocki Jacek	617
-233	Rolak Jaroslaw	616
-234	Staniszewski Piotr	615
-235	Piecowski Miroslaw	615
-236	Fabis Adrian	615
-237	Gamrot Patryk	613
-238	Ostachowski Piotr	613
-239	Pokorny Adam	613
-240	Kurek Pawel	609
-241	Adamus Pawel	609
-242	Ptak Wiktor	609
-243	Malcherek Adam	605
-244	Juzek Sebastian	604
-245	Baranowski Jakub	604
-246	Jadach Oskar	604
-247	Pruszkowski Jakub	603
-248	Lukaszewski Mikolaj	603
-249	Idaczyk Rafal	603
-250	Molenda Dariusz	600
-251	Brozek Piotr	598
-252	Krupa Sebastian	596
-253	Wisniewski Bartlomiej	596
-254	Wiciok Piotr	595
-255	Baron Mariusz	595
-256	Urban Wojciech	593
-257	Bernacki Lukasz	593
-258	Juszczyk Krzysztof	591
-259	Zielinski Marcin	591
-260	Sobel Bartosz	590
-261	Adamus Kacper	589
-262	Skwierz Jakub	589
-263	Jablonski Karol	588
-264	Jesiek Jakub	581
-265	Adamus Mariusz	578
-266	Koczyba Mariusz	574
-267	Orszulik Jan	572
-268	Badura Jaroslaw	570
-269	Wojcik Rafal	570
-270	Tkaczyk Henryk	567
-271	Piechnik Roman	565
-272	Gajda Rafal	562
-273	Wrzalik Tomasz	561
-274	Poloszczanski Dawid	561
-275	Wnek Stanislaw	559
-276	Adach Rafal	559
-277	Pelka Jerzy	559
-278	Rozum Dawid	553
-279	Oracz Jacek	551
-280	Oracz Lukasz	549
-281	Zmijewski Artur	548
-282	Skuril Michal	548
-283	Kocik Tomasz	548
-284	Wiza Roman	545
-285	Szczepanek Blazej	544
-286	Suchecki Waclaw	542
-287	Madej Boguslaw	542
-288	Mecik Patryk	538
-289	Zelezik Jacek	538
-290	Fomin Yurij	534
-291	Gesiarz Piotr	533
-292	Fira Damian	533
-293	Warzecha Miroslaw	532
-294	Krezel Andrzej	531
-295	Jablonski Filip	527
-296	Szydlo Aleksander	526
-297	Przewlocki Piotr	521
-298	Stepien Damian	519
-299	Kaczmarek Jakub	518
-300	Gumulinski Piotr	518
-301	Sikora Mariusz	515
-302	Dytko Dawid	512
-303	Burkacki Adrian	510
-304	Vincenec Oliver	510
-305	Kubiak Artur	508
-306	Twarog Mariusz	507
-307	Michalski Jakub	507
-308	Szczepanski Mateusz	506
-309	Krutak Michal	499
-310	Nocun Zbigniew	498
-311	Pawlik Cezary	493
-312	Mucha Grzegorz	492
-313	Sokolowski Oliwier	492
-314	Glanowski Waldemar	480
-315	Sobkow Zbigniew	479
-316	Malecha Maciej	478
-317	Jedrzejowski Oskar	475
-318	Jurowicz Grzegorz	474
-319	Skorupa Jakub	473
-320	Lojtek Tomasz	470
-321	Tobiasz Wojciech	466
-322	Lewczuk Miroslaw	463
-323	Sikon Mateusz	463
-324	Jendrysik Dawid	463
-325	Sawicki Grzegorz	458
-326	Leczycki Mariusz	454
-327	Pacia Bartlomiej	453
-328	Nowak Jakub	445
-329	Buczynski Witold	441
-330	Cesarz Milosz	438
-331	Gudzik Krystian	431
-332	Boryszko Piotr	429
-333	Fomin Andriej	429
-334	Delikatny Kamil	427
-335	Brunner Marian	420
-336	Sokolowski Oskar	417
-337	Wolny Michal	417
-338	Slosarczyk Pawel	414
-339	Jozala Waldemar	411
-340	Panczyk Adrian	410
-341	Rus Maksymilian	408
-342	Szurgot Andrzej	406
-343	Janus Slawomir	400
-344	Karpiuk Mateusz	396
-345	Cyndera Jakub	395
-346	Kumor Michal	391
-347	Kowalski Kamil	387
-348	Baran Mateusz	382
-349	Gorski Przemyslaw	382
-350	Bluszcz Tomasz	380
-351	Malcher Krzysztof	379
-352	Polanski Pawel	374
-353	Komandzik Rafal	366
-354	Scigany Dariusz	359
-355	Pyrek Dawid	357
-356	Bartosik Dominik	344
-357	Wozniczka Marcin	339
-358	Natkaniec Michal	338
-359	Kwiatkowski Kacper	334
-360	Skupinski Arkadiusz	304
-361	Ogon Rafal	301
-362	Michalik Jerzy	291
-363	Chojnacki Pawel	276
-364	Machelski Michal	244
-365	Mista Sylwester	237
-366	Staniczek Adam	231
-367	Bladziak Krzysztof	230
-368	Debski Jerzy	226
-369	Frank Roman	199
-370	Gabrys Dariusz	179
-371	Pyda Lukasz	170
-372	Stechly Witold	169
-373	Maszczynski Dariusz	145
-374	Lamer Maciej	115
-375	Kucharek Jerzy	106
-376	Rybak Kazimierz	53
-377	Barton Aleksander	47
-378	Przebierala Tomasz	16
-379	Kordaszewski Tomasz	-2
+# Official TT Elite Series ranking as of 2026-12-18 (updated automatically)
+# rank | name | elo | site player id
+1	Folwarski Jakub	1481	224
+2	Wederlich Damian	1400	324
+3	Felkel Grzegorz	1373	41
+4	David Petr	1368	82
+5	Dosz Adam	1334	96
+6	Zandecki Jan	1333	94
+7	Kosowski Jakub	1331	112
+8	Abbasi Amirreza	1313	197
+9	Cyrnek Piotr	1313	144
+10	Jadczyk Marcin	1306	31
+11	Grela Artur	1300	100
+12	Stecyszyn Jakub	1299	517
+13	Kolodziej Krystian	1298	305
+14	Wiecek Adrian	1288	319
+15	Michna Dawid	1285	216
+16	Kulpa Konrad	1271	89
+17	Baggaley Andrew	1266	90
+18	Miastowski Maksymilian	1266	103
+19	Bialek, Artur	1253	10637
+20	Petas Kacper	1249	361
+21	Malachowski Michal	1246	345
+22	Kolasa Szymon	1237	190
+23	Sklensky Miroslav	1229	175
+24	Bak Daniel	1224	446
+25	Braun Josef	1214	30
+26	Benes Michal	1213	177
+27	Golebiowski Mateusz	1203	312
+28	Strowski Karol	1201	511
+29	Witkowski Antoni	1199	77
+30	Murawski Michal	1194	293
+31	Spanik Tibor	1191	10576
+32	Dosz Slawomir	1189	353
+33	Lovha Mykhailo	1181	10632
+34	Klos Patrik	1179	176
+35	Mlynarski Filip	1163	292
+36	Wloczko Krzysztof	1163	362
+37	Kuzmicz Jakub	1162	128
+38	Horejsi Miroslav	1159	10562
+39	Olejnik Martin	1156	32
+40	Chodorski Piotr	1155	87
+41	Gawlas Michal	1148	467
+42	Domin Maciej	1146	231
+43	Martinko Tomas	1134	519
+44	Nowalinski Maciej	1134	487
+45	Glazowski Kacper	1133	475
+46	Lis Daniel	1131	147
+47	Staszczyk Konrad	1123	178
+48	Prokopcov Dimitrij	1119	10575
+49	Sokolowski Lukasz	1099	344
+50	Olbrycht Michal	1090	464
+51	Balcerzak Marcin	1087	220
+52	Poliniewicz Grzegorz	1087	160
+53	Daniel Artur	1085	108
+54	Kwapis Jakub	1085	360
+55	Chrzescian Radoslaw	1083	379
+56	Vrablik Jiri	1083	8561
+57	Spychala Adrian	1080	278
+58	Urbanek Jan	1080	454
+59	Jarocki Lukasz	1078	303
+60	Chmielowski Jakub	1072	6549
+61	Jendrzejewski Patryk	1071	169
+62	Szymanski Filip	1066	154
+63	Kapik Krzysztof	1061	45
+64	Kolek Maciej	1061	9572
+65	Kostal Daniel	1061	10566
+66	Jadam Dawid	1060	10563
+67	Sporek Szymon	1050	214
+68	Mitas Jacek	1041	10568
+69	Marek David	1035	463
+70	Marchlewski Marcin	1031	234
+71	Maslowski Jakub	1021	314
+72	Kosmal Dawid	1020	6562
+73	Adamiak Grzegorz	1005	75
+74	Ufnal Mateusz	999	6520
+75	Filbrandt Tomasz	997	202
+76	Pietraszko Lukasz	986	294
+77	Perzynski Przemyslaw	983	450
+78	Lewandowski Patryk	981	4
+79	Szurlej Kacper	968	6548
+80	Sawczak Jr Milosz	967	430
+81	Kukawka Milosz	960	9575
+82	Wisniewski Karol	960	299
+83	Zochniak Jakub	960	47
+84	Rutkowski Mateusz	956	43
+85	Chlodnicki Piotr	954	325
+86	Woskowicz Marcin	954	229
+87	Czerwinski Bartosz	947	318
+88	Gromek Artur	944	9568
+89	Kurowski Kamil	937	6544
+90	Wos Alan	937	9589
+91	Czernik Mateusz	930	432
+92	Kaczmarek Krzysztof	930	120
+93	Krzyzanowski Michal	930	429
+94	Utylski Rafal	930	5
+95	Wandachowicz Michal	930	6545
+96	Brud Szymon	907	6541
+97	Nadolny Jakub	906	10617
+98	Kesik Gracjan	902	6543
+99	Kufel Karol	900	10608
+100	Szafranek Piotr	897	198
+101	Belik Simon	893	6532
+102	Niemiec Krzysztof	893	188
+103	Kostyk Kamil	886	7565
+104	Sulkowski Bartek	886	9582
+105	Lamperski Jakub	885	136
+106	Lilien Aleksander	873	181
+107	Blocho Przemyslaw	869	492
+108	Sobel Artur	863	250
+109	Mleczko Bartlomiej	859	225
+110	Baran Sebastian	849	115
+111	Solilo Dominik	845	9579
+112	Kujawa Filip	840	508
+113	Makajew Maciej	839	36
+114	Stapor Rafal	838	9581
+115	Skorko Bartlomiej	837	396
+116	Smoter Adam	835	10626
+117	Witkowski Jakub	834	127
+118	Marcinowski Krzysztof	825	187
+119	Minda Michal	823	183
+120	Wasilewski Damian	821	476
+121	Rudomina Kamil	817	245
+122	Glanowski Jakub	811	59
+123	Piecowski Milosz	810	518
+124	Linek Adam	808	50
+125	Murawski Daniel	802	389
+126	Malinowski Radoslaw	801	409
+127	Woskowicz Mateusz	795	7576
+128	Wrobel Dariusz	794	520
+129	Krcil Frantisek	792	346
+130	Mugowski Arkadiusz	775	38
+131	Michalczyk Jakub	769	6561
+132	Krawczyk Jakub	768	109
+133	Baca Jaroslav	766	6537
+134	Szlubowski Dariusz	762	489
+135	Maruszak Piotr	758	196
+136	Wozniak Jakub	757	341
+137	Radlo Szymon	754	300
+138	Pilch Aleksander	753	10610
+139	Olejnik Mikolaj	749	6557
+140	Grela Pawel	742	334
+141	Wawrosz Pavel	742	9586
+142	Kwodawski Bartosz	741	2
+143	Gaik Krystian	738	355
+144	Kotyl Krzysztof	737	132
+145	Kotyl Wojciech	737	167
+146	Dabrowski Igor	736	304
+147	Trela Mateusz	731	474
+148	Cioch Blazej	730	392
+149	Dzida Karol	729	135
+150	Misiak Mateusz	727	48
+151	Eliasz Adrian	726	28
+152	Klocek Kamil	722	9571
+153	Nagel Kacper	721	6536
+154	Rolak Jaroslaw	720	192
+155	Sulkowski Karol	716	9583
+156	Klag Wiktor	714	6540
+157	Nosiadek Jakub	711	10572
+158	Zwolinski Mariusz	705	451
+159	Piotrowski Tadeusz	703	106
+160	Sinicki Maciej	701	46
+161	Kotwica Dawid	698	64
+162	Myszewski Adrian	697	478
+163	Skorski Michal	697	295
+164	Gronowski Wojciech	688	7560
+165	Kalinowski Mateusz	688	153
+166	Skop Szymon	684	56
+167	Pisarczyk Tomasz	681	6528
+168	Kowol Marek	679	121
+169	Zagajewski Mateusz	671	222
+170	Iwasyszyn Wojciech	667	179
+171	Golaszewski Kuba	662	9567
+172	Idaczyk Dominik	662	143
+173	Marchlewski Kacper	661	52
+174	Mrugala Bartlomiej	661	9576
+175	Szoltysek Artur	660	337
+176	Warpas Blazej	659	9585
+177	Guminski Krzysztof	653	386
+178	Przewlocki Jacek	652	448
+179	Fabis Adrian	650	477
+180	Gluszek Wojciech	650	374
+181	Jablonski Filip	650	5518
+182	Makowski Kacper	650	133
+183	Piecowski Miroslaw	650	335
+184	Poloszczanski Dawid	650	364
+185	Staniszewski Piotr	650	141
+186	Suchecki Waclaw	650	369
+187	Wisniewski Bartlomiej	650	298
+188	Wnek Stanislaw	650	5520
+189	Adamus Pawel	649	268
+190	Burkacki Mateusz	649	24
+191	Cichocki Aleksander	649	9561
+192	Dlugaj Rafal	649	10620
+193	Durak Kamil	649	53
+194	Durda Michal	649	10594
+195	Gasiorski Pawel	649	330
+196	Guzik Michal	649	10598
+197	Hetnar Krzysztof	649	6521
+198	Jedrzejak Patryk	649	331
+199	Kaczynski Piotr	649	7556
+200	Kasperski Adam	649	240
+201	Kowalczyk Marcin	649	232
+202	Krukar Piotr	649	10611
+203	Lach Marcin	649	10591
+204	Lukaszewski Mikolaj	649	6552
+205	Marud Grzegorz	649	494
+206	Niemiec Rafal	649	10570
+207	Oracz Michal	649	390
+208	Polok Pawel	649	10602
+209	Pytlas Wojciech	649	6529
+210	Rusnak Ales	649	6523
+211	Slawinski Kacper	649	296
+212	Sojka Stanislaw	649	387
+213	Swider Dariusz	649	10616
+214	Szymik Robert	649	66
+215	Wichowski Grzegorz	649	504
+216	Wieczerzak Jacek	649	9587
+217	Witczak Filip	649	488
+218	Wojewodka Michal	649	7575
+219	Wojtaszczyk Wojciech	649	8571
+220	Zemla Piotr	649	486
+221	Lebek Marian	645	6533
+222	Kostepski Robert	641	7558
+223	Szostok Sebastian	638	490
+224	Skotniczny Rafal	635	342
+225	Glica Rafal	633	9566
+226	Jozefiak Michal	631	10612
+227	Ptak Wiktor	631	10584
+228	Kurek Pawel	625	8572
+229	Juszczyk Krzysztof	622	366
+230	Pruszkowski Jakub	622	316
+231	Malcherek Adam	615	10625
+232	Smolka Kamil	615	7569
+233	Strus Piotr	614	378
+234	Gamrot Patryk	613	495
+235	Jadach Oskar	613	126
+236	Ostachowski Piotr	613	514
+237	Tkocz Marek	613	6535
+238	Koczyba Mariusz	607	241
+239	Pelka Jerzy	607	321
+240	Morawiec Daniel	606	332
+241	Oracz Lukasz	606	371
+242	Brozek Piotr	605	10561
+243	Baranowski Jakub	604	7561
+244	Badura Jaroslaw	603	6564
+245	Urban Wojciech	602	7573
+246	Paszkiewicz Michal	601	7555
+247	Adamus Kacper	598	372
+248	Jablonski Karol	594	4518
+249	Jesiek Jakub	592	8564
+250	Sobel Bartosz	590	9577
+251	Bernacki Lukasz	589	142
+252	Baron Mariusz	586	343
+253	Ruszkiewicz Adam	585	6551
+254	Wiza Roman	580	320
+255	Krupa Sebastian	579	452
+256	Orszulik Jan	579	8563
+257	Schaniel Krzysztof	574	266
+258	Wrzalik Tomasz	565	512
+259	Szymanski Igor	564	10582
+260	Fomin Yurij	561	237
+261	Piechnik Roman	560	10604
+262	Wiciok Piotr	557	10615
+263	Wojcik Rafal	555	395
+264	Rozum Dawid	553	6550
+265	Gajda Rafal	552	9563
+266	Idaczyk Rafal	550	383
+267	Skuril Michal	548	10595
+268	Sokolowski Oliwier	545	9578
+269	Adamus Mariusz	543	328
+270	Adach Rafal	540	7559
+271	Dytko Dawid	536	381
+272	Malecha Maciej	532	272
+273	Pelczar, Dawid	532	10638
+274	Tkaczyk Henryk	527	6559
+275	Mecik Patryk	526	350
+276	Szydlo Aleksander	526	9584
+277	Krolak, Arkadiusz	523	10634
+278	Madej Boguslaw	523	309
+279	Fira Damian	519	358
+280	Gumulinski Piotr	518	380
+281	Kaczmarek Jakub	518	63
+282	Przewlocki Piotr	518	5519
+283	Goniowski, Piotr	508	10633
+284	Twarog Mariusz	507	6560
+285	Szczepanski Mateusz	506	7571
+286	Burkacki Adrian	504	7562
+287	Panczyk Adrian	504	5523
+288	Lojtek Tomasz	502	54
+289	Vincenec Oliver	501	6539
+290	Buczynski Witold	493	327
+291	Sawicki Grzegorz	491	367
+292	Juzek Sebastian	490	6531
+293	Nowak Jakub	488	65
+294	Michalski Jakub	477	67
+295	Sobkow Zbigniew	474	10585
+296	Tobiasz Wojciech	473	269
+297	Jendrysik Dawid	472	259
+298	Jurowicz Grzegorz	465	6538
+299	Madry, Michal	464	10646
+300	Slosarczyk Pawel	463	6534
+301	Pacia Bartlomiej	453	329
+302	Cesarz Milosz	450	323
+303	Chojnacki Pawel	450	7563
+304	Glanowski Waldemar	450	287
+305	Grabowski, Piotr	450	10640
+306	Jozala Waldemar	450	322
+307	Komandzik Rafal	450	10609
+308	Kowalski Kamil	450	10600
+309	Kumor Michal	450	365
+310	Ogon Rafal	450	384
+311	Rus Maksymilian	450	8570
+312	Sikon Mateusz	450	10590
+313	Sikora, Fabian	450	10636
+314	Sokolowski Oskar	450	8573
+315	Fomin Andriej	449	7564
+316	Gesiarz Piotr	449	9564
+317	Jedrzejowski Oskar	449	10564
+318	Kocik Tomasz	449	10597
+319	Krezel Andrzej	449	10587
+320	Krutak Michal	449	9574
+321	Kubiak Artur	449	510
+322	Leczycki Mariusz	449	10614
+323	Molenda Dariusz	449	431
+324	Mucha Grzegorz	449	10586
+325	Nocun Zbigniew	449	385
+326	Oracz Jacek	449	6546
+327	Pawlik Cezary	449	6526
+328	Sikora Mariusz	449	439
+329	Skorupa Jakub	449	8567
+330	Warzecha Miroslaw	449	506
+331	Zelezik Jacek	449	8566
+332	Zielinski Marcin	449	10613
+333	Zmijewski Artur	449	10601
+334	Zawistowski, Krystian	446	10635
+335	Gudzik Krystian	431	10605
+336	Lewczuk Miroslaw	424	307
+337	Szurgot Andrzej	409	10606
+338	Karpiuk Mateusz	405	10592
+339	Delikatny Kamil	396	308
+340	Brunner Marian	393	436
+341	Cyndera Jakub	391	7557
+342	Malcher Krzysztof	391	10588
+343	Pyrek Dawid	391	394
+344	Wolny Michal	390	382
+345	Maduzia, Leszek	386	10645
+346	Janus Slawomir	381	6563
+347	Michalik Jerzy	376	377
+348	Polanski Pawel	374	497
+349	Baran Mateusz	360	10599
+350	Bartosik Dominik	340	10619
+351	Kwiatkowski Kacper	335	10596
+352	Wozniczka Marcin	334	6558
+353	Francka, Lukasz	324	10639
+354	Natkaniec Michal	320	6530
+355	Uniszewski, Mariusz	320	10643
+356	Pabjanczyk, Slawomir	314	10642
+357	Machelski Michal	309	5521
+358	Skupinski Arkadiusz	289	351
+359	Staniczek Adam	268	500
+360	Mista Sylwester	237	333
+361	Zimnik, Grzegorz	232	10644
+362	Debski Jerzy	226	10589
+363	Bladziak Krzysztof	208	10624
+364	Frank Roman	205	10623
+365	Konopka, Marcin	199	10641
+366	Malcher, Marcin	193	10648
+367	Gabrys Dariusz	179	10607
+368	Pyda Lukasz	170	352
+369	Lamer Maciej	158	348
+370	Zielinski, Szymon	156	10649
+371	Maszczynski Dariusz	154	7566
+372	Stechly Witold	149	6556
+373	Kaminski, Bogdan	136	10650
+374	Cierpial, Maciej	126	10647
+375	Kucharek Jerzy	106	8569
+376	Rybak Kazimierz	53	8568
+377	Barton Aleksander	40	8565
+378	Kordaszewski Tomasz	29	10603
+379	Przebierala Tomasz	9	376
