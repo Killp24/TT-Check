@@ -1,7 +1,8 @@
-"""Quick update for TT-Check: reads only today's tournament pages.
+"""Quick update for TT-Check: reads nearby tournament pages.
 
-Each tournament posts one page with its group's schedule and results, so this
-costs about 60 requests instead of the ~370 that the full player sweep needs.
+The site lists groups at /tournaments/?ttes_tournament=ID. Each page has the
+group's schedule and results, so this costs a few dozen requests instead of the
+full player sweep.
 
 Writes schedule.txt (times + results) and merges finished matches into
 official.txt. Run every 30 minutes by .github/workflows/fast-update.yml.
@@ -18,7 +19,8 @@ except Exception:
 
 BASE = "https://www.tt-series.com/"
 UA = {"User-Agent": "Mozilla/5.0 (TT-Check updater)"}
-WANTED = {(NOW_PL + timedelta(days=k)).date() for k in (-1, 0, 1)}
+# Include the morning after a late night card (listing date can be day+1 at 01:30).
+WANTED = {(NOW_PL + timedelta(days=k)).date() for k in (-1, 0, 1, 2)}
 OFFICIAL_MARK = "Official results"
 SCHEDULE_MARK = "Match schedule"
 
@@ -46,11 +48,13 @@ def rows(page):
 def parse_sets(cell):
     """Player 1's sets and player 2's sets once a best-of-five is over.
 
-    The site writes 3/1. Older pages wrote 3:1 or 3-1. A row counts when one
+    New tournament pages put the set score first, then point scores in a nested
+    div (3:0 plus 11:4, …). Stripping tags yields 3:011:4,…, so read the leading
+    set pair. Older pages wrote 3/1, 3:1, or 3-1 alone. A row counts when one
     side has reached 3 and the sides are not tied. 1/2 is still in progress.
     """
     res = re.sub(r"\s", "", cell or "")
-    m = re.fullmatch(r"(\d)[:\-/](\d)", res)
+    m = re.match(r"(\d)[:\-/](\d)", res)
     if not m:
         return None
     a, b = int(m.group(1)), int(m.group(2))
@@ -88,6 +92,8 @@ def match_date(day, hm, first, night=False):
     A night page is dated the evening it was posted. Rows at 01:30 are the
     next morning. A page that starts before midnight and later shows 00:30
     rolls forward the same way. Morning pages stay on the posted date.
+    New /tournaments/ cards already publish the calendar date of the session,
+    so callers that pass that listing date should keep night=False.
     """
     hm = (hm or "").zfill(5)
     first = (first or hm).zfill(5)
@@ -99,7 +105,7 @@ def match_date(day, hm, first, night=False):
 
 
 def finished_from_page(page, day, canon, night=False):
-    """Return (date, time, p1, p2, sets or None) for each match row."""
+    """Legacy WordPress result posts: time, order, p1, p2, score."""
     first = None
     found = []
     for c in rows(page):
@@ -109,6 +115,108 @@ def finished_from_page(page, day, canon, night=False):
             sets = parse_sets(c[4]) if len(c) > 4 else None
             found.append((match_date(day, hm, first, night), hm, fix_name(c[2], canon), fix_name(c[3], canon), sets))
     return found
+
+
+def finished_from_tournament(page, day, canon):
+    """Modern /tournaments/?ttes_tournament= pages.
+
+    Schedule rows are: number, time, player 1, score, player 2.
+    The listing date is already the calendar day of the session.
+    """
+    first = None
+    found = []
+    for c in rows(page):
+        if len(c) < 5:
+            continue
+        if not (re.fullmatch(r"\d+", c[0]) and re.fullmatch(r"\d{1,2}:\d{2}", c[1])):
+            continue
+        if not c[2] or not c[4]:
+            continue
+        hm = c[1].zfill(5)
+        first = first or hm
+        sets = parse_sets(c[3])
+        found.append((match_date(day, hm, first, night=False), hm,
+                      fix_name(c[2], canon), fix_name(c[4], canon), sets))
+    return found
+
+
+def parse_tournament_card(article):
+    """Return (url, day, title) from one listing card, or None."""
+    # Date-filtered listings append &#038;ttes_mod_date=… onto the detail link.
+    href = re.search(
+        r'href="(https://www\.tt-series\.com/tournaments/\?ttes_tournament=\d+)(?:&(?:amp;|#038;)?[^"]*)?"',
+        article)
+    date = re.search(r'class="date">\s*(\d{4}-\d{2}-\d{2})\s*·\s*(\d{1,2}:\d{2})', article)
+    title = re.search(r"<h3>\s*([^<]+?)\s*</h3>", article)
+    if not href or not date:
+        return None
+    try:
+        day = datetime.strptime(date.group(1), "%Y-%m-%d").date()
+    except ValueError:
+        return None
+    raw = html.unescape(title.group(1)).strip() if title else ""
+    # "7412. Result 19.12.2026 - night tournament HSC" -> "night tournament HSC"
+    slug = re.sub(r"^\d+\.\s*Result\s+\d{1,2}\.\d{1,2}\.\d{4}\s*[–-]\s*", "", raw, flags=re.I).strip()
+    if not slug:
+        slug = raw or "tournament"
+    tid = re.search(r"ttes_tournament=(\d+)", href.group(1)).group(1)
+    url = BASE + "tournaments/?ttes_tournament=" + tid
+    return url, day, slug
+
+
+def list_tournaments(wanted, max_pages=8):
+    """Collect tournament detail URLs whose listing date is in `wanted`."""
+    posts, pages_seen, seen = [], 0, set()
+    # Prefer a direct date filter when the window is small.
+    dates = sorted(wanted)
+    for day in dates:
+        pages_seen += 1
+        lst = get(BASE + "tournaments/?ttes_mod_date=" + day.isoformat())
+        for art in re.findall(r'<article class="event">(.*?)</article>', lst or "", flags=re.S | re.I):
+            parsed = parse_tournament_card(art)
+            if not parsed:
+                continue
+            url, card_day, slug = parsed
+            if card_day not in wanted or url in seen:
+                continue
+            seen.add(url)
+            posts.append((url, card_day, slug))
+
+    # Fallback: paginate newest-first if the date filter returned nothing.
+    if posts:
+        return posts, pages_seen
+
+    for pg in range(1, max_pages + 1):
+        pages_seen += 1
+        path = "tournaments/" if pg == 1 else f"tournaments/?ttes_mod_page={pg}"
+        lst = get(BASE + path)
+        dates_here = set()
+        for art in re.findall(r'<article class="event">(.*?)</article>', lst or "", flags=re.S | re.I):
+            parsed = parse_tournament_card(art)
+            if not parsed:
+                continue
+            url, day, slug = parsed
+            dates_here.add(day)
+            if day in wanted and url not in seen:
+                seen.add(url)
+                posts.append((url, day, slug))
+        if dates_here and max(dates_here) < min(wanted) and {d for _, d, _ in posts} >= wanted:
+            break
+    return posts, pages_seen
+
+
+def tournament_title(page, fallback):
+    text = html.unescape(page or "")
+    t = re.search(r"Result\s+[\d.]+\s*[–-]\s*([^<|]+?)\s*(?:<|\||$)", text, flags=re.I)
+    if t:
+        return re.sub(r"\s*[–-]\s*International TT Series.*$", "", t.group(1)).strip()
+    # Modern detail header: "POCZESNA – Turniej · 01:30" (skip the site chrome "Tournaments")
+    for h in re.findall(r"<h[123][^>]*>\s*([^<]+?)\s*</h[123]>", page or "", flags=re.I):
+        name = html.unescape(h).strip()
+        if not name or name.lower() in ("tournaments", "rankings", "players"):
+            continue
+        return re.sub(r"\s*[–-]\s*Turniej.*$", "", name).strip() or fallback
+    return fallback
 
 
 def split_doc(text):
@@ -248,32 +356,19 @@ def main():
         print("ratings.txt missing; run the full update first")
         return 0
 
-    posts, pages_seen = [], 0
-    for pg in range(1, 8):
-        lst = get(BASE + "category/turnieje/" + (f"page/{pg}/" if pg > 1 else ""))
-        pages_seen += 1
-        found = re.findall(r'href="(https://www\.tt-series\.com/(\d+)-result-(\d{1,2})-(\d{1,2})-(\d{4})-([^"/]+)/?)"', lst)
-        dates_here = set()
-        for url, num, d, m, y, slug in found:
-            try:
-                day = datetime(int(y), int(m), int(d)).date()
-            except ValueError:
-                continue
-            dates_here.add(day)
-            if day in WANTED and url not in [p[0] for p in posts]:
-                posts.append((url, day, slug.replace("-", " ")))
-        if dates_here and max(dates_here) < min(WANTED) and len({d for _, d, _ in posts}) >= len(WANTED):
-            break
-
+    posts, pages_seen = list_tournaments(WANTED)
     sched, results = [], []
     for url, day, slug in posts:
         page = get(url)
         if not page:
             continue
-        t = re.search(r"Result [\d.]+\s*[–-]\s*([^<|]+?)\s*(?:<|\|)", html.unescape(page))
-        tname = re.sub(r"\s*[–-]\s*International TT Series.*$", "", t.group(1)).strip() if t else slug
-        night = "night" in slug.lower() or "night" in tname.lower()
-        for date, hm, p1, p2, sets in finished_from_page(page, day, canon, night):
+        tname = tournament_title(page, slug)
+        # Prefer the modern schedule table; fall back to the old result layout.
+        rows_found = finished_from_tournament(page, day, canon)
+        if not rows_found:
+            night = "night" in slug.lower() or "night" in tname.lower()
+            rows_found = finished_from_page(page, day, canon, night)
+        for date, hm, p1, p2, sets in rows_found:
             shown = f"{sets[0]}:{sets[1]}" if sets else ""
             sched.append((date.isoformat(), hm, tname, p1, p2, shown))
             if sets:

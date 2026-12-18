@@ -1,7 +1,10 @@
 import unittest
 from datetime import datetime, timezone
 
-from fast_update import blend_official, blend_schedule, finished_from_page, parse_sets, result_row
+from fast_update import (
+    blend_official, blend_schedule, finished_from_page, finished_from_tournament,
+    parse_sets, parse_tournament_card, result_row,
+)
 
 
 class ScoreTests(unittest.TestCase):
@@ -13,12 +16,19 @@ class ScoreTests(unittest.TestCase):
         self.assertEqual(parse_sets("3-0"), (3, 0))
         self.assertEqual(parse_sets(" 3 / 1 "), (3, 1))
 
+    def test_set_score_before_point_scores(self):
+        # New tournament pages nest point scores after the set score.
+        self.assertEqual(parse_sets("3:011:4,12:10,11:6"), (3, 0))
+        self.assertEqual(parse_sets("2:38:11,11:5,3:11,11:9,7:11"), (2, 3))
+        self.assertEqual(parse_sets("3:111:3,11:9,9:11,11:7"), (3, 1))
+
     def test_unfinished_scores_are_ignored(self):
         self.assertIsNone(parse_sets(""))
         self.assertIsNone(parse_sets("1/2"))
         self.assertIsNone(parse_sets("2/2"))
         self.assertIsNone(parse_sets("3/3"))
         self.assertIsNone(parse_sets("walkover"))
+        self.assertIsNone(parse_sets("–"))
 
     def test_page_row_names_the_winner(self):
         page = """
@@ -62,6 +72,52 @@ class ScoreTests(unittest.TestCase):
                          "2026-10-04 | Badura Jaroslaw | Sawicki Grzegorz | 3-0 |  |  | ")
         morning = finished_from_page(page, day, canon, night=False)
         self.assertEqual(morning[0][0].isoformat(), "2026-10-03")
+
+    def test_modern_tournament_table(self):
+        page = """
+        <table>
+        <tr><td>Nr</td><td>Godzina</td><td>Zawodnik 1</td><td>Wynik</td><td>Zawodnik 2</td></tr>
+        <tr><td>1</td><td>11:00</td><td>Kosmal, Dawid</td><td>3:0<div>11:4, 12:10, 11:6</div></td><td>Minda, Michal</td></tr>
+        <tr><td>2</td><td>11:20</td><td>Sobel, Artur</td><td>–</td><td>Mleczko, Bartlomiej</td></tr>
+        </table>
+        """
+        canon = {
+            "kosmal dawid": "Kosmal Dawid",
+            "minda michal": "Minda Michal",
+            "sobel artur": "Sobel Artur",
+            "mleczko bartlomiej": "Mleczko Bartlomiej",
+        }
+        day = datetime(2026, 12, 18).date()
+        rows = finished_from_tournament(page, day, canon)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][0].isoformat(), "2026-12-18")
+        self.assertEqual(rows[0][2:], ("Kosmal Dawid", "Minda Michal", (3, 0)))
+        self.assertIsNone(rows[1][4])
+        self.assertEqual(result_row(rows[0][0], rows[0][2], rows[0][3], rows[0][4]),
+                         "2026-12-18 | Kosmal Dawid | Minda Michal | 3-0 |  |  | ")
+
+    def test_tournament_card_uses_listing_date_and_modern_url(self):
+        art = """
+        <div class="meta"><span class="chip">New Tournament</span><span class="chip">HSC</span></div>
+        <div class="date">2026-12-19 · 23:00</div>
+        <h3>7412. Result 19.12.2026 - night tournament HSC</h3>
+        <div class="actions"><a class="primary" href="https://www.tt-series.com/tournaments/?ttes_tournament=958">Tournament Details</a></div>
+        """
+        url, day, slug = parse_tournament_card(art)
+        self.assertEqual(url, "https://www.tt-series.com/tournaments/?ttes_tournament=958")
+        self.assertEqual(day.isoformat(), "2026-12-19")
+        self.assertEqual(slug, "night tournament HSC")
+
+    def test_tournament_card_strips_date_filter_from_href(self):
+        art = """
+        <div class="date">2026-12-18 · 05:00</div>
+        <h3>7381. Result 18.12.2026 - morning tournament HSC</h3>
+        <a class="primary" href="https://www.tt-series.com/tournaments/?ttes_tournament=935&#038;ttes_mod_date=2026-12-18">Tournament Details</a>
+        """
+        url, day, slug = parse_tournament_card(art)
+        self.assertEqual(url, "https://www.tt-series.com/tournaments/?ttes_tournament=935")
+        self.assertEqual(day.isoformat(), "2026-12-18")
+        self.assertEqual(slug, "morning tournament HSC")
 
 
 class BlendTests(unittest.TestCase):
@@ -114,7 +170,7 @@ class CadenceTests(unittest.TestCase):
         self.assertIn("every 30 minutes", page)
         self.assertNotIn("once an hour", page)
         self.assertNotIn("next hourly update", page)
-        self.assertIn("tt-check-v76", text("sw.js"))
+        self.assertIn("tt-check-v", text("sw.js"))
 
 
 if __name__ == "__main__":

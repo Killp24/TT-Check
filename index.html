@@ -492,10 +492,15 @@ let CAL_TRAIN=[],CAL_HOLD=[],USE_CURVE=false,WIN_CURVE=null,FORM_MODE="off",SESS
 function parseRatings(text){
  const rows=[];
  for(let line of text.split(/\r?\n/)){
-  line=line.replace(/\s+/g," ").trim();if(!line||line[0]==="#")continue;
-  let m=line.match(/^(\d+)[.)]? (.+?) (\d{1,4})$/);
-  if(m){rows.push([+m[1],m[2],+m[3]]);continue}
-  m=line.match(/^([^\d].*?) (\d{1,4})$/);if(m)rows.push([0,m[1],+m[2]]);
+  if(!line||line.trim()[0]==="#")continue;
+  // Tab rows from the scraper: rank, name, elo, optional site player id.
+  const tabs=line.split("\t").map(x=>x.trim());
+  if(tabs.length>=3&&/^\d+$/.test(tabs[0])&&/^\d{1,4}$/.test(tabs[2])){
+   rows.push([+tabs[0],tabs[1],+tabs[2],tabs[3]&&/^\d+$/.test(tabs[3])?tabs[3]:null]);continue}
+  line=line.replace(/\s+/g," ").trim();if(!line)continue;
+  let m=line.match(/^(\d+)[.)]? (.+?) (\d{1,4})(?: (\d+))?$/);
+  if(m){rows.push([+m[1],m[2],+m[3],m[4]||null]);continue}
+  m=line.match(/^([^\d].*?) (\d{1,4})$/);if(m)rows.push([0,m[1],+m[2],null]);
  }
  if(rows.some(r=>r[0]===0)||new Set(rows.map(r=>r[0])).size!==rows.length){rows.sort((x,y)=>y[2]-x[2]);rows.forEach((r,i)=>r[0]=i+1)}
  else rows.sort((x,y)=>x[0]-y[0]);
@@ -514,7 +519,7 @@ async function loadOfficial(){
 }
 function apply(){
  if(!data){$("srcInfo").textContent="No data yet. Open the app once while online.";if(VIEW==="home"&&!$("sched").hidden)renderSched({keep:!!HOME_SNAP});return}
- players=parseRatings(data.ratings).map(([r,n,e])=>({rank:r,name:n,elo:e}));
+ players=parseRatings(data.ratings).map(([r,n,e,id])=>({rank:r,name:n,elo:e,id:id||null}));
  BANORDER=parseBan(data.ban);BAN=new Set(BANORDER);
  mine=parseMatches(data.matches+"\n"+pending.join("\n"),"me");
  const offKey=new Set(official.map(m=>m.date+"|"+m.w+"|"+m.l+"|"+m.score)),offKey2=new Set(official.map(m=>m.date+"|"+m.w+"|"+m.l));
@@ -1141,7 +1146,7 @@ function form(p){
 }
 function card(p,k){if(!p){const fb=VIEW==="match"&&MATCH?(k==="A"?MATCH.p1:MATCH.p2):"";return fb?`<div class="pname">${esc(fb)}</div><div class="empty">Not in the ratings</div>`:'<div class="empty">No player picked</div>'}
  return `<div class="pname">${esc(p.name)}</div><div class="elo">${p.elo}</div><div class="rank">Rank #${p.rank} of ${players.length}</div>`+
- `<button type="button" class="tag ${isBan(p)?'ban t'+tierOf(p):'clean'}" data-k="${k}">${isBan(p)?tierTxt(p):'Not on ban list'}</button>`+form(p)+`<a class="ext" href="https://www.tt-series.com/player/?player=${encodeURIComponent(p.name).replace(/%20/g,'+')}" target="_blank" rel="noopener">Official profile ↗</a>`}
+ `<button type="button" class="tag ${isBan(p)?'ban t'+tierOf(p):'clean'}" data-k="${k}">${isBan(p)?tierTxt(p):'Not on ban list'}</button>`+form(p)+`<a class="ext" href="${p.id?`https://www.tt-series.com/ranking-test/?ttes_player=${encodeURIComponent(p.id)}`:"https://www.tt-series.com/ranking-test/"}" target="_blank" rel="noopener">Official profile ↗</a>`}
 const sur=n=>n.split(" ")[0];
 function update(){
  if(VIEW==="assist"){typed.A=sel.A;typed.B=sel.B;typed.tA=$("inA").value;typed.tB=$("inB").value}
@@ -1686,7 +1691,7 @@ $("saveList").onclick=async()=>{
  if(!cfg.token){setMsg("updMsg","err","Add an access token in Sharing setup first.");return}
  if(!navigator.onLine){setMsg("updMsg","err","Connect to the internet to save new ratings.");return}
  setMsg("updMsg","ok","Saving…");
- try{data.ratings=await ghEdit("ratings.txt",()=>"# Elo ratings: rank, name, Elo\n"+rows.map(r=>r.join("\t")).join("\n")+"\n","Update Elo ratings");data.at=Date.now();save("tt-data",data);
+ try{data.ratings=await ghEdit("ratings.txt",()=>"# Elo ratings: rank, name, Elo\n"+rows.map(r=>r.filter(x=>x!=null).join("\t")).join("\n")+"\n","Update Elo ratings");data.at=Date.now();save("tt-data",data);
   const names=new Set(rows.map(r=>r[1])),missing=[...BAN].filter(n=>!names.has(n));
   setMsg("updMsg","ok",`Saved ${rows.length} players for everyone.`+(missing.length?` Not in the new list: ${missing.join(", ")}.`:""));$("paste").value="";apply()}
  catch(e){setMsg("updMsg","err",e.message)}
