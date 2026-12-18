@@ -545,9 +545,12 @@ const api=path=>`https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/$
 // refreshes when GitHub rebuilds it, which can lag or fail, while the repo is instant.
 const rawUrl=f=>`https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/main/${f}?t=${Date.now()}`;
 async function getData(f){
- try{const r=await fetch(rawUrl(f),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}
- try{const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}
- return "";
+ const local=async()=>{try{const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}return""};
+ const remote=async()=>{try{const r=await fetch(rawUrl(f),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}return""};
+ // GitHub Pages can lag a rebuild, so that host still prefers the live repo.
+ // Local previews and other hosts use the files next to this page first.
+ if(location.hostname.endsWith(".github.io"))return(await remote())||(await local());
+ return(await local())||(await remote());
 }
 const hdr=()=>({"Accept":"application/vnd.github+json","Authorization":"Bearer "+cfg.token});
 async function ghGet(path){

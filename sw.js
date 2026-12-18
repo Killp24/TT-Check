@@ -1,4 +1,4 @@
-const CACHE = "tt-check-v97";
+const CACHE = "tt-check-v98";
 const SHELL = ["./", "index.html", "settle.js", "manifest.json", "icon.png"];
 
 self.addEventListener("install", e => {
