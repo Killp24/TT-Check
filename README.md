@@ -37,7 +37,9 @@ node --test settle.test.js
 
 Both scripts use only the Python standard library. They read [tt-series.com](https://www.tt-series.com/) and overwrite the text files above. Run them from this directory.
 
-Fast pass. Today's tournament pages only, about twenty requests. Refreshes `schedule.txt` and adds finished matches to `official.txt`:
+The site’s public boards live at `/tournaments/?ttes_tournament=…`, rankings at `/ranking-test/`, and player pages at `/ranking-test/?ttes_player=…`. The scrapers follow those URLs.
+
+Fast pass. Nearby tournament boards only, a few dozen requests. Refreshes `schedule.txt` and adds finished matches to `official.txt`:
 
 ```bash
 python3 fast_update.py
@@ -50,5 +52,7 @@ python3 update_data.py
 ```
 
 If `ratings.txt` is missing, run the full pass before the fast one. GitHub Actions in `.github/workflows/` run these on a schedule and commit when a file changes. A local run does not push.
+
+Bets keep per-leg parlays and decision snapshots (book price, app chance, edge, time). Career W/L is in `players.txt`; head-to-head is in `h2h.txt`. Menu → Hot and cold form lists recent form edges.
 
 Sharing setup in the app stores a GitHub token in the browser only. Do not put tokens in these files.
