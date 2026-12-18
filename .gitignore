@@ -3,3 +3,4 @@ __pycache__/
 .Python
 .DS_Store
 *.log
+__cursor/assets/
