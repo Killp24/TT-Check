@@ -159,6 +159,17 @@ def parse_tournament_card(article):
     slug = re.sub(r"^\d+\.\s*Result\s+\d{1,2}\.\d{1,2}\.\d{4}\s*[–-]\s*", "", raw, flags=re.I).strip()
     if not slug:
         slug = raw or "tournament"
+    # Venue chip is the hall. The h3 sometimes says HSC when the chip is HSC2.
+    chips = [html.unescape(c).strip() for c in re.findall(r'class="chip">\s*([^<]+?)\s*<', article)]
+    venues = {"HSC", "HSC2", "OSP", "OSP2", "BLACHOWNIA", "POCZESNA"}
+    chip_venue = next((c for c in chips if c.upper() in venues or c.upper().startswith("OSP2")), None)
+    if chip_venue:
+        slug = re.sub(
+            r"\b(HSC2|HSC|OSP2(?:\s*\(WB\))?|OSP|Blachownia|Poczesna)\b.*$",
+            chip_venue,
+            slug,
+            flags=re.I,
+        ).strip() or f"tournament {chip_venue}"
     tid = re.search(r"ttes_tournament=(\d+)", href.group(1)).group(1)
     url = BASE + "tournaments/?ttes_tournament=" + tid
     return url, day, slug
@@ -206,6 +217,15 @@ def list_tournaments(wanted, max_pages=8):
 
 
 def tournament_title(page, fallback):
+    """Name the group for schedule.txt.
+
+    The listing slug already has the session (morning/afternoon/evening/night)
+    and hall. Modern detail pages only show "HSC – Turniej", which would mash
+    every HSC group into one label on Home. Keep the listing slug when it has
+    that session text.
+    """
+    if fallback and re.search(r"\b(morning|afternoon|evening|night)\b", fallback, flags=re.I):
+        return fallback
     text = html.unescape(page or "")
     t = re.search(r"Result\s+[\d.]+\s*[–-]\s*([^<|]+?)\s*(?:<|\||$)", text, flags=re.I)
     if t:

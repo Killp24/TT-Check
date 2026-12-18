@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 
 from fast_update import (
     blend_official, blend_schedule, finished_from_page, finished_from_tournament,
-    parse_sets, parse_tournament_card, result_row,
+    parse_sets, parse_tournament_card, result_row, tournament_title,
 )
 
 
@@ -118,6 +118,23 @@ class ScoreTests(unittest.TestCase):
         self.assertEqual(url, "https://www.tt-series.com/tournaments/?ttes_tournament=935")
         self.assertEqual(day.isoformat(), "2026-12-18")
         self.assertEqual(slug, "morning tournament HSC")
+
+    def test_tournament_card_prefers_venue_chip_over_h3(self):
+        art = """
+        <div class="meta"><span class="chip">New Tournament</span><span class="chip">HSC2</span></div>
+        <div class="date">2026-12-18 · 11:00</div>
+        <h3>7383. Result 18.12.2026 - afternoon tournament HSC</h3>
+        <a class="primary" href="https://www.tt-series.com/tournaments/?ttes_tournament=931">Tournament Details</a>
+        """
+        url, day, slug = parse_tournament_card(art)
+        self.assertEqual(slug, "afternoon tournament HSC2")
+        self.assertEqual(day.isoformat(), "2026-12-18")
+        self.assertIn("931", url)
+
+    def test_tournament_title_keeps_session_from_listing(self):
+        page = "<h1>Tournaments</h1><h2>HSC – Turniej · 05:00</h2>"
+        self.assertEqual(tournament_title(page, "morning tournament HSC"), "morning tournament HSC")
+        self.assertEqual(tournament_title(page, "HSC"), "HSC")
 
 
 class BlendTests(unittest.TestCase):
