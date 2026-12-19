@@ -492,8 +492,13 @@ let CAL_TRAIN=[],CAL_HOLD=[],USE_CURVE=false,WIN_CURVE=null,FORM_MODE="off",SESS
 function parseRatings(text){
  const rows=[];
  for(let line of text.split(/\r?\n/)){
-  line=line.replace(/\s+/g," ").trim();if(!line||line[0]==="#")continue;
-  let m=line.match(/^(\d+)[.)]? (.+?) (\d{1,4})$/);
+  if(!line||line.trim()[0]==="#")continue;
+  // Tab rows from the scraper: rank, name, elo, optional site player id.
+  const tabs=line.split("\t").map(x=>x.trim());
+  if(tabs.length>=3&&/^\d+$/.test(tabs[0])&&/^\d{1,4}$/.test(tabs[2])){
+   rows.push([+tabs[0],tabs[1],+tabs[2]]);continue}
+  line=line.replace(/\s+/g," ").trim();if(!line)continue;
+  let m=line.match(/^(\d+)[.)]? (.+?) (\d{1,4})(?: \d+)?$/);
   if(m){rows.push([+m[1],m[2],+m[3]]);continue}
   m=line.match(/^([^\d].*?) (\d{1,4})$/);if(m)rows.push([0,m[1],+m[2]]);
  }
@@ -540,9 +545,13 @@ const api=path=>`https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/$
 // refreshes when GitHub rebuilds it, which can lag or fail, while the repo is instant.
 const rawUrl=f=>`https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/main/${f}?t=${Date.now()}`;
 async function getData(f){
- try{const r=await fetch(rawUrl(f),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}
- try{const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(r.ok)return await r.text()}catch(e){}
- return "";
+ const pull=async url=>{try{const r=await fetch(url,{cache:"no-store"});if(!r.ok)return"";return await r.text()}catch(e){return""}};
+ const local=async()=>(await pull(f+"?t="+Date.now()))||(await pull(f));
+ const remote=async()=>pull(rawUrl(f));
+ // GitHub Pages can lag a rebuild, so that host still prefers the live repo.
+ // A local serve should show the files next to this page.
+ if(location.hostname.endsWith(".github.io"))return(await remote())||(await local());
+ return(await local())||(await remote());
 }
 const hdr=()=>({"Accept":"application/vnd.github+json","Authorization":"Bearer "+cfg.token});
 async function ghGet(path){
