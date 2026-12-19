@@ -49,6 +49,6 @@ Full pass. The ranking, then every player page. This is hundreds of requests and
 python3 update_data.py
 ```
 
-If `ratings.txt` is missing, run the full pass before the fast one. GitHub Actions in `.github/workflows/` run these on a schedule and commit when a file changes. A local run does not push.
+If `ratings.txt` is missing, run the full pass before the fast one. GitHub Actions in `.github/workflows/` run these and commit when a file changes. The fast pass is meant to land about every 30 minutes. GitHub's own schedule has been starting only a few times a day, so `keep-updating.yml` starts the next collection after each finished run. A local run does not push.
 
 Sharing setup in the app stores a GitHub token in the browser only. Do not put tokens in these files.

@@ -2,9 +2,16 @@ name: Update ratings and matches
 
 on:
   schedule:
-    # Every 30 minutes. A long run holds the lock; the next one waits instead of stacking.
+    # Backup only. GitHub has been dropping most scheduled runs, so
+    # keep-updating.yml restarts this sweep when the last run is old.
     - cron: "7,37 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-ratings.yml"
+      - "update_data.py"
+      - "h2h_fetch.py"
 
 permissions:
   contents: write
