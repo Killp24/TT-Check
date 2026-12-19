@@ -1,0 +1,114 @@
+name: Keep results updating
+
+on:
+  workflow_run:
+    workflows: ["Fast update (schedule)"]
+    types: [completed]
+  schedule:
+    # Backup if the chain stops. GitHub's schedule service has been dropping
+    # most runs, so this is only a restart, not the hourly clock.
+    - cron: "18 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/keep-updating.yml"
+      - ".github/workflows/fast-update.yml"
+      - "fast_update.py"
+
+permissions:
+  actions: write
+  contents: read
+
+# One waiter at a time. A newer completion replaces the previous wait so the
+# next collection still starts about 30 minutes after the latest one finished.
+concurrency:
+  group: keep-results-updating
+  cancel-in-progress: true
+
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Start the next results collection
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          busy_count() {
+            gh run list --repo "$REPO" --workflow="$1" --limit 8 \
+              --json status --jq '[.[] | select(.status=="queued" or .status=="in_progress" or .status=="waiting" or .status=="pending" or .status=="requested")] | length'
+          }
+
+          last_finished() {
+            gh run list --repo "$REPO" --workflow="$1" --limit 1 \
+              --json updatedAt --jq '.[0].updatedAt // empty'
+          }
+
+          age_seconds() {
+            local stamp="$1"
+            if [ -z "$stamp" ]; then
+              echo 999999
+              return
+            fi
+            local then now
+            then=$(date -u -d "$stamp" +%s)
+            now=$(date -u +%s)
+            echo $((now - then))
+          }
+
+          start_if_due() {
+            local workflow="$1"
+            local min_age="$2"
+            local busy last age wait_s
+            busy=$(busy_count "$workflow")
+            if [ "$busy" != "0" ]; then
+              echo "$workflow is already running."
+              return 0
+            fi
+            last=$(last_finished "$workflow")
+            age=$(age_seconds "$last")
+            wait_s=0
+            if [ "$age" -lt "$min_age" ]; then
+              wait_s=$((min_age - age))
+            fi
+            if [ "$wait_s" -gt 0 ]; then
+              echo "$workflow finished ${age}s ago; waiting ${wait_s}s."
+              sleep "$wait_s"
+            fi
+            busy=$(busy_count "$workflow")
+            if [ "$busy" != "0" ]; then
+              echo "$workflow started during the wait."
+              return 0
+            fi
+            last=$(last_finished "$workflow")
+            age=$(age_seconds "$last")
+            if [ "$age" -lt "$min_age" ]; then
+              echo "$workflow ran ${age}s ago; leaving it for the next waiter."
+              return 0
+            fi
+            echo "Starting $workflow."
+            gh workflow run "$workflow" --repo "$REPO" --ref main
+          }
+
+          # Results: about every 30 minutes, which keeps the list inside an hour.
+          start_if_due "fast-update.yml" 1500
+
+          # Ratings and the full match sweep are heavier. Restart them if the
+          # last run is older than 6 hours, since GitHub's own schedule is sparse.
+          ratings_busy=$(busy_count "update-ratings.yml")
+          if [ "$ratings_busy" = "0" ]; then
+            ratings_last=$(last_finished "update-ratings.yml")
+            ratings_age=$(age_seconds "$ratings_last")
+            if [ "$ratings_age" -ge 21600 ]; then
+              echo "Starting update-ratings.yml; last run was ${ratings_age}s ago."
+              gh workflow run "update-ratings.yml" --repo "$REPO" --ref main
+            else
+              echo "Ratings collection is recent (${ratings_age}s ago)."
+            fi
+          else
+            echo "Ratings collection is already running."
+          fi

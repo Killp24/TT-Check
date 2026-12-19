@@ -1,292 +1,1227 @@
 # Match schedule from tt-series.com, Polish time (updated automatically)
 # date | time | tournament | player 1 | player 2 | result
-2026-11-05 | 05:00 | morning tournament HSC – TT Elite Series | David Petr | Kuzmicz Jakub | 2:3
-2026-11-05 | 05:00 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Vincenec Oliver | 3:1
-2026-11-05 | 05:00 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Klocek Kamil | 3:0
-2026-11-05 | 05:10 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Tkaczyk Henryk | 3:2
-2026-11-05 | 05:25 | morning tournament HSC – TT Elite Series | Michna Dawid | Kolodziej Krystian | 1:3
-2026-11-05 | 05:25 | morning tournament OSP – TT Elite Series | Kurek Pawel | Baron Mariusz | 0:3
-2026-11-05 | 05:25 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Iwasyszyn Wojciech | 0:3
-2026-11-05 | 05:35 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Lebek Marian | 2:3
-2026-11-05 | 05:40 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Poliniewicz Grzegorz | 3:1
-2026-11-05 | 05:45 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Braun Josef | 1:3
-2026-11-05 | 05:50 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Pruszkowski Jakub | 1:3
-2026-11-05 | 05:50 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Krcil Frantisek | 0:3
-2026-11-05 | 05:55 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Kapik Krzysztof | 3:1
-2026-11-05 | 06:00 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Idaczyk Rafal | 3:0
-2026-11-05 | 06:10 | morning tournament HSC – TT Elite Series | David Petr | Michna Dawid | 3:2
-2026-11-05 | 06:10 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Kurek Pawel | 3:1
-2026-11-05 | 06:10 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Wisniewski Bartlomiej | 2:3
-2026-11-05 | 06:15 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Olbrycht Michal | 3:1
-2026-11-05 | 06:25 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Wiciok Piotr | 1:3
-2026-11-05 | 06:30 | morning tournament HSC – TT Elite Series | Braun Josef | Kuzmicz Jakub | 0:3
-2026-11-05 | 06:30 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Staszczyk Konrad | 0:3
-2026-11-05 | 06:30 | morning tournament OSP – TT Elite Series | Pruszkowski Jakub | Vincenec Oliver | 1:3
-2026-11-05 | 06:30 | morning tournament OSP2 (WB) – TT Elite Series | Krcil Frantisek | Klocek Kamil | 3:1
-2026-11-05 | 06:50 | morning tournament Blachownia – TT Elite Series | Idaczyk Rafal | Tkaczyk Henryk | 3:2
-2026-11-05 | 06:50 | morning tournament HSC2 – TT Elite Series | Olbrycht Michal | Poliniewicz Grzegorz | 1:3
-2026-11-05 | 06:55 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Kolodziej Krystian | 3:1
-2026-11-05 | 06:55 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Baron Mariusz | 3:2
-2026-11-05 | 06:55 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Iwasyszyn Wojciech | 3:1
-2026-11-05 | 07:05 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Kapik Krzysztof | 3:0
-2026-11-05 | 07:10 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Lebek Marian | 3:1
-2026-11-05 | 07:15 | morning tournament HSC – TT Elite Series | Michna Dawid | Kuzmicz Jakub | 3:2
-2026-11-05 | 07:15 | morning tournament OSP – TT Elite Series | Kurek Pawel | Vincenec Oliver | 3:0
-2026-11-05 | 07:15 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Klocek Kamil | 3:1
-2026-11-05 | 07:25 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Poliniewicz Grzegorz | 2:3
-2026-11-05 | 07:30 | morning tournament poczesna | Oracz Lukasz | Nowak Jakub | 3:0
-2026-11-05 | 07:35 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Tkaczyk Henryk | 3:1
-2026-11-05 | 07:40 | morning tournament HSC – TT Elite Series | David Petr | Wiecek Adrian | 3:0
-2026-11-05 | 07:40 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Mitas Jacek | 1:3
-2026-11-05 | 07:40 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Sokolowski Oliwier | 3:2
-2026-11-05 | 07:40 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Sulkowski Karol | 3:1
-2026-11-05 | 07:55 | morning tournament poczesna | Schaniel Krzysztof | Slosarczyk Pawel | 1:3
-2026-11-05 | 08:00 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Krolak Arkadiusz | 3:1
-2026-11-05 | 08:00 | morning tournament HSC2 – TT Elite Series | Olbrycht Michal | Kapik Krzysztof | 3:1
-2026-11-05 | 08:05 | morning tournament HSC – TT Elite Series | Braun Josef | Kolodziej Krystian | 3:2
-2026-11-05 | 08:05 | morning tournament OSP – TT Elite Series | Pruszkowski Jakub | Baron Mariusz | 1:3
-2026-11-05 | 08:05 | morning tournament OSP2 (WB) – TT Elite Series | Krcil Frantisek | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 08:20 | morning tournament poczesna | Glanowski Waldemar | Jadach Oskar | 3:0
-2026-11-05 | 08:25 | morning tournament Blachownia – TT Elite Series | Idaczyk Rafal | Lebek Marian | 0:3
-2026-11-05 | 08:25 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Mitas Jacek | 3:2
-2026-11-05 | 08:30 | morning tournament HSC – TT Elite Series | Michna Dawid | Wiecek Adrian | 1:3
-2026-11-05 | 08:30 | morning tournament OSP – TT Elite Series | Kurek Pawel | Sokolowski Oliwier | 3:1
-2026-11-05 | 08:30 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Sulkowski Karol | 3:2
-2026-11-05 | 08:45 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Krolak Arkadiusz | 1:3
-2026-11-05 | 08:45 | morning tournament poczesna | Oracz Lukasz | Schaniel Krzysztof | 2:3
-2026-11-05 | 08:50 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Olbrycht Michal | 2:3
-2026-11-05 | 08:55 | morning tournament HSC – TT Elite Series | David Petr | Braun Josef | 3:1
-2026-11-05 | 08:55 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Pruszkowski Jakub | 3:2
-2026-11-05 | 08:55 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Krcil Frantisek | 3:0
-2026-11-05 | 09:10 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Idaczyk Rafal | 1:3
-2026-11-05 | 09:10 | morning tournament poczesna | Jadach Oskar | Nowak Jakub | 3:2
-2026-11-05 | 09:15 | morning tournament HSC2 – TT Elite Series | Kapik Krzysztof | Poliniewicz Grzegorz | 3:2
-2026-11-05 | 09:20 | morning tournament HSC – TT Elite Series | Kolodziej Krystian | Kuzmicz Jakub | 2:3
-2026-11-05 | 09:20 | morning tournament OSP – TT Elite Series | Baron Mariusz | Vincenec Oliver | 3:1
-2026-11-05 | 09:20 | morning tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Klocek Kamil | 1:3
-2026-11-05 | 09:30 | morning tournament poczesna | Glanowski Waldemar | Slosarczyk Pawel | 2:3
-2026-11-05 | 09:35 | morning tournament Blachownia – TT Elite Series | Lebek Marian | Tkaczyk Henryk | 2:3
-2026-11-05 | 09:40 | morning tournament HSC2 – TT Elite Series | Staszczyk Konrad | Olbrycht Michal | 1:3
-2026-11-05 | 09:40 | morning tournament OSP2 (WB) – TT Elite Series | Wisniewski Bartlomiej | Krcil Frantisek | 1:3
-2026-11-05 | 09:45 | morning tournament HSC – TT Elite Series | Michna Dawid | Braun Josef | 3:0
-2026-11-05 | 09:45 | morning tournament OSP – TT Elite Series | Kurek Pawel | Pruszkowski Jakub | 3:0
-2026-11-05 | 09:55 | morning tournament poczesna | Schaniel Krzysztof | Nowak Jakub | 3:0
-2026-11-05 | 10:00 | morning tournament Blachownia – TT Elite Series | Wiciok Piotr | Idaczyk Rafal | 3:1
-2026-11-05 | 10:05 | morning tournament HSC – TT Elite Series | Wiecek Adrian | Kuzmicz Jakub | 1:3
-2026-11-05 | 10:05 | morning tournament HSC2 – TT Elite Series | Mitas Jacek | Poliniewicz Grzegorz | 0:3
-2026-11-05 | 10:10 | morning tournament OSP – TT Elite Series | Sokolowski Oliwier | Vincenec Oliver | 3:1
-2026-11-05 | 10:10 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Karol | Klocek Kamil | 3:2
-2026-11-05 | 10:20 | morning tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Tkaczyk Henryk | 0:3
-2026-11-05 | 10:20 | morning tournament poczesna | Oracz Lukasz | Glanowski Waldemar | 3:1
-2026-11-05 | 10:30 | morning tournament HSC – TT Elite Series | David Petr | Kolodziej Krystian | 3:0
-2026-11-05 | 10:30 | morning tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kapik Krzysztof | 3:0
-2026-11-05 | 10:35 | morning tournament OSP – TT Elite Series | Sikon Mateusz | Baron Mariusz | 0:3
-2026-11-05 | 10:35 | morning tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 10:45 | morning tournament Blachownia – TT Elite Series | Urban Wojciech | Lebek Marian | 3:0
-2026-11-05 | 10:45 | morning tournament poczesna | Jadach Oskar | Slosarczyk Pawel | 3:1
-2026-11-05 | 11:00 | afternoon tournament HSC – TT Elite Series | Braun Josef | Wiecek Adrian | 0:3
-2026-11-05 | 11:00 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Czerwinski Bartosz | 3:1
-2026-11-05 | 11:00 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Vincenec Oliver | 3:1
-2026-11-05 | 11:00 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Krcil Frantisek | 3:2
-2026-11-05 | 11:05 | morning tournament poczesna | Schaniel Krzysztof | Glanowski Waldemar | 3:1
-2026-11-05 | 11:20 | afternoon tournament HSC – TT Elite Series | David Petr | Michna Dawid | 2:3
-2026-11-05 | 11:20 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Mitas Jacek | 1:3
-2026-11-05 | 11:25 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Baron Mariusz | 1:3
-2026-11-05 | 11:25 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Stapor Rafal | 0:3
-2026-11-05 | 11:30 | morning tournament poczesna | Oracz Lukasz | Jadach Oskar | 1:3
-2026-11-05 | 11:40 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Kolodziej Krystian | 1:3
-2026-11-05 | 11:45 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Kapik Krzysztof | 3:1
-2026-11-05 | 11:50 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Sikon Mateusz | 1:3
-2026-11-05 | 11:50 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Sulkowski Bartek | 0:3
-2026-11-05 | 11:55 | morning tournament poczesna | Slosarczyk Pawel | Nowak Jakub | 2:3
-2026-11-05 | 12:00 | afternoon tournament HSC – TT Elite Series | Braun Josef | David Petr | 3:1
-2026-11-05 | 12:05 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Jendrzejewski Patryk | 1:3
-2026-11-05 | 12:10 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Kurek Pawel | 0:3
-2026-11-05 | 12:10 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Iwasyszyn Wojciech | 3:0
-2026-11-05 | 12:20 | morning tournament poczesna | Schaniel Krzysztof | Jadach Oskar | 0:3
-2026-11-05 | 12:25 | afternoon tournament HSC – TT Elite Series | Kolodziej Krystian | Wiecek Adrian | 2:3
-2026-11-05 | 12:30 | afternoon tournament HSC2 – TT Elite Series | Kapik Krzysztof | Czerwinski Bartosz | 3:0
-2026-11-05 | 12:35 | afternoon tournament OSP – TT Elite Series | Sikon Mateusz | Vincenec Oliver | 2:3
-2026-11-05 | 12:35 | afternoon tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Krcil Frantisek | 3:0
-2026-11-05 | 12:40 | morning tournament poczesna | Glanowski Waldemar | Nowak Jakub | 2:3
-2026-11-05 | 12:50 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Michna Dawid | 1:3
-2026-11-05 | 12:55 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Mitas Jacek | 1:3
-2026-11-05 | 13:00 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Baron Mariusz | 2:3
-2026-11-05 | 13:00 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Stapor Rafal | 3:1
-2026-11-05 | 13:05 | morning tournament poczesna | Oracz Lukasz | Slosarczyk Pawel | 3:2
-2026-11-05 | 13:15 | afternoon tournament HSC – TT Elite Series | David Petr | Wiecek Adrian | 3:1
-2026-11-05 | 13:20 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Czerwinski Bartosz | 3:2
-2026-11-05 | 13:25 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Vincenec Oliver | 1:3
-2026-11-05 | 13:25 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Krcil Frantisek | 1:3
-2026-11-05 | 13:30 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Nowak Jakub | 0:3
-2026-11-05 | 13:40 | afternoon tournament HSC – TT Elite Series | Braun Josef | Wloczko Krzysztof | 3:2
-2026-11-05 | 13:45 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Kuzmicz Jakub | 0:3
-2026-11-05 | 13:50 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Sokolowski Oliwier | 1:3
-2026-11-05 | 13:50 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Minda Michal | 1:3
-2026-11-05 | 13:55 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Slosarczyk Pawel | 0:3
-2026-11-05 | 14:05 | afternoon tournament HSC – TT Elite Series | Kolodziej Krystian | Michna Dawid | 1:3
-2026-11-05 | 14:10 | afternoon tournament HSC2 – TT Elite Series | Kapik Krzysztof | Mitas Jacek | 0:3
-2026-11-05 | 14:15 | afternoon tournament OSP – TT Elite Series | Sikon Mateusz | Baron Mariusz | 0:3
-2026-11-05 | 14:15 | afternoon tournament OSP2 (WB) – TT Elite Series | Sulkowski Bartek | Stapor Rafal | 2:3
-2026-11-05 | 14:20 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Oracz Lukasz | 3:1
-2026-11-05 | 14:30 | afternoon tournament HSC – TT Elite Series | David Petr | Wloczko Krzysztof | 3:1
-2026-11-05 | 14:35 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kuzmicz Jakub | 3:2
-2026-11-05 | 14:40 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Sokolowski Oliwier | 3:1
-2026-11-05 | 14:40 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Minda Michal | 3:2
-2026-11-05 | 14:45 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Schaniel Krzysztof | 3:2
-2026-11-05 | 14:55 | afternoon tournament HSC – TT Elite Series | Braun Josef | Kolodziej Krystian | 3:2
-2026-11-05 | 15:00 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Kapik Krzysztof | 2:3
-2026-11-05 | 15:05 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Sikon Mateusz | 3:0
-2026-11-05 | 15:05 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Sulkowski Bartek | 1:3
-2026-11-05 | 15:10 | afternoon tournament Poczesna – TT Elite Series | Oracz Lukasz | Nowak Jakub | 3:2
-2026-11-05 | 15:20 | afternoon tournament HSC – TT Elite Series | Michna Dawid | Wiecek Adrian | 3:1
-2026-11-05 | 15:25 | afternoon tournament HSC2 – TT Elite Series | Mitas Jacek | Czerwinski Bartosz | 3:2
-2026-11-05 | 15:30 | afternoon tournament OSP – TT Elite Series | Baron Mariusz | Vincenec Oliver | 2:3
-2026-11-05 | 15:30 | afternoon tournament OSP2 (WB) – TT Elite Series | Stapor Rafal | Krcil Frantisek | 2:3
-2026-11-05 | 15:30 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Slosarczyk Pawel | 2:3
-2026-11-05 | 15:45 | afternoon tournament HSC – TT Elite Series | David Petr | Kolodziej Krystian | 1:3
-2026-11-05 | 15:50 | afternoon tournament HSC2 – TT Elite Series | Jendrzejewski Patryk | Kapik Krzysztof | 3:1
-2026-11-05 | 15:55 | afternoon tournament OSP – TT Elite Series | Kurek Pawel | Sikon Mateusz | 3:0
-2026-11-05 | 15:55 | afternoon tournament OSP2 (WB) – TT Elite Series | Iwasyszyn Wojciech | Sulkowski Bartek | 3:1
-2026-11-05 | 15:55 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Nowak Jakub | 1:3
-2026-11-05 | 16:10 | afternoon tournament HSC – TT Elite Series | Wloczko Krzysztof | Wiecek Adrian | 2:3
-2026-11-05 | 16:15 | afternoon tournament HSC2 – TT Elite Series | Kuzmicz Jakub | Czerwinski Bartosz | 2:3
-2026-11-05 | 16:20 | afternoon tournament OSP – TT Elite Series | Sokolowski Oliwier | Vincenec Oliver | 3:1
-2026-11-05 | 16:20 | afternoon tournament OSP2 (WB) – TT Elite Series | Minda Michal | Krcil Frantisek | 3:2
-2026-11-05 | 16:20 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Glanowski Waldemar | 3:0
-2026-11-05 | 16:35 | afternoon tournament HSC – TT Elite Series | Braun Josef | Michna Dawid | 0:3
-2026-11-05 | 16:35 | afternoon tournament HSC2 – TT Elite Series | Olbrycht Michal | Mitas Jacek | 3:1
-2026-11-05 | 16:40 | afternoon tournament OSP – TT Elite Series | Pruszkowski Jakub | Baron Mariusz | 3:0
-2026-11-05 | 16:40 | afternoon tournament OSP2 (WB) – TT Elite Series | Zochniak Jakub | Stapor Rafal | 2:3
-2026-11-05 | 16:45 | afternoon tournament Poczesna – TT Elite Series | Oracz Lukasz | Slosarczyk Pawel | 3:0
-2026-11-05 | 17:00 | evening tournament HSC – TT Elite Series | Kolek Maciej | Solilo Dominik | 3:0
-2026-11-05 | 17:00 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Michalik Jerzy | 1:3
-2026-11-05 | 17:00 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Wnek Stanislaw | 3:1
-2026-11-05 | 17:05 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Glanowski Waldemar | 3:2
-2026-11-05 | 17:10 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Jurowicz Grzegorz | 3:0
-2026-11-05 | 17:25 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Mugowski Arkadiusz | 1:3
-2026-11-05 | 17:25 | evening tournament OSP – TT Elite Series | Fomin Andriej | Zmijewski Artur | 1:3
-2026-11-05 | 17:25 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Rolak Jaroslaw | 3:1
-2026-11-05 | 17:30 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Oracz Lukasz | 3:1
-2026-11-05 | 17:35 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Tkocz Marek | 0:3
-2026-11-05 | 17:45 | evening tournament HSC – TT Elite Series | Stapor Rafal | Zochniak Jakub | 1:3
-2026-11-05 | 17:50 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Zelezik Jacek | 3:2
-2026-11-05 | 17:50 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Lukaszewski Mikolaj | 2:3
-2026-11-05 | 17:55 | afternoon tournament Poczesna – TT Elite Series | Slosarczyk Pawel | Nowak Jakub | 3:0
-2026-11-05 | 18:00 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Skotniczny Rafal | 3:0
-2026-11-05 | 18:05 | evening tournament HSC – TT Elite Series | Kolek Maciej | Kukawka Milosz | 1:3
-2026-11-05 | 18:15 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Fomin Andriej | 1:3
-2026-11-05 | 18:15 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Kowalczyk Marcin | 1:3
-2026-11-05 | 18:20 | afternoon tournament Poczesna – TT Elite Series | Schaniel Krzysztof | Oracz Lukasz | 0:3
-2026-11-05 | 18:25 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Urban Wojciech | 0:3
-2026-11-05 | 18:30 | evening tournament HSC – TT Elite Series | Zochniak Jakub | Solilo Dominik | 3:2
-2026-11-05 | 18:35 | evening tournament OSP – TT Elite Series | Zelezik Jacek | Michalik Jerzy | 2:3
-2026-11-05 | 18:35 | evening tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Wnek Stanislaw | 0:3
-2026-11-05 | 18:40 | afternoon tournament Poczesna – TT Elite Series | Glanowski Waldemar | Nowak Jakub | 3:0
-2026-11-05 | 18:50 | evening tournament Blachownia – TT Elite Series | Skotniczny Rafal | Jurowicz Grzegorz | 3:0
-2026-11-05 | 18:55 | evening tournament HSC – TT Elite Series | Stapor Rafal | Mugowski Arkadiusz | 3:0
-2026-11-05 | 18:55 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Zmijewski Artur | 3:1
-2026-11-05 | 18:55 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Rolak Jaroslaw | 3:1
-2026-11-05 | 19:05 | afternoon tournament Poczesna – TT Elite Series | Jadach Oskar | Slosarczyk Pawel | 0:3
-2026-11-05 | 19:10 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Tkocz Marek | 3:1
-2026-11-05 | 19:20 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Solilo Dominik | 2:3
-2026-11-05 | 19:20 | evening tournament OSP – TT Elite Series | Fomin Andriej | Michalik Jerzy | 3:2
-2026-11-05 | 19:20 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Wnek Stanislaw | 0:3
-2026-11-05 | 19:30 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Kubiak Artur | 2:3
-2026-11-05 | 19:35 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Jurowicz Grzegorz | 1:3
-2026-11-05 | 19:40 | evening tournament HSC – TT Elite Series | Kolek Maciej | Stapor Rafal | 3:2
-2026-11-05 | 19:45 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Nocun Zbigniew | 3:2
-2026-11-05 | 19:45 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Mrugala Bartlomiej | 1:3
-2026-11-05 | 19:55 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Bladziak Krzysztof | 3:0
-2026-11-05 | 20:00 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Adach Rafal | 0:3
-2026-11-05 | 20:05 | evening tournament HSC – TT Elite Series | Zochniak Jakub | Mugowski Arkadiusz | 1:3
-2026-11-05 | 20:10 | evening tournament OSP – TT Elite Series | Zelezik Jacek | Zmijewski Artur | 3:2
-2026-11-05 | 20:10 | evening tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Rolak Jaroslaw | 1:3
-2026-11-05 | 20:20 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Molenda Dariusz | 0:3
-2026-11-05 | 20:25 | evening tournament Blachownia – TT Elite Series | Skotniczny Rafal | Tkocz Marek | 0:3
-2026-11-05 | 20:30 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Stapor Rafal | 3:2
-2026-11-05 | 20:30 | evening tournament OSP – TT Elite Series | Fomin Andriej | Nocun Zbigniew | 0:3
-2026-11-05 | 20:30 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Mrugala Bartlomiej | 3:0
-2026-11-05 | 20:45 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Adach Rafal | 3:2
-2026-11-05 | 20:45 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Machelski Michal | 3:1
-2026-11-05 | 20:50 | evening tournament HSC – TT Elite Series | Kolek Maciej | Zochniak Jakub | 3:2
-2026-11-05 | 20:55 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Zelezik Jacek | 0:3
-2026-11-05 | 20:55 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Lukaszewski Mikolaj | 3:0
-2026-11-05 | 21:10 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Skotniczny Rafal | 3:2
-2026-11-05 | 21:10 | evening tournament Poczesna – TT Elite Series | Molenda Dariusz | Kubiak Artur | 3:0
-2026-11-05 | 21:15 | evening tournament HSC – TT Elite Series | Mugowski Arkadiusz | Solilo Dominik | 0:3
-2026-11-05 | 21:20 | evening tournament OSP – TT Elite Series | Zmijewski Artur | Michalik Jerzy | 3:1
-2026-11-05 | 21:20 | evening tournament OSP2 (WB) – TT Elite Series | Rolak Jaroslaw | Wnek Stanislaw | 3:0
-2026-11-05 | 21:30 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Bladziak Krzysztof | 3:0
-2026-11-05 | 21:35 | evening tournament Blachownia – TT Elite Series | Tkocz Marek | Jurowicz Grzegorz | 1:3
-2026-11-05 | 21:40 | evening tournament HSC – TT Elite Series | Kukawka Milosz | Zochniak Jakub | 1:3
-2026-11-05 | 21:40 | evening tournament OSP – TT Elite Series | Fomin Andriej | Zelezik Jacek | 3:1
-2026-11-05 | 21:40 | evening tournament OSP2 (WB) – TT Elite Series | Kowalczyk Marcin | Lukaszewski Mikolaj | 1:3
-2026-11-05 | 21:55 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Kubiak Artur | 3:2
-2026-11-05 | 22:00 | evening tournament Blachownia – TT Elite Series | Urban Wojciech | Skotniczny Rafal | 3:1
-2026-11-05 | 22:05 | evening tournament HSC – TT Elite Series | Stapor Rafal | Solilo Dominik | 1:3
-2026-11-05 | 22:05 | evening tournament OSP – TT Elite Series | Nocun Zbigniew | Michalik Jerzy | 1:3
-2026-11-05 | 22:05 | evening tournament OSP2 (WB) – TT Elite Series | Mrugala Bartlomiej | Wnek Stanislaw | 1:3
-2026-11-05 | 22:20 | evening tournament Blachownia – TT Elite Series | Adach Rafal | Jurowicz Grzegorz | 0:3
-2026-11-05 | 22:20 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Staniczek Adam | 0:3
-2026-11-05 | 22:30 | evening tournament HSC – TT Elite Series | Kolek Maciej | Mugowski Arkadiusz | 1:3
-2026-11-05 | 22:30 | evening tournament OSP – TT Elite Series | Skorupa Jakub | Zmijewski Artur | 2:3
-2026-11-05 | 22:30 | evening tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Rolak Jaroslaw | 2:3
-2026-11-05 | 22:45 | evening tournament Blachownia – TT Elite Series | Adamus Kacper | Tkocz Marek | 3:1
-2026-11-05 | 22:45 | evening tournament Poczesna – TT Elite Series | Molenda Dariusz | Bladziak Krzysztof | 3:0
-2026-11-05 | 23:00 | night tournament HSC – TT Elite Series | Rudomina Kamil | Kolek Maciej | 2:3
-2026-11-05 | 23:00 | night tournament OSP – TT Elite Series | Zelezik Jacek | Michalik Jerzy | 3:0
-2026-11-05 | 23:05 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Staniczek Adam | 1:3
-2026-11-05 | 23:05 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Rolak Jaroslaw | 3:2
-2026-11-05 | 23:10 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Jurowicz Grzegorz | 2:3
-2026-11-05 | 23:20 | night tournament OSP – TT Elite Series | Fomin Andriej | Zmijewski Artur | 2:3
-2026-11-05 | 23:25 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Kukawka Milosz | 0:3
-2026-11-05 | 23:30 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Molenda Dariusz | 0:3
-2026-11-05 | 23:30 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Mrugala Bartlomiej | 2:3
-2026-11-05 | 23:35 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Lebek Marian | 3:0
-2026-11-05 | 23:45 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Skorupa Jakub | 3:1
-2026-11-05 | 23:50 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Glanowski Jakub | 2:3
-2026-11-05 | 23:55 | evening tournament Poczesna – TT Elite Series | Bladziak Krzysztof | Kubiak Artur | 1:3
-2026-11-05 | 23:55 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Lukaszewski Mikolaj | 3:2
-2026-11-06 | 00:00 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Adamus Kacper | 3:0
-2026-11-06 | 00:10 | night tournament HSC – TT Elite Series | Kolek Maciej | Kukawka Milosz | 3:1
-2026-11-06 | 00:10 | night tournament OSP – TT Elite Series | Zelezik Jacek | Fomin Andriej | 1:3
-2026-11-06 | 00:15 | night tournament OSP2 (WB) – TT Elite Series | Rolak Jaroslaw | Mrugala Bartlomiej | 0:3
-2026-11-06 | 00:20 | evening tournament Poczesna – TT Elite Series | Machelski Michal | Molenda Dariusz | 0:3
-2026-11-06 | 00:25 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Koczyba Mariusz | 1:3
-2026-11-06 | 00:35 | night tournament HSC – TT Elite Series | Glanowski Jakub | Kolek Maciej | 3:2
-2026-11-06 | 00:35 | night tournament OSP – TT Elite Series | Skorupa Jakub | Michalik Jerzy | 2:3
-2026-11-06 | 00:35 | night tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Rolak Jaroslaw | 3:2
-2026-11-06 | 00:40 | evening tournament Poczesna – TT Elite Series | Staniczek Adam | Kubiak Artur | 2:3
-2026-11-06 | 00:50 | night tournament Blachownia – TT Elite Series | Adamus Kacper | Jurowicz Grzegorz | 3:0
-2026-11-06 | 00:55 | night tournament HSC – TT Elite Series | Rudomina Kamil | Kukawka Milosz | 2:3
-2026-11-06 | 00:55 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Zmijewski Artur | 1:3
-2026-11-06 | 00:55 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Mrugala Bartlomiej | 2:3
-2026-11-06 | 01:05 | evening tournament Poczesna – TT Elite Series | Kumor Michal | Bladziak Krzysztof | 0:3
-2026-11-06 | 01:10 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Lebek Marian | 1:3
-2026-11-06 | 01:20 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Kolek Maciej | 1:3
-2026-11-06 | 01:20 | night tournament OSP – TT Elite Series | Fomin Andriej | Michalik Jerzy | 3:2
-2026-11-06 | 01:20 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Rolak Jaroslaw | 3:0
-2026-11-06 | 01:35 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Jurowicz Grzegorz | 0:3
-2026-11-06 | 01:45 | night tournament HSC – TT Elite Series | Rudomina Kamil | Glanowski Jakub | 3:2
-2026-11-06 | 01:45 | night tournament OSP – TT Elite Series | Zelezik Jacek | Nocun Zbigniew | 3:1
-2026-11-06 | 01:45 | night tournament OSP2 (WB) – TT Elite Series | Wnek Stanislaw | Lukaszewski Mikolaj | 3:1
-2026-11-06 | 02:00 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Tkocz Marek | 0:3
-2026-11-06 | 02:10 | night tournament HSC – TT Elite Series | Mugowski Arkadiusz | Rudomina Kamil | 3:0
-2026-11-06 | 02:10 | night tournament OSP – TT Elite Series | Skorupa Jakub | Zmijewski Artur | 0:3
-2026-11-06 | 02:10 | night tournament OSP2 (WB) – TT Elite Series | Skorski Michal | Wnek Stanislaw | 3:1
-2026-11-06 | 02:25 | night tournament Blachownia – TT Elite Series | Adamus Kacper | Lebek Marian | 3:1
-2026-11-06 | 02:35 | night tournament HSC – TT Elite Series | Glanowski Jakub | Kukawka Milosz | 1:3
-2026-11-06 | 02:35 | night tournament OSP – TT Elite Series | Fomin Andriej | Nocun Zbigniew | 2:3
-2026-11-06 | 02:35 | night tournament OSP2 (WB) – TT Elite Series | Lukaszewski Mikolaj | Mrugala Bartlomiej | 3:0
-2026-11-06 | 02:45 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Tkocz Marek | 1:3
-2026-11-06 | 03:00 | night tournament OSP – TT Elite Series | Zelezik Jacek | Skorupa Jakub | 1:3
-2026-11-06 | 03:10 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Adamus Kacper | 3:0
-2026-11-06 | 03:25 | night tournament OSP – TT Elite Series | Zmijewski Artur | Michalik Jerzy | 1:3
-2026-11-06 | 03:35 | night tournament Blachownia – TT Elite Series | Lebek Marian | Jurowicz Grzegorz | 0:3
-2026-11-06 | 03:45 | night tournament OSP – TT Elite Series | Fomin Andriej | Skorupa Jakub | 3:1
-2026-11-06 | 04:00 | night tournament Blachownia – TT Elite Series | Koczyba Mariusz | Adamus Kacper | 0:3
-2026-11-06 | 04:10 | night tournament OSP – TT Elite Series | Nocun Zbigniew | Michalik Jerzy | 3:0
-2026-11-06 | 04:20 | night tournament Blachownia – TT Elite Series | Tkocz Marek | Jurowicz Grzegorz | 3:0
-2026-11-06 | 04:35 | night tournament OSP – TT Elite Series | Zelezik Jacek | Zmijewski Artur | 3:1
-2026-11-06 | 04:45 | night tournament Blachownia – TT Elite Series | Krolak Arkadiusz | Lebek Marian | 2:3
+2026-12-18 | 01:30 | night tournament POCZESNA | Barton Aleksander | Skorupa Jakub | 2:3
+2026-12-18 | 01:55 | night tournament POCZESNA | Zawistowski Krystian | Bartosik Dominik | 3:0
+2026-12-18 | 02:20 | night tournament POCZESNA | Zielinski Marcin | Zmijewski Artur | 0:3
+2026-12-18 | 02:45 | night tournament POCZESNA | Barton Aleksander | Zawistowski Krystian | 1:3
+2026-12-18 | 03:10 | night tournament POCZESNA | Zmijewski Artur | Skorupa Jakub | 2:3
+2026-12-18 | 03:30 | night tournament POCZESNA | Zielinski Marcin | Bartosik Dominik | 3:0
+2026-12-18 | 03:50 | night tournament POCZESNA | Zawistowski Krystian | Skorupa Jakub | 3:0
+2026-12-18 | 04:10 | night tournament POCZESNA | Barton Aleksander | Zielinski Marcin | 0:3
+2026-12-18 | 04:30 | night tournament POCZESNA | Zmijewski Artur | Bartosik Dominik | 3:1
+2026-12-18 | 04:50 | night tournament POCZESNA | Zawistowski Krystian | Zielinski Marcin | 1:3
+2026-12-18 | 05:00 | morning tournament HSC | Poliniewicz Grzegorz | Zandecki Jan | 1:3
+2026-12-18 | 05:00 | morning tournament HSC2 | Wos Alan | Zochniak Jakub | 1:3
+2026-12-18 | 05:00 | morning tournament OSP | Ruszkiewicz Adam | Hetnar Krzysztof | 1:3
+2026-12-18 | 05:00 | morning tournament OSP2 | Piecowski Miroslaw | Wasilewski Damian | 0:3
+2026-12-18 | 05:10 | morning tournament BLACHOWNIA | Cesarz Milosz | Tkaczyk Henryk | 0:3
+2026-12-18 | 05:10 | night tournament POCZESNA | Barton Aleksander | Zmijewski Artur | 0:3
+2026-12-18 | 05:20 | morning tournament HSC | Kosowski Jakub | Kolodziej Krystian | 3:1
+2026-12-18 | 05:20 | morning tournament HSC2 | Kapik Krzysztof | Filbrandt Tomasz | 0:3
+2026-12-18 | 05:25 | morning tournament OSP | Pruszkowski Jakub | Paszkiewicz Michal | 2:3
+2026-12-18 | 05:25 | morning tournament OSP2 | Pisarczyk Tomasz | Skorski Michal | 3:2
+2026-12-18 | 05:30 | morning tournament BLACHOWNIA | Fomin Yurij | Goniowski Piotr | 3:1
+2026-12-18 | 05:30 | night tournament POCZESNA | Bartosik Dominik | Skorupa Jakub | 0:3
+2026-12-18 | 05:40 | morning tournament HSC | Cyrnek Piotr | Jadczyk Marcin | 3:1
+2026-12-18 | 05:40 | morning tournament HSC2 | Kwapis Jakub | Sulkowski Bartek | 3:2
+2026-12-18 | 05:50 | morning tournament BLACHOWNIA | Sokolowski Oliwier | Lebek Marian | 3:1
+2026-12-18 | 05:50 | morning tournament OSP | Ptak Wiktor | Piechnik Roman | 3:0
+2026-12-18 | 05:50 | morning tournament OSP2 | Klocek Kamil | Wrobel Dariusz | 1:3
+2026-12-18 | 05:50 | night tournament POCZESNA | Zawistowski Krystian | Zmijewski Artur | 3:2
+2026-12-18 | 06:00 | morning tournament HSC | Poliniewicz Grzegorz | Kosowski Jakub | 1:3
+2026-12-18 | 06:00 | morning tournament HSC2 | Wos Alan | Kapik Krzysztof | 3:1
+2026-12-18 | 06:10 | morning tournament BLACHOWNIA | Cesarz Milosz | Fomin Yurij | 0:3
+2026-12-18 | 06:10 | morning tournament OSP | Ruszkiewicz Adam | Pruszkowski Jakub | 3:2
+2026-12-18 | 06:10 | morning tournament OSP2 | Piecowski Miroslaw | Pisarczyk Tomasz | 3:1
+2026-12-18 | 06:10 | night tournament POCZESNA | Zielinski Marcin | Skorupa Jakub | 3:1
+2026-12-18 | 06:20 | morning tournament HSC | Jadczyk Marcin | Zandecki Jan | 1:3
+2026-12-18 | 06:20 | morning tournament HSC2 | Sulkowski Bartek | Zochniak Jakub | 0:3
+2026-12-18 | 06:30 | morning tournament BLACHOWNIA | Lebek Marian | Tkaczyk Henryk | 3:1
+2026-12-18 | 06:30 | morning tournament OSP | Piechnik Roman | Hetnar Krzysztof | 3:2
+2026-12-18 | 06:30 | morning tournament OSP2 | Wrobel Dariusz | Wasilewski Damian | 3:0
+2026-12-18 | 06:30 | night tournament POCZESNA | Barton Aleksander | Bartosik Dominik | 3:0
+2026-12-18 | 06:40 | morning tournament HSC | Cyrnek Piotr | Kolodziej Krystian | 3:0
+2026-12-18 | 06:40 | morning tournament HSC2 | Kwapis Jakub | Filbrandt Tomasz | 3:1
+2026-12-18 | 07:30 | morning tournament BLACHOWNIA | Sokolowski Oliwier | Goniowski Piotr | 3:1
+2026-12-18 | 07:30 | morning tournament HSC | Kosowski Jakub | Zandecki Jan | 0:3
+2026-12-18 | 07:30 | morning tournament HSC2 | Kapik Krzysztof | Zochniak Jakub | 3:2
+2026-12-18 | 07:30 | morning tournament OSP | Ptak Wiktor | Paszkiewicz Michal | 3:2
+2026-12-18 | 07:30 | morning tournament OSP2 | Klocek Kamil | Skorski Michal | 2:3
+2026-12-18 | 07:30 | morning tournament POCZESNA | Tobiasz Wojciech | Kurek Pawel | 3:0
+2026-12-18 | 07:50 | morning tournament BLACHOWNIA | Fomin Yurij | Tkaczyk Henryk | 2:3
+2026-12-18 | 07:50 | morning tournament HSC | Poliniewicz Grzegorz | Cyrnek Piotr | 0:3
+2026-12-18 | 07:50 | morning tournament OSP | Pruszkowski Jakub | Hetnar Krzysztof | 3:1
+2026-12-18 | 07:50 | morning tournament OSP2 | Pisarczyk Tomasz | Wasilewski Damian | 0:3
+2026-12-18 | 07:55 | morning tournament HSC2 | Wos Alan | Kwapis Jakub | 2:3
+2026-12-18 | 07:55 | morning tournament POCZESNA | Wiciok Piotr | Dlugaj Rafal | 0:3
+2026-12-18 | 08:10 | morning tournament BLACHOWNIA | Cesarz Milosz | Sokolowski Oliwier | 3:2
+2026-12-18 | 08:10 | morning tournament HSC | Jadczyk Marcin | Kolodziej Krystian | 0:3
+2026-12-18 | 08:10 | morning tournament OSP | Ruszkiewicz Adam | Ptak Wiktor | 0:3
+2026-12-18 | 08:10 | morning tournament OSP2 | Piecowski Miroslaw | Klocek Kamil | 0:3
+2026-12-18 | 08:15 | morning tournament HSC2 | Sulkowski Bartek | Filbrandt Tomasz | 3:0
+2026-12-18 | 08:20 | morning tournament POCZESNA | Nowak Jakub | Dlugaj Rafal | 0:3
+2026-12-18 | 08:30 | morning tournament BLACHOWNIA | Lebek Marian | Goniowski Piotr | 0:3
+2026-12-18 | 08:30 | morning tournament OSP | Piechnik Roman | Paszkiewicz Michal | 2:3
+2026-12-18 | 08:30 | morning tournament OSP2 | Wrobel Dariusz | Skorski Michal | 0:3
+2026-12-18 | 08:35 | morning tournament HSC | Kosowski Jakub | Cyrnek Piotr | 3:1
+2026-12-18 | 08:35 | morning tournament HSC2 | Kapik Krzysztof | Kwapis Jakub | 1:3
+2026-12-18 | 08:45 | morning tournament POCZESNA | Tobiasz Wojciech | Wiciok Piotr | 1:3
+2026-12-18 | 08:50 | morning tournament BLACHOWNIA | Fomin Yurij | Sokolowski Oliwier | 3:1
+2026-12-18 | 08:50 | morning tournament OSP | Pruszkowski Jakub | Ptak Wiktor | 2:3
+2026-12-18 | 08:50 | morning tournament OSP2 | Pisarczyk Tomasz | Klocek Kamil | 0:3
+2026-12-18 | 08:55 | morning tournament HSC2 | Wos Alan | Sulkowski Bartek | 0:3
+2026-12-18 | 09:00 | morning tournament HSC | Poliniewicz Grzegorz | Jadczyk Marcin | 1:3
+2026-12-18 | 09:10 | morning tournament BLACHOWNIA | Cesarz Milosz | Lebek Marian | 3:2
+2026-12-18 | 09:10 | morning tournament OSP | Ruszkiewicz Adam | Piechnik Roman | 3:0
+2026-12-18 | 09:10 | morning tournament OSP2 | Piecowski Miroslaw | Wrobel Dariusz | 0:3
+2026-12-18 | 09:10 | morning tournament POCZESNA | Dlugaj Rafal | Kurek Pawel | 3:0
+2026-12-18 | 09:20 | morning tournament HSC2 | Filbrandt Tomasz | Zochniak Jakub | 2:3
+2026-12-18 | 09:25 | morning tournament HSC | Kolodziej Krystian | Zandecki Jan | 1:3
+2026-12-18 | 09:30 | morning tournament OSP | Paszkiewicz Michal | Hetnar Krzysztof | 0:3
+2026-12-18 | 09:30 | morning tournament OSP2 | Skorski Michal | Wasilewski Damian | 0:3
+2026-12-18 | 09:30 | morning tournament POCZESNA | Nowak Jakub | Wrzalik Tomasz | 1:3
+2026-12-18 | 09:35 | morning tournament BLACHOWNIA | Goniowski Piotr | Tkaczyk Henryk | 3:1
+2026-12-18 | 09:45 | morning tournament HSC | Kosowski Jakub | Jadczyk Marcin | 3:0
+2026-12-18 | 09:45 | morning tournament HSC2 | Kapik Krzysztof | Sulkowski Bartek | 3:1
+2026-12-18 | 09:50 | morning tournament OSP | Pruszkowski Jakub | Piechnik Roman | 0:3
+2026-12-18 | 09:50 | morning tournament OSP2 | Pisarczyk Tomasz | Wrobel Dariusz | 0:3
+2026-12-18 | 09:55 | morning tournament POCZESNA | Wiciok Piotr | Kurek Pawel | 3:1
+2026-12-18 | 10:00 | morning tournament BLACHOWNIA | Fomin Yurij | Lebek Marian | 3:1
+2026-12-18 | 10:05 | morning tournament HSC | Cyrnek Piotr | Zandecki Jan | 1:3
+2026-12-18 | 10:10 | morning tournament HSC2 | Kwapis Jakub | Zochniak Jakub | 2:3
+2026-12-18 | 10:10 | morning tournament OSP | Ptak Wiktor | Hetnar Krzysztof | 1:3
+2026-12-18 | 10:10 | morning tournament OSP2 | Klocek Kamil | Wasilewski Damian | 0:3
+2026-12-18 | 10:20 | morning tournament BLACHOWNIA | Sokolowski Oliwier | Tkaczyk Henryk | 3:1
+2026-12-18 | 10:20 | morning tournament POCZESNA | Tobiasz Wojciech | Nowak Jakub | 0:3
+2026-12-18 | 10:30 | morning tournament HSC | Poliniewicz Grzegorz | Kolodziej Krystian | 0:3
+2026-12-18 | 10:35 | morning tournament HSC2 | Wos Alan | Filbrandt Tomasz | 3:2
+2026-12-18 | 10:35 | morning tournament OSP | Ruszkiewicz Adam | Paszkiewicz Michal | 2:3
+2026-12-18 | 10:35 | morning tournament OSP2 | Piecowski Miroslaw | Skorski Michal | 3:2
+2026-12-18 | 10:45 | morning tournament BLACHOWNIA | Cesarz Milosz | Goniowski Piotr | 0:3
+2026-12-18 | 10:45 | morning tournament POCZESNA | Dlugaj Rafal | Wrzalik Tomasz | 2:3
+2026-12-18 | 11:00 | afternoon tournament HSC2 | Kwapis Jakub | Zochniak Jakub | 2:3
+2026-12-18 | 11:00 | afternoon tournament OSP | Piechnik Roman | Hetnar Krzysztof | 1:3
+2026-12-18 | 11:00 | afternoon tournament OSP2 | Mrugala Bartlomiej | Wasilewski Damian | 2:3
+2026-12-18 | 11:05 | morning tournament POCZESNA | Wiciok Piotr | Nowak Jakub | 2:3
+2026-12-18 | 11:20 | afternoon tournament HSC2 | Wos Alan | Kolek Maciej | 3:1
+2026-12-18 | 11:25 | afternoon tournament OSP | Pruszkowski Jakub | Paszkiewicz Michal | 0:3
+2026-12-18 | 11:25 | afternoon tournament OSP2 | Pisarczyk Tomasz | Skorski Michal | 3:0
+2026-12-18 | 11:30 | morning tournament POCZESNA | Tobiasz Wojciech | Dlugaj Rafal | 1:3
+2026-12-18 | 11:45 | afternoon tournament HSC2 | Poliniewicz Grzegorz | Filbrandt Tomasz | 3:1
+2026-12-18 | 11:50 | afternoon tournament OSP | Ptak Wiktor | Ruszkiewicz Adam | 1:3
+2026-12-18 | 11:50 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Piecowski Miroslaw | 1:3
+2026-12-18 | 11:55 | morning tournament POCZESNA | Wrzalik Tomasz | Kurek Pawel | 3:1
+2026-12-18 | 12:00 | afternoon tournament HSC | Cyrnek Piotr | Zandecki Jan | 3:2
+2026-12-18 | 12:05 | afternoon tournament HSC2 | Kwapis Jakub | Wos Alan | 3:1
+2026-12-18 | 12:10 | afternoon tournament OSP | Piechnik Roman | Pruszkowski Jakub | 3:1
+2026-12-18 | 12:10 | afternoon tournament OSP2 | Mrugala Bartlomiej | Pisarczyk Tomasz | 1:3
+2026-12-18 | 12:20 | morning tournament POCZESNA | Wiciok Piotr | Wrzalik Tomasz | 2:3
+2026-12-18 | 12:25 | afternoon tournament HSC | Staszczyk Konrad | Kosowski Jakub | 3:1
+2026-12-18 | 12:30 | afternoon tournament HSC2 | Filbrandt Tomasz | Zochniak Jakub | 1:3
+2026-12-18 | 12:35 | afternoon tournament OSP | Ruszkiewicz Adam | Hetnar Krzysztof | 2:3
+2026-12-18 | 12:35 | afternoon tournament OSP2 | Piecowski Miroslaw | Wasilewski Damian | 2:3
+2026-12-18 | 12:40 | morning tournament POCZESNA | Nowak Jakub | Kurek Pawel | 0:3
+2026-12-18 | 12:50 | afternoon tournament HSC | Kolodziej Krystian | Jadczyk Marcin | 2:3
+2026-12-18 | 12:55 | afternoon tournament HSC2 | Poliniewicz Grzegorz | Kolek Maciej | 1:3
+2026-12-18 | 13:00 | afternoon tournament OSP | Ptak Wiktor | Paszkiewicz Michal | 3:0
+2026-12-18 | 13:00 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Skorski Michal | 3:2
+2026-12-18 | 13:05 | morning tournament POCZESNA | Tobiasz Wojciech | Wrzalik Tomasz | 2:3
+2026-12-18 | 13:15 | afternoon tournament HSC | Cyrnek Piotr | Staszczyk Konrad | 3:2
+2026-12-18 | 13:20 | afternoon tournament HSC2 | Wos Alan | Zochniak Jakub | 1:3
+2026-12-18 | 13:25 | afternoon tournament OSP | Pruszkowski Jakub | Hetnar Krzysztof | 3:2
+2026-12-18 | 13:25 | afternoon tournament OSP2 | Pisarczyk Tomasz | Wasilewski Damian | 3:2
+2026-12-18 | 13:30 | afternoon tournament POCZESNA | Dlugaj Rafal | Kurek Pawel | 3:1
+2026-12-18 | 13:40 | afternoon tournament HSC | Jadczyk Marcin | Zandecki Jan | 3:0
+2026-12-18 | 13:45 | afternoon tournament HSC2 | Kwapis Jakub | Poliniewicz Grzegorz | 3:1
+2026-12-18 | 13:50 | afternoon tournament OSP | Piechnik Roman | Ptak Wiktor | 0:3
+2026-12-18 | 13:50 | afternoon tournament OSP2 | Mrugala Bartlomiej | Wisniewski Bartlomiej | 3:0
+2026-12-18 | 13:55 | afternoon tournament POCZESNA | Wiciok Piotr | Nowak Jakub | 3:1
+2026-12-18 | 14:05 | afternoon tournament HSC | Kolodziej Krystian | Kosowski Jakub | 2:3
+2026-12-18 | 14:10 | afternoon tournament HSC2 | Filbrandt Tomasz | Kolek Maciej | 3:2
+2026-12-18 | 14:15 | afternoon tournament OSP | Ruszkiewicz Adam | Paszkiewicz Michal | 3:2
+2026-12-18 | 14:15 | afternoon tournament OSP2 | Piecowski Miroslaw | Skorski Michal | 1:3
+2026-12-18 | 14:20 | afternoon tournament POCZESNA | Wrzalik Tomasz | Tobiasz Wojciech | 1:3
+2026-12-18 | 14:30 | afternoon tournament HSC | Staszczyk Konrad | Zandecki Jan | 1:3
+2026-12-18 | 14:35 | afternoon tournament HSC2 | Wos Alan | Poliniewicz Grzegorz | 3:0
+2026-12-18 | 14:40 | afternoon tournament OSP | Pruszkowski Jakub | Ptak Wiktor | 1:3
+2026-12-18 | 14:40 | afternoon tournament OSP2 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 3:2
+2026-12-18 | 14:45 | afternoon tournament POCZESNA | Dlugaj Rafal | Wiciok Piotr | 0:3
+2026-12-18 | 14:55 | afternoon tournament HSC | Cyrnek Piotr | Kolodziej Krystian | 1:3
+2026-12-18 | 15:00 | afternoon tournament HSC2 | Kwapis Jakub | Filbrandt Tomasz | 0:3
+2026-12-18 | 15:05 | afternoon tournament OSP | Piechnik Roman | Ruszkiewicz Adam | 1:3
+2026-12-18 | 15:05 | afternoon tournament OSP2 | Mrugala Bartlomiej | Piecowski Miroslaw | 1:3
+2026-12-18 | 15:10 | afternoon tournament POCZESNA | Tobiasz Wojciech | Kurek Pawel | 0:3
+2026-12-18 | 15:20 | afternoon tournament HSC | Jadczyk Marcin | Kosowski Jakub | 1:3
+2026-12-18 | 15:25 | afternoon tournament HSC2 | Kolek Maciej | Zochniak Jakub | 3:1
+2026-12-18 | 15:30 | afternoon tournament OSP | Paszkiewicz Michal | Hetnar Krzysztof | 2:3
+2026-12-18 | 15:30 | afternoon tournament OSP2 | Skorski Michal | Wasilewski Damian | 1:3
+2026-12-18 | 15:30 | afternoon tournament POCZESNA | Wrzalik Tomasz | Nowak Jakub | 2:3
+2026-12-18 | 15:45 | afternoon tournament HSC | Staszczyk Konrad | Kolodziej Krystian | 3:0
+2026-12-18 | 15:50 | afternoon tournament HSC2 | Wos Alan | Filbrandt Tomasz | 1:3
+2026-12-18 | 15:55 | afternoon tournament OSP | Pruszkowski Jakub | Ruszkiewicz Adam | 3:0
+2026-12-18 | 15:55 | afternoon tournament OSP2 | Pisarczyk Tomasz | Piecowski Miroslaw | 3:0
+2026-12-18 | 15:55 | afternoon tournament POCZESNA | Wiciok Piotr | Kurek Pawel | 2:3
+2026-12-18 | 16:10 | afternoon tournament HSC | Cyrnek Piotr | Jadczyk Marcin | 3:2
+2026-12-18 | 16:15 | afternoon tournament HSC2 | Poliniewicz Grzegorz | Zochniak Jakub | 3:1
+2026-12-18 | 16:20 | afternoon tournament OSP | Ptak Wiktor | Hetnar Krzysztof | 1:3
+2026-12-18 | 16:20 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Wasilewski Damian | 2:3
+2026-12-18 | 16:20 | afternoon tournament POCZESNA | Dlugaj Rafal | Wrzalik Tomasz | 3:0
+2026-12-18 | 16:35 | afternoon tournament HSC | Kosowski Jakub | Zandecki Jan | 3:2
+2026-12-18 | 16:35 | afternoon tournament HSC2 | Kwapis Jakub | Kolek Maciej | 3:0
+2026-12-18 | 16:40 | afternoon tournament OSP | Piechnik Roman | Paszkiewicz Michal | 3:0
+2026-12-18 | 16:40 | afternoon tournament OSP2 | Mrugala Bartlomiej | Skorski Michal | 3:0
+2026-12-18 | 16:45 | afternoon tournament POCZESNA | Tobiasz Wojciech | Nowak Jakub | 3:2
+2026-12-18 | 17:00 | afternoon tournament HSC | Staszczyk Konrad | Jadczyk Marcin | 0:3
+2026-12-18 | 17:00 | evening tournament OSP | Oracz Lukasz | Juszczyk Krzysztof | 3:2
+2026-12-18 | 17:00 | evening tournament OSP2 | Francka Lukasz | Konopka Marcin | 3:2
+2026-12-18 | 17:05 | afternoon tournament POCZESNA | Wiciok Piotr | Wrzalik Tomasz | 2:3
+2026-12-18 | 17:10 | evening tournament BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 2:3
+2026-12-18 | 17:25 | afternoon tournament HSC | Kolodziej Krystian | Zandecki Jan | 3:1
+2026-12-18 | 17:25 | evening tournament OSP | Polok Pawel | Szymanski Igor | 1:3
+2026-12-18 | 17:25 | evening tournament OSP2 | Wolny Michal | Kordaszewski Tomasz | 0:3
+2026-12-18 | 17:30 | afternoon tournament POCZESNA | Dlugaj Rafal | Tobiasz Wojciech | 3:0
+2026-12-18 | 17:35 | evening tournament BLACHOWNIA | Zawistowski Krystian | Kubiak Artur | 0:3
+2026-12-18 | 17:45 | afternoon tournament HSC | Cyrnek Piotr | Kosowski Jakub | 0:3
+2026-12-18 | 17:50 | evening tournament OSP | Guzik Michal | Szlubowski Dariusz | 0:3
+2026-12-18 | 17:50 | evening tournament OSP2 | Malcher Marcin | Barton Aleksander | 3:2
+2026-12-18 | 17:55 | afternoon tournament POCZESNA | Nowak Jakub | Kurek Pawel | 3:1
+2026-12-18 | 18:00 | evening tournament BLACHOWNIA | Krutak Michal | Kwiatkowski Kacper | 1:3
+2026-12-18 | 18:05 | evening tournament HSC | Mugowski Arkadiusz | Sulkowski Karol | 3:1
+2026-12-18 | 18:15 | evening tournament OSP | Oracz Lukasz | Polok Pawel | 3:2
+2026-12-18 | 18:15 | evening tournament OSP2 | Francka Lukasz | Wolny Michal | 3:2
+2026-12-18 | 18:20 | afternoon tournament POCZESNA | Wiciok Piotr | Tobiasz Wojciech | 2:3
+2026-12-18 | 18:25 | evening tournament BLACHOWNIA | Pawlik Cezary | Zawistowski Krystian | 3:1
+2026-12-18 | 18:30 | evening tournament HSC | Pilch Aleksander | Rudomina Kamil | 3:2
+2026-12-18 | 18:35 | evening tournament OSP | Szlubowski Dariusz | Juszczyk Krzysztof | 3:0
+2026-12-18 | 18:35 | evening tournament OSP2 | Barton Aleksander | Konopka Marcin | 3:2
+2026-12-18 | 18:40 | afternoon tournament POCZESNA | Wrzalik Tomasz | Kurek Pawel | 0:3
+2026-12-18 | 18:50 | evening tournament BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 1:3
+2026-12-18 | 18:55 | evening tournament HSC | Piotrowski Tadeusz | Wozniak Jakub | 0:3
+2026-12-18 | 18:55 | evening tournament OSP | Guzik Michal | Szymanski Igor | 2:3
+2026-12-18 | 18:55 | evening tournament OSP2 | Malcher Marcin | Kordaszewski Tomasz | 3:1
+2026-12-18 | 19:05 | afternoon tournament POCZESNA | Dlugaj Rafal | Nowak Jakub | 3:0
+2026-12-18 | 19:10 | evening tournament BLACHOWNIA | Krutak Michal | Kubiak Artur | 1:3
+2026-12-18 | 19:20 | evening tournament HSC | Mugowski Arkadiusz | Pilch Aleksander | 0:3
+2026-12-18 | 19:20 | evening tournament OSP | Polok Pawel | Juszczyk Krzysztof | 0:3
+2026-12-18 | 19:20 | evening tournament OSP2 | Wolny Michal | Konopka Marcin | 3:1
+2026-12-18 | 19:30 | evening tournament POCZESNA | Wiza Roman | Slosarczyk Pawel | 1:3
+2026-12-18 | 19:35 | evening tournament BLACHOWNIA | Zawistowski Krystian | Oracz Jacek | 3:0
+2026-12-18 | 19:40 | evening tournament HSC | Wozniak Jakub | Sulkowski Karol | 3:1
+2026-12-18 | 19:45 | evening tournament OSP | Oracz Lukasz | Guzik Michal | 3:2
+2026-12-18 | 19:45 | evening tournament OSP2 | Francka Lukasz | Malcher Marcin | 3:1
+2026-12-18 | 19:55 | evening tournament POCZESNA | Szymik Robert | Michalski Jakub | 3:2
+2026-12-18 | 20:00 | evening tournament BLACHOWNIA | Pawlik Cezary | Krutak Michal | 1:3
+2026-12-18 | 20:05 | evening tournament HSC | Piotrowski Tadeusz | Rudomina Kamil | 3:0
+2026-12-18 | 20:10 | evening tournament OSP | Szlubowski Dariusz | Szymanski Igor | 3:0
+2026-12-18 | 20:10 | evening tournament OSP2 | Barton Aleksander | Kordaszewski Tomasz | 2:3
+2026-12-18 | 20:20 | evening tournament POCZESNA | Fira Damian | Sawicki Grzegorz | 2:3
+2026-12-18 | 20:25 | evening tournament BLACHOWNIA | Kwiatkowski Kacper | Kubiak Artur | 1:3
+2026-12-18 | 20:30 | evening tournament HSC | Pilch Aleksander | Sulkowski Karol | 3:0
+2026-12-18 | 20:30 | evening tournament OSP | Polok Pawel | Guzik Michal | 3:0
+2026-12-18 | 20:30 | evening tournament OSP2 | Wolny Michal | Malcher Marcin | 3:1
+2026-12-18 | 20:45 | evening tournament BLACHOWNIA | Zawistowski Krystian | Krutak Michal | 3:2
+2026-12-18 | 20:45 | evening tournament POCZESNA | Wiza Roman | Szymik Robert | 1:3
+2026-12-18 | 20:50 | evening tournament HSC | Mugowski Arkadiusz | Piotrowski Tadeusz | 0:3
+2026-12-18 | 20:55 | evening tournament OSP | Oracz Lukasz | Szlubowski Dariusz | 0:3
+2026-12-18 | 20:55 | evening tournament OSP2 | Francka Lukasz | Barton Aleksander | 3:0
+2026-12-18 | 21:10 | evening tournament BLACHOWNIA | Pawlik Cezary | Kwiatkowski Kacper | 3:1
+2026-12-18 | 21:10 | evening tournament POCZESNA | Sawicki Grzegorz | Slosarczyk Pawel | 3:2
+2026-12-18 | 21:15 | evening tournament HSC | Wozniak Jakub | Rudomina Kamil | 3:1
+2026-12-18 | 21:20 | evening tournament OSP | Szymanski Igor | Juszczyk Krzysztof | 3:1
+2026-12-18 | 21:20 | evening tournament OSP2 | Kordaszewski Tomasz | Konopka Marcin | 3:1
+2026-12-18 | 21:30 | evening tournament POCZESNA | Fira Damian | Michalski Jakub | 2:3
+2026-12-18 | 21:35 | evening tournament BLACHOWNIA | Kubiak Artur | Oracz Jacek | 1:3
+2026-12-18 | 21:40 | evening tournament HSC | Pilch Aleksander | Piotrowski Tadeusz | 3:2
+2026-12-18 | 21:40 | evening tournament OSP | Polok Pawel | Szlubowski Dariusz | 1:3
+2026-12-18 | 21:40 | evening tournament OSP2 | Wolny Michal | Barton Aleksander | 1:3
+2026-12-18 | 21:55 | evening tournament POCZESNA | Szymik Robert | Slosarczyk Pawel | 3:2
+2026-12-18 | 22:00 | evening tournament BLACHOWNIA | Zawistowski Krystian | Kwiatkowski Kacper | 3:2
+2026-12-18 | 22:05 | evening tournament HSC | Mugowski Arkadiusz | Wozniak Jakub | 3:1
+2026-12-18 | 22:05 | evening tournament OSP | Guzik Michal | Juszczyk Krzysztof | 2:3
+2026-12-18 | 22:05 | evening tournament OSP2 | Malcher Marcin | Konopka Marcin | 3:1
+2026-12-18 | 22:20 | evening tournament BLACHOWNIA | Krutak Michal | Oracz Jacek | 1:3
+2026-12-18 | 22:20 | evening tournament POCZESNA | Wiza Roman | Fira Damian | 3:1
+2026-12-18 | 22:30 | evening tournament HSC | Rudomina Kamil | Sulkowski Karol | 1:3
+2026-12-18 | 22:30 | evening tournament OSP | Oracz Lukasz | Szymanski Igor | 3:0
+2026-12-18 | 22:30 | evening tournament OSP2 | Francka Lukasz | Kordaszewski Tomasz | 1:3
+2026-12-18 | 22:45 | evening tournament BLACHOWNIA | Pawlik Cezary | Kubiak Artur | 3:2
+2026-12-18 | 22:45 | evening tournament POCZESNA | Sawicki Grzegorz | Michalski Jakub | 1:3
+2026-12-18 | 23:00 | evening tournament HSC | Pilch Aleksander | Wozniak Jakub | 3:0
+2026-12-18 | 23:00 | night tournament OSP | Adach Rafal | Juszczyk Krzysztof | 3:2
+2026-12-18 | 23:05 | evening tournament POCZESNA | Szymik Robert | Fira Damian | 3:1
+2026-12-18 | 23:05 | night tournament OSP2 | Przebierala Tomasz | Konopka Marcin | 0:3
+2026-12-18 | 23:10 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 1:3
+2026-12-18 | 23:20 | evening tournament HSC | Piotrowski Tadeusz | Sulkowski Karol | 2:3
+2026-12-18 | 23:20 | night tournament OSP | Polok Pawel | Szymanski Igor | 3:2
+2026-12-18 | 23:30 | evening tournament POCZESNA | Wiza Roman | Sawicki Grzegorz | 1:3
+2026-12-18 | 23:30 | night tournament OSP2 | Wolny Michal | Kordaszewski Tomasz | 3:2
+2026-12-18 | 23:35 | night tournament BLACHOWNIA | Zawistowski Krystian | Kubiak Artur | 0:3
+2026-12-18 | 23:45 | evening tournament HSC | Mugowski Arkadiusz | Rudomina Kamil | 0:3
+2026-12-18 | 23:45 | night tournament OSP | Guzik Michal | Oracz Lukasz | 3:1
+2026-12-18 | 23:55 | evening tournament POCZESNA | Michalski Jakub | Slosarczyk Pawel | 3:1
+2026-12-18 | 23:55 | night tournament OSP2 | Malcher Marcin | Francka Lukasz | 0:3
+2026-12-19 | 00:00 | night tournament BLACHOWNIA | Krutak Michal | Pawlik Cezary | 0:3
+2026-12-19 | 00:05 | night tournament HSC | Pilch Aleksander | Rudomina Kamil | 0:3
+2026-12-19 | 00:10 | night tournament OSP | Adach Rafal | Polok Pawel | 0:3
+2026-12-19 | 00:15 | night tournament OSP2 | Przebierala Tomasz | Wolny Michal | 0:3
+2026-12-19 | 00:20 | evening tournament POCZESNA | Szymik Robert | Sawicki Grzegorz | 3:0
+2026-12-19 | 00:25 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Zawistowski Krystian | 0:3
+2026-12-19 | 00:30 | night tournament HSC | Mugowski Arkadiusz | Wozniak Jakub | 1:3
+2026-12-19 | 00:35 | night tournament OSP | Oracz Lukasz | Juszczyk Krzysztof | 3:1
+2026-12-19 | 00:35 | night tournament OSP2 | Francka Lukasz | Konopka Marcin | 3:0
+2026-12-19 | 00:40 | evening tournament POCZESNA | Fira Damian | Slosarczyk Pawel | 3:1
+2026-12-19 | 00:50 | night tournament BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 3:1
+2026-12-19 | 00:50 | night tournament HSC | Mugowski Arkadiusz | Piotrowski Tadeusz | 3:0
+2026-12-19 | 00:55 | night tournament OSP | Guzik Michal | Szymanski Igor | 3:2
+2026-12-19 | 00:55 | night tournament OSP2 | Malcher Marcin | Kordaszewski Tomasz | 2:3
+2026-12-19 | 01:05 | evening tournament POCZESNA | Wiza Roman | Michalski Jakub | 3:0
+2026-12-19 | 01:10 | night tournament BLACHOWNIA | Krutak Michal | Kubiak Artur | 3:2
+2026-12-19 | 01:15 | night tournament HSC | Rudomina Kamil | Wozniak Jakub | 1:3
+2026-12-19 | 01:20 | night tournament OSP | Polok Pawel | Juszczyk Krzysztof | 0:3
+2026-12-19 | 01:20 | night tournament OSP2 | Wolny Michal | Konopka Marcin | 3:1
+2026-12-19 | 01:30 | night tournament POCZESNA | Sawicki Grzegorz | Slosarczyk Pawel | 0:3
+2026-12-19 | 01:35 | night tournament BLACHOWNIA | Zawistowski Krystian | Oracz Jacek | 3:2
+2026-12-19 | 01:35 | night tournament HSC | Piotrowski Tadeusz | Rudomina Kamil | 1:3
+2026-12-19 | 01:45 | night tournament OSP | Adach Rafal | Guzik Michal | 0:3
+2026-12-19 | 01:45 | night tournament OSP2 | Przebierala Tomasz | Malcher Marcin | 0:3
+2026-12-19 | 01:55 | night tournament HSC | Pilch Aleksander | Wozniak Jakub | 3:1
+2026-12-19 | 01:55 | night tournament POCZESNA | Szymik Robert | Michalski Jakub | 3:0
+2026-12-19 | 02:00 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Krutak Michal | 2:3
+2026-12-19 | 02:10 | night tournament OSP | Oracz Lukasz | Szymanski Igor | 0:3
+2026-12-19 | 02:10 | night tournament OSP2 | Francka Lukasz | Kordaszewski Tomasz | 3:2
+2026-12-19 | 02:20 | night tournament HSC | Mugowski Arkadiusz | Rudomina Kamil | 0:3
+2026-12-19 | 02:20 | night tournament POCZESNA | Fira Damian | Wiza Roman | 1:3
+2026-12-19 | 02:25 | night tournament BLACHOWNIA | Pawlik Cezary | Kubiak Artur | 1:3
+2026-12-19 | 02:35 | night tournament OSP | Polok Pawel | Guzik Michal | 3:1
+2026-12-19 | 02:35 | night tournament OSP2 | Wolny Michal | Malcher Marcin | 1:3
+2026-12-19 | 02:45 | night tournament BLACHOWNIA | Zawistowski Krystian | Krutak Michal | 3:1
+2026-12-19 | 02:45 | night tournament HSC | Pilch Aleksander | Piotrowski Tadeusz | 3:1
+2026-12-19 | 02:45 | night tournament POCZESNA | Sawicki Grzegorz | Szymik Robert | 0:3
+2026-12-19 | 03:00 | night tournament OSP | Adach Rafal | Oracz Lukasz | 1:3
+2026-12-19 | 03:00 | night tournament OSP2 | Przebierala Tomasz | Francka Lukasz | 0:3
+2026-12-19 | 03:10 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Pawlik Cezary | 0:3
+2026-12-19 | 03:10 | night tournament HSC | Mugowski Arkadiusz | Pilch Aleksander | 2:3
+2026-12-19 | 03:10 | night tournament POCZESNA | Wiza Roman | Slosarczyk Pawel | 0:3
+2026-12-19 | 03:25 | night tournament OSP | Szymanski Igor | Juszczyk Krzysztof | 3:2
+2026-12-19 | 03:25 | night tournament OSP2 | Kordaszewski Tomasz | Konopka Marcin | 3:0
+2026-12-19 | 03:30 | night tournament HSC | Piotrowski Tadeusz | Wozniak Jakub | 0:3
+2026-12-19 | 03:30 | night tournament POCZESNA | Fira Damian | Michalski Jakub | 3:2
+2026-12-19 | 03:35 | night tournament BLACHOWNIA | Kubiak Artur | Oracz Jacek | 3:1
+2026-12-19 | 03:45 | night tournament OSP | Polok Pawel | Oracz Lukasz | 0:3
+2026-12-19 | 03:50 | night tournament OSP2 | Wolny Michal | Francka Lukasz | 0:3
+2026-12-19 | 03:55 | night tournament POCZESNA | Szymik Robert | Slosarczyk Pawel | 3:0
+2026-12-19 | 04:00 | night tournament BLACHOWNIA | Zawistowski Krystian | Pawlik Cezary | 1:3
+2026-12-19 | 04:10 | night tournament OSP | Guzik Michal | Juszczyk Krzysztof | 0:3
+2026-12-19 | 04:10 | night tournament OSP2 | Malcher Marcin | Konopka Marcin | 3:2
+2026-12-19 | 04:20 | night tournament BLACHOWNIA | Krutak Michal | Oracz Jacek | 0:3
+2026-12-19 | 04:20 | night tournament POCZESNA | Sawicki Grzegorz | Fira Damian | 0:3
+2026-12-19 | 04:30 | night tournament OSP2 | Przebierala Tomasz | Kordaszewski Tomasz | 0:3
+2026-12-19 | 04:35 | night tournament OSP | Adach Rafal | Szymanski Igor | 0:3
+2026-12-19 | 04:45 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Kubiak Artur | 3:2
+2026-12-19 | 04:45 | night tournament POCZESNA | Wiza Roman | Michalski Jakub | 3:0
+2026-12-19 | 05:00 | morning tournament HSC | Cyrnek Piotr | Kosowski Jakub | 2:3
+2026-12-19 | 05:00 | morning tournament HSC2 | Kolek Maciej | Kukawka Milosz | 2:3
+2026-12-19 | 05:00 | morning tournament OSP | Oracz Michal | Lukaszewski Mikolaj | 0:3
+2026-12-19 | 05:00 | morning tournament OSP2 | Szoltysek Artur | Eliasz Adrian | 1:3
+2026-12-19 | 05:05 | night tournament POCZESNA | Szymik Robert | Fira Damian | 1:3
+2026-12-19 | 05:10 | morning tournament BLACHOWNIA | Urban Wojciech | Kowalczyk Marcin | 3:1
+2026-12-19 | 05:20 | morning tournament HSC2 | Stapor Rafal | Wos Alan | 3:0
+2026-12-19 | 05:25 | morning tournament HSC | Petas Kacper | Zandecki Jan | 1:3
+2026-12-19 | 05:25 | morning tournament OSP | Lach Marcin | Wydmuch Mateusz | 3:0
+2026-12-19 | 05:25 | morning tournament OSP2 | Poloszczanski Dawid | Guminski Krzysztof | 3:1
+2026-12-19 | 05:30 | night tournament POCZESNA | Sawicki Grzegorz | Wiza Roman | 0:3
+2026-12-19 | 05:35 | morning tournament BLACHOWNIA | Koczyba Mariusz | Adach Rafal | 3:1
+2026-12-19 | 05:40 | morning tournament HSC2 | Adamiak Grzegorz | Marchlewski Marcin | 2:3
+2026-12-19 | 05:45 | morning tournament HSC | Malachowski Michal | Spanik Tibor | 2:3
+2026-12-19 | 05:50 | morning tournament OSP | Adamus Mariusz | Skorko Bartlomiej | 2:3
+2026-12-19 | 05:50 | morning tournament OSP2 | Rolak Jaroslaw | Wisniewski Bartlomiej | 2:3
+2026-12-19 | 05:55 | night tournament POCZESNA | Michalski Jakub | Slosarczyk Pawel | 2:3
+2026-12-19 | 06:00 | morning tournament BLACHOWNIA | Tkaczyk Henryk | Lojtek Tomasz | 3:1
+2026-12-19 | 06:00 | morning tournament HSC2 | Kolek Maciej | Stapor Rafal | 1:3
+2026-12-19 | 06:10 | morning tournament HSC | Cyrnek Piotr | Petas Kacper | 0:3
+2026-12-19 | 06:10 | morning tournament OSP | Oracz Michal | Lach Marcin | 1:3
+2026-12-19 | 06:10 | morning tournament OSP2 | Szoltysek Artur | Poloszczanski Dawid | 3:2
+2026-12-19 | 06:20 | night tournament POCZESNA | Szymik Robert | Wiza Roman | 3:2
+2026-12-19 | 06:25 | morning tournament BLACHOWNIA | Urban Wojciech | Koczyba Mariusz | 3:0
+2026-12-19 | 06:25 | morning tournament HSC2 | Marchlewski Marcin | Kukawka Milosz | 3:0
+2026-12-19 | 06:30 | morning tournament HSC | Spanik Tibor | Kosowski Jakub | 0:3
+2026-12-19 | 06:30 | morning tournament OSP | Skorko Bartlomiej | Lukaszewski Mikolaj | 1:3
+2026-12-19 | 06:30 | morning tournament OSP2 | Wisniewski Bartlomiej | Eliasz Adrian | 3:2
+2026-12-19 | 06:40 | night tournament POCZESNA | Fira Damian | Slosarczyk Pawel | 1:3
+2026-12-19 | 06:50 | morning tournament BLACHOWNIA | Lojtek Tomasz | Kowalczyk Marcin | 2:3
+2026-12-19 | 06:50 | morning tournament HSC2 | Adamiak Grzegorz | Wos Alan | 1:3
+2026-12-19 | 06:55 | morning tournament HSC | Malachowski Michal | Zandecki Jan | 3:2
+2026-12-19 | 06:55 | morning tournament OSP | Adamus Mariusz | Wydmuch Mateusz | 3:2
+2026-12-19 | 06:55 | morning tournament OSP2 | Rolak Jaroslaw | Guminski Krzysztof | 1:3
+2026-12-19 | 07:05 | night tournament POCZESNA | Sawicki Grzegorz | Michalski Jakub | 0:3
+2026-12-19 | 07:10 | morning tournament BLACHOWNIA | Tkaczyk Henryk | Adach Rafal | 1:3
+2026-12-19 | 07:15 | morning tournament HSC | Petas Kacper | Kosowski Jakub | 3:1
+2026-12-19 | 07:15 | morning tournament HSC2 | Stapor Rafal | Kukawka Milosz | 1:3
+2026-12-19 | 07:15 | morning tournament OSP | Lach Marcin | Lukaszewski Mikolaj | 2:3
+2026-12-19 | 07:15 | morning tournament OSP2 | Poloszczanski Dawid | Eliasz Adrian | 3:2
+2026-12-19 | 07:30 | morning tournament POCZESNA | Szostok Sebastian | Buczynski Witold | 3:0
+2026-12-19 | 07:35 | morning tournament BLACHOWNIA | Koczyba Mariusz | Kowalczyk Marcin | 0:3
+2026-12-19 | 07:35 | morning tournament HSC2 | Kolek Maciej | Adamiak Grzegorz | 0:3
+2026-12-19 | 07:40 | morning tournament HSC | Cyrnek Piotr | Malachowski Michal | 3:2
+2026-12-19 | 07:40 | morning tournament OSP | Oracz Michal | Adamus Mariusz | 3:2
+2026-12-19 | 07:40 | morning tournament OSP2 | Szoltysek Artur | Rolak Jaroslaw | 1:3
+2026-12-19 | 07:55 | morning tournament POCZESNA | Malcherek Adam | Wieczerzak Jacek | 0:3
+2026-12-19 | 08:00 | morning tournament BLACHOWNIA | Urban Wojciech | Tkaczyk Henryk | 3:1
+2026-12-19 | 08:00 | morning tournament HSC2 | Marchlewski Marcin | Wos Alan | 3:2
+2026-12-19 | 08:05 | morning tournament HSC | Spanik Tibor | Zandecki Jan | 3:1
+2026-12-19 | 08:05 | morning tournament OSP | Skorko Bartlomiej | Wydmuch Mateusz | 3:0
+2026-12-19 | 08:05 | morning tournament OSP2 | Wisniewski Bartlomiej | Guminski Krzysztof | 3:2
+2026-12-19 | 08:20 | morning tournament POCZESNA | Piechnik Roman | Wydmuch Lukasz | 3:2
+2026-12-19 | 08:25 | morning tournament BLACHOWNIA | Lojtek Tomasz | Adach Rafal | 1:3
+2026-12-19 | 08:25 | morning tournament HSC2 | Stapor Rafal | Adamiak Grzegorz | 3:0
+2026-12-19 | 08:30 | morning tournament HSC | Petas Kacper | Malachowski Michal | 1:3
+2026-12-19 | 08:30 | morning tournament OSP | Lach Marcin | Adamus Mariusz | 3:2
+2026-12-19 | 08:30 | morning tournament OSP2 | Poloszczanski Dawid | Rolak Jaroslaw | 1:3
+2026-12-19 | 08:45 | morning tournament BLACHOWNIA | Koczyba Mariusz | Tkaczyk Henryk | 1:3
+2026-12-19 | 08:45 | morning tournament POCZESNA | Szostok Sebastian | Malcherek Adam | 1:3
+2026-12-19 | 08:50 | morning tournament HSC2 | Kolek Maciej | Marchlewski Marcin | 3:1
+2026-12-19 | 08:55 | morning tournament HSC | Cyrnek Piotr | Spanik Tibor | 1:3
+2026-12-19 | 08:55 | morning tournament OSP | Oracz Michal | Skorko Bartlomiej | 3:2
+2026-12-19 | 08:55 | morning tournament OSP2 | Szoltysek Artur | Wisniewski Bartlomiej | 3:1
+2026-12-19 | 09:10 | morning tournament BLACHOWNIA | Urban Wojciech | Lojtek Tomasz | 3:2
+2026-12-19 | 09:10 | morning tournament POCZESNA | Wydmuch Lukasz | Buczynski Witold | 3:0
+2026-12-19 | 09:15 | morning tournament HSC2 | Wos Alan | Kukawka Milosz | 3:0
+2026-12-19 | 09:20 | morning tournament HSC | Zandecki Jan | Kosowski Jakub | 3:1
+2026-12-19 | 09:20 | morning tournament OSP | Wydmuch Mateusz | Lukaszewski Mikolaj | 0:3
+2026-12-19 | 09:20 | morning tournament OSP2 | Guminski Krzysztof | Eliasz Adrian | 1:3
+2026-12-19 | 09:30 | morning tournament POCZESNA | Piechnik Roman | Wieczerzak Jacek | 3:2
+2026-12-19 | 09:35 | morning tournament BLACHOWNIA | Adach Rafal | Kowalczyk Marcin | 0:3
+2026-12-19 | 09:40 | morning tournament HSC2 | Stapor Rafal | Marchlewski Marcin | 0:3
+2026-12-19 | 09:40 | morning tournament OSP2 | Poloszczanski Dawid | Wisniewski Bartlomiej | 2:3
+2026-12-19 | 09:45 | morning tournament HSC | Petas Kacper | Spanik Tibor | 3:0
+2026-12-19 | 09:45 | morning tournament OSP | Lach Marcin | Skorko Bartlomiej | 1:3
+2026-12-19 | 09:55 | morning tournament POCZESNA | Malcherek Adam | Buczynski Witold | 2:3
+2026-12-19 | 10:00 | morning tournament BLACHOWNIA | Koczyba Mariusz | Lojtek Tomasz | 0:3
+2026-12-19 | 10:05 | morning tournament HSC | Malachowski Michal | Kosowski Jakub | 1:3
+2026-12-19 | 10:05 | morning tournament HSC2 | Adamiak Grzegorz | Kukawka Milosz | 3:1
+2026-12-19 | 10:10 | morning tournament OSP | Adamus Mariusz | Lukaszewski Mikolaj | 1:3
+2026-12-19 | 10:10 | morning tournament OSP2 | Rolak Jaroslaw | Eliasz Adrian | 3:2
+2026-12-19 | 10:20 | morning tournament BLACHOWNIA | Tkaczyk Henryk | Kowalczyk Marcin | 3:1
+2026-12-19 | 10:20 | morning tournament POCZESNA | Szostok Sebastian | Piechnik Roman | 3:1
+2026-12-19 | 10:30 | morning tournament HSC | Cyrnek Piotr | Zandecki Jan | 1:3
+2026-12-19 | 10:30 | morning tournament HSC2 | Kolek Maciej | Wos Alan | 3:1
+2026-12-19 | 10:35 | morning tournament OSP | Oracz Michal | Wydmuch Mateusz | 1:3
+2026-12-19 | 10:35 | morning tournament OSP2 | Szoltysek Artur | Guminski Krzysztof | 1:3
+2026-12-19 | 10:45 | morning tournament BLACHOWNIA | Urban Wojciech | Adach Rafal | 0:3
+2026-12-19 | 10:45 | morning tournament POCZESNA | Wydmuch Lukasz | Wieczerzak Jacek | 3:1
+2026-12-19 | 11:00 | afternoon tournament HSC | Spanik Tibor | Petas Kacper | 3:0
+2026-12-19 | 11:00 | afternoon tournament HSC2 | Marchlewski Marcin | Stapor Rafal | 3:1
+2026-12-19 | 11:00 | afternoon tournament OSP | Skorko Bartlomiej | Lukaszewski Mikolaj | 3:0
+2026-12-19 | 11:00 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Eliasz Adrian | 3:2
+2026-12-19 | 11:05 | morning tournament POCZESNA | Malcherek Adam | Piechnik Roman | 3:2
+2026-12-19 | 11:20 | afternoon tournament HSC | Cyrnek Piotr | Malachowski Michal | 3:2
+2026-12-19 | 11:20 | afternoon tournament HSC2 | Wos Alan | Adamiak Grzegorz | 0:3
+2026-12-19 | 11:25 | afternoon tournament OSP | Lach Marcin | Wydmuch Mateusz | 3:0
+2026-12-19 | 11:25 | afternoon tournament OSP2 | Poloszczanski Dawid | Guminski Krzysztof | 0:3
+2026-12-19 | 11:30 | morning tournament POCZESNA | Szostok Sebastian | Wydmuch Lukasz | 3:1
+2026-12-19 | 11:40 | afternoon tournament HSC | Kosowski Jakub | Zandecki Jan | 1:3
+2026-12-19 | 11:45 | afternoon tournament HSC2 | Kukawka Milosz | Kolek Maciej | 0:3
+2026-12-19 | 11:50 | afternoon tournament OSP | Adamus Mariusz | Oracz Michal | 3:0
+2026-12-19 | 11:50 | afternoon tournament OSP2 | Rolak Jaroslaw | Szoltysek Artur | 3:1
+2026-12-19 | 11:55 | morning tournament POCZESNA | Wieczerzak Jacek | Buczynski Witold | 2:3
+2026-12-19 | 12:00 | afternoon tournament HSC | Spanik Tibor | Cyrnek Piotr | 1:3
+2026-12-19 | 12:05 | afternoon tournament HSC2 | Marchlewski Marcin | Wos Alan | 1:3
+2026-12-19 | 12:10 | afternoon tournament OSP | Skorko Bartlomiej | Lach Marcin | 3:1
+2026-12-19 | 12:10 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Poloszczanski Dawid | 0:3
+2026-12-19 | 12:20 | morning tournament POCZESNA | Malcherek Adam | Wydmuch Lukasz | 3:0
+2026-12-19 | 12:25 | afternoon tournament HSC | Zandecki Jan | Petas Kacper | 3:0
+2026-12-19 | 12:30 | afternoon tournament HSC2 | Kolek Maciej | Stapor Rafal | 3:0
+2026-12-19 | 12:35 | afternoon tournament OSP | Oracz Michal | Lukaszewski Mikolaj | 3:0
+2026-12-19 | 12:35 | afternoon tournament OSP2 | Szoltysek Artur | Eliasz Adrian | 3:0
+2026-12-19 | 12:40 | morning tournament POCZESNA | Piechnik Roman | Buczynski Witold | 3:0
+2026-12-19 | 12:50 | afternoon tournament HSC | Kosowski Jakub | Malachowski Michal | 2:3
+2026-12-19 | 12:55 | afternoon tournament HSC2 | Kukawka Milosz | Adamiak Grzegorz | 0:3
+2026-12-19 | 13:00 | afternoon tournament OSP | Adamus Mariusz | Wydmuch Mateusz | 2:3
+2026-12-19 | 13:00 | afternoon tournament OSP2 | Rolak Jaroslaw | Guminski Krzysztof | 3:2
+2026-12-19 | 13:05 | morning tournament POCZESNA | Szostok Sebastian | Wieczerzak Jacek | 1:3
+2026-12-19 | 13:15 | afternoon tournament HSC | Cyrnek Piotr | Petas Kacper | 3:1
+2026-12-19 | 13:20 | afternoon tournament HSC2 | Wos Alan | Stapor Rafal | 3:2
+2026-12-19 | 13:25 | afternoon tournament OSP | Lach Marcin | Lukaszewski Mikolaj | 3:0
+2026-12-19 | 13:25 | afternoon tournament OSP2 | Poloszczanski Dawid | Eliasz Adrian | 3:2
+2026-12-19 | 13:30 | afternoon tournament POCZESNA | Wydmuch Lukasz | Buczynski Witold | 3:0
+2026-12-19 | 13:40 | afternoon tournament HSC | Spanik Tibor | Kosowski Jakub | 0:3
+2026-12-19 | 13:45 | afternoon tournament HSC2 | Marchlewski Marcin | Kukawka Milosz | 2:3
+2026-12-19 | 13:50 | afternoon tournament OSP | Skorko Bartlomiej | Adamus Mariusz | 3:1
+2026-12-19 | 13:50 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Rolak Jaroslaw | 3:2
+2026-12-19 | 13:55 | afternoon tournament POCZESNA | Malcherek Adam | Wieczerzak Jacek | 1:3
+2026-12-19 | 14:05 | afternoon tournament HSC | Zandecki Jan | Malachowski Michal | 3:2
+2026-12-19 | 14:10 | afternoon tournament HSC2 | Kolek Maciej | Adamiak Grzegorz | 2:3
+2026-12-19 | 14:15 | afternoon tournament OSP | Oracz Michal | Wydmuch Mateusz | 2:3
+2026-12-19 | 14:15 | afternoon tournament OSP2 | Szoltysek Artur | Guminski Krzysztof | 2:3
+2026-12-19 | 14:20 | afternoon tournament POCZESNA | Piechnik Roman | Szostok Sebastian | 3:1
+2026-12-19 | 14:30 | afternoon tournament HSC | Cyrnek Piotr | Kosowski Jakub | 3:1
+2026-12-19 | 14:35 | afternoon tournament HSC2 | Wos Alan | Kukawka Milosz | 3:0
+2026-12-19 | 14:40 | afternoon tournament OSP | Lach Marcin | Adamus Mariusz | 2:3
+2026-12-19 | 14:40 | afternoon tournament OSP2 | Poloszczanski Dawid | Rolak Jaroslaw | 0:3
+2026-12-19 | 14:45 | afternoon tournament POCZESNA | Wydmuch Lukasz | Malcherek Adam | 3:2
+2026-12-19 | 14:55 | afternoon tournament HSC | Spanik Tibor | Zandecki Jan | 1:3
+2026-12-19 | 15:00 | afternoon tournament HSC2 | Marchlewski Marcin | Kolek Maciej | 3:0
+2026-12-19 | 15:05 | afternoon tournament OSP | Skorko Bartlomiej | Oracz Michal | 0:3
+2026-12-19 | 15:05 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Szoltysek Artur | 0:3
+2026-12-19 | 15:10 | afternoon tournament POCZESNA | Szostok Sebastian | Buczynski Witold | 3:0
+2026-12-19 | 15:20 | afternoon tournament HSC | Malachowski Michal | Petas Kacper | 2:3
+2026-12-19 | 15:25 | afternoon tournament HSC2 | Adamiak Grzegorz | Stapor Rafal | 3:0
+2026-12-19 | 15:30 | afternoon tournament OSP | Wydmuch Mateusz | Lukaszewski Mikolaj | 1:3
+2026-12-19 | 15:30 | afternoon tournament OSP2 | Guminski Krzysztof | Eliasz Adrian | 1:3
+2026-12-19 | 15:30 | afternoon tournament POCZESNA | Piechnik Roman | Wieczerzak Jacek | 3:0
+2026-12-19 | 15:45 | afternoon tournament HSC | Cyrnek Piotr | Zandecki Jan | 3:1
+2026-12-19 | 15:50 | afternoon tournament HSC2 | Wos Alan | Kolek Maciej | 1:3
+2026-12-19 | 15:55 | afternoon tournament OSP | Lach Marcin | Oracz Michal | 3:0
+2026-12-19 | 15:55 | afternoon tournament OSP2 | Poloszczanski Dawid | Szoltysek Artur | 3:2
+2026-12-19 | 15:55 | afternoon tournament POCZESNA | Malcherek Adam | Buczynski Witold | 3:0
+2026-12-19 | 16:10 | afternoon tournament HSC | Kosowski Jakub | Petas Kacper | 2:3
+2026-12-19 | 16:15 | afternoon tournament HSC2 | Kukawka Milosz | Stapor Rafal | 2:3
+2026-12-19 | 16:20 | afternoon tournament OSP | Adamus Mariusz | Lukaszewski Mikolaj | 3:0
+2026-12-19 | 16:20 | afternoon tournament OSP2 | Rolak Jaroslaw | Eliasz Adrian | 1:3
+2026-12-19 | 16:20 | afternoon tournament POCZESNA | Wydmuch Lukasz | Piechnik Roman | 2:3
+2026-12-19 | 16:35 | afternoon tournament HSC | Spanik Tibor | Malachowski Michal | 1:3
+2026-12-19 | 16:35 | afternoon tournament HSC2 | Marchlewski Marcin | Adamiak Grzegorz | 2:3
+2026-12-19 | 16:40 | afternoon tournament OSP | Skorko Bartlomiej | Wydmuch Mateusz | 3:0
+2026-12-19 | 16:40 | afternoon tournament OSP2 | Wisniewski Bartlomiej | Guminski Krzysztof | 3:1
+2026-12-19 | 16:45 | afternoon tournament POCZESNA | Szostok Sebastian | Wieczerzak Jacek | 2:3
+2026-12-19 | 17:00 | evening tournament HSC | Piotrowski Tadeusz | Dabrowski Igor | 3:1
+2026-12-19 | 17:00 | evening tournament OSP | Panczyk Adrian | Malcher Krzysztof | 3:1
+2026-12-19 | 17:00 | evening tournament OSP2 | Bladziak Krzysztof | Pabjanczyk Slawomir | 0:3
+2026-12-19 | 17:05 | afternoon tournament POCZESNA | Malcherek Adam | Piechnik Roman | 3:1
+2026-12-19 | 17:10 | evening tournament BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 3:2
+2026-12-19 | 17:25 | evening tournament HSC | Sulkowski Karol | Mugowski Arkadiusz | 0:3
+2026-12-19 | 17:25 | evening tournament OSP | Panczyk Adrian | Gesiarz Piotr | 3:1
+2026-12-19 | 17:25 | evening tournament OSP2 | Kaminski Bogdan | Cierpial Maciej | 3:1
+2026-12-19 | 17:30 | afternoon tournament POCZESNA | Wydmuch Lukasz | Szostok Sebastian | 3:0
+2026-12-19 | 17:35 | evening tournament BLACHOWNIA | Zmijewski Artur | Skorupa Jakub | 3:2
+2026-12-19 | 17:45 | evening tournament HSC | Misiak Mateusz | Gronowski Wojciech | 3:0
+2026-12-19 | 17:50 | evening tournament OSP | Maszczynski Dariusz | Natkaniec Michal | 3:1
+2026-12-19 | 17:50 | evening tournament OSP2 | Barton Aleksander | Stechly Witold | 0:3
+2026-12-19 | 17:55 | afternoon tournament POCZESNA | Wieczerzak Jacek | Buczynski Witold | 1:3
+2026-12-19 | 18:00 | evening tournament BLACHOWNIA | Mucha Grzegorz | Kwiatkowski Kacper | 3:0
+2026-12-19 | 18:05 | evening tournament HSC | Piotrowski Tadeusz | Sulkowski Karol | 0:3
+2026-12-19 | 18:15 | evening tournament OSP | Gesiarz Piotr | Karpiuk Mateusz | 3:1
+2026-12-19 | 18:15 | evening tournament OSP2 | Bladziak Krzysztof | Kaminski Bogdan | 3:2
+2026-12-19 | 18:20 | afternoon tournament POCZESNA | Malcherek Adam | Szostok Sebastian | 1:3
+2026-12-19 | 18:25 | evening tournament BLACHOWNIA | Pawlik Cezary | Zmijewski Artur | 3:1
+2026-12-19 | 18:30 | evening tournament HSC | Gronowski Wojciech | Dabrowski Igor | 3:1
+2026-12-19 | 18:35 | evening tournament OSP | Natkaniec Michal | Malcher Krzysztof | 3:0
+2026-12-19 | 18:35 | evening tournament OSP2 | Stechly Witold | Pabjanczyk Slawomir | 3:2
+2026-12-19 | 18:40 | afternoon tournament POCZESNA | Piechnik Roman | Buczynski Witold | 0:3
+2026-12-19 | 18:50 | evening tournament BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-19 | 18:55 | evening tournament HSC | Misiak Mateusz | Mugowski Arkadiusz | 
+2026-12-19 | 18:55 | evening tournament OSP | Maszczynski Dariusz | Karpiuk Mateusz | 
+2026-12-19 | 18:55 | evening tournament OSP2 | Barton Aleksander | Cierpial Maciej | 
+2026-12-19 | 19:05 | afternoon tournament POCZESNA | Wydmuch Lukasz | Wieczerzak Jacek | 
+2026-12-19 | 19:10 | evening tournament BLACHOWNIA | Mucha Grzegorz | Skorupa Jakub | 
+2026-12-19 | 19:20 | evening tournament HSC | Sulkowski Karol | Dabrowski Igor | 
+2026-12-19 | 19:20 | evening tournament OSP | Gesiarz Piotr | Malcher Krzysztof | 
+2026-12-19 | 19:20 | evening tournament OSP2 | Kaminski Bogdan | Pabjanczyk Slawomir | 
+2026-12-19 | 19:30 | evening tournament POCZESNA | Wiza Roman | Adach Rafal | 
+2026-12-19 | 19:35 | evening tournament BLACHOWNIA | Zmijewski Artur | Oracz Jacek | 
+2026-12-19 | 19:40 | evening tournament HSC | Piotrowski Tadeusz | Misiak Mateusz | 
+2026-12-19 | 19:45 | evening tournament OSP | Panczyk Adrian | Maszczynski Dariusz | 
+2026-12-19 | 19:45 | evening tournament OSP2 | Bladziak Krzysztof | Barton Aleksander | 
+2026-12-19 | 19:55 | evening tournament POCZESNA | Szymik Robert | Sikon Mateusz | 
+2026-12-19 | 20:00 | evening tournament BLACHOWNIA | Pawlik Cezary | Mucha Grzegorz | 
+2026-12-19 | 20:05 | evening tournament HSC | Gronowski Wojciech | Mugowski Arkadiusz | 
+2026-12-19 | 20:10 | evening tournament OSP | Natkaniec Michal | Karpiuk Mateusz | 
+2026-12-19 | 20:10 | evening tournament OSP2 | Stechly Witold | Cierpial Maciej | 
+2026-12-19 | 20:20 | evening tournament POCZESNA | Fira Damian | Sawicki Grzegorz | 
+2026-12-19 | 20:25 | evening tournament BLACHOWNIA | Kwiatkowski Kacper | Skorupa Jakub | 
+2026-12-19 | 20:30 | evening tournament HSC | Sulkowski Karol | Misiak Mateusz | 
+2026-12-19 | 20:30 | evening tournament OSP | Gesiarz Piotr | Maszczynski Dariusz | 
+2026-12-19 | 20:30 | evening tournament OSP2 | Kaminski Bogdan | Barton Aleksander | 
+2026-12-19 | 20:45 | evening tournament BLACHOWNIA | Zmijewski Artur | Mucha Grzegorz | 
+2026-12-19 | 20:45 | evening tournament POCZESNA | Wiza Roman | Szymik Robert | 
+2026-12-19 | 20:50 | evening tournament HSC | Piotrowski Tadeusz | Gronowski Wojciech | 
+2026-12-19 | 20:55 | evening tournament OSP | Panczyk Adrian | Natkaniec Michal | 
+2026-12-19 | 20:55 | evening tournament OSP2 | Bladziak Krzysztof | Stechly Witold | 
+2026-12-19 | 21:10 | evening tournament BLACHOWNIA | Pawlik Cezary | Kwiatkowski Kacper | 
+2026-12-19 | 21:10 | evening tournament POCZESNA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-19 | 21:15 | evening tournament HSC | Mugowski Arkadiusz | Dabrowski Igor | 
+2026-12-19 | 21:20 | evening tournament OSP | Karpiuk Mateusz | Malcher Krzysztof | 
+2026-12-19 | 21:20 | evening tournament OSP2 | Cierpial Maciej | Pabjanczyk Slawomir | 
+2026-12-19 | 21:30 | evening tournament POCZESNA | Fira Damian | Sikon Mateusz | 
+2026-12-19 | 21:35 | evening tournament BLACHOWNIA | Skorupa Jakub | Oracz Jacek | 
+2026-12-19 | 21:40 | evening tournament HSC | Sulkowski Karol | Gronowski Wojciech | 
+2026-12-19 | 21:40 | evening tournament OSP | Gesiarz Piotr | Natkaniec Michal | 
+2026-12-19 | 21:40 | evening tournament OSP2 | Kaminski Bogdan | Stechly Witold | 
+2026-12-19 | 21:55 | evening tournament POCZESNA | Szymik Robert | Adach Rafal | 
+2026-12-19 | 22:00 | evening tournament BLACHOWNIA | Zmijewski Artur | Kwiatkowski Kacper | 
+2026-12-19 | 22:05 | evening tournament HSC | Misiak Mateusz | Dabrowski Igor | 
+2026-12-19 | 22:05 | evening tournament OSP | Maszczynski Dariusz | Malcher Krzysztof | 
+2026-12-19 | 22:05 | evening tournament OSP2 | Barton Aleksander | Pabjanczyk Slawomir | 
+2026-12-19 | 22:20 | evening tournament BLACHOWNIA | Mucha Grzegorz | Oracz Jacek | 
+2026-12-19 | 22:20 | evening tournament POCZESNA | Wiza Roman | Fira Damian | 
+2026-12-19 | 22:30 | evening tournament HSC | Piotrowski Tadeusz | Mugowski Arkadiusz | 
+2026-12-19 | 22:30 | evening tournament OSP | Panczyk Adrian | Karpiuk Mateusz | 
+2026-12-19 | 22:30 | evening tournament OSP2 | Bladziak Krzysztof | Cierpial Maciej | 
+2026-12-19 | 22:45 | evening tournament BLACHOWNIA | Pawlik Cezary | Skorupa Jakub | 
+2026-12-19 | 22:45 | evening tournament POCZESNA | Sawicki Grzegorz | Sikon Mateusz | 
+2026-12-19 | 23:00 | night tournament HSC | Dabrowski Igor | Mugowski Arkadiusz | 
+2026-12-19 | 23:00 | night tournament OSP | Natkaniec Michal | Malcher Krzysztof | 
+2026-12-19 | 23:05 | evening tournament POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-19 | 23:05 | night tournament OSP2 | Kaminski Bogdan | Pabjanczyk Slawomir | 
+2026-12-19 | 23:10 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Oracz Jacek | 
+2026-12-19 | 23:20 | night tournament OSP | Gesiarz Piotr | Karpiuk Mateusz | 
+2026-12-19 | 23:25 | night tournament HSC | Piotrowski Tadeusz | Misiak Mateusz | 
+2026-12-19 | 23:30 | evening tournament POCZESNA | Wiza Roman | Sawicki Grzegorz | 
+2026-12-19 | 23:30 | night tournament OSP2 | Bladziak Krzysztof | Cierpial Maciej | 
+2026-12-19 | 23:35 | night tournament BLACHOWNIA | Zmijewski Artur | Skorupa Jakub | 
+2026-12-19 | 23:45 | night tournament OSP | Maszczynski Dariusz | Panczyk Adrian | 
+2026-12-19 | 23:50 | night tournament HSC | Piotrowski Tadeusz | Gronowski Wojciech | 
+2026-12-19 | 23:55 | evening tournament POCZESNA | Sikon Mateusz | Adach Rafal | 
+2026-12-19 | 23:55 | night tournament OSP2 | Bladziak Krzysztof | Barton Aleksander | 
+2026-12-20 | 00:00 | night tournament BLACHOWNIA | Mucha Grzegorz | Pawlik Cezary | 
+2026-12-20 | 00:10 | night tournament HSC | Mugowski Arkadiusz | Misiak Mateusz | 
+2026-12-20 | 00:10 | night tournament OSP | Natkaniec Michal | Gesiarz Piotr | 
+2026-12-20 | 00:15 | night tournament OSP2 | Pabjanczyk Slawomir | Cierpial Maciej | 
+2026-12-20 | 00:20 | evening tournament POCZESNA | Szymik Robert | Sawicki Grzegorz | 
+2026-12-20 | 00:25 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Zmijewski Artur | 
+2026-12-20 | 00:35 | night tournament HSC | Gronowski Wojciech | Mugowski Arkadiusz | 
+2026-12-20 | 00:35 | night tournament OSP | Panczyk Adrian | Malcher Krzysztof | 
+2026-12-20 | 00:35 | night tournament OSP2 | Barton Aleksander | Pabjanczyk Slawomir | 
+2026-12-20 | 00:40 | evening tournament POCZESNA | Fira Damian | Adach Rafal | 
+2026-12-20 | 00:50 | night tournament BLACHOWNIA | Pawlik Cezary | Oracz Jacek | 
+2026-12-20 | 00:55 | night tournament HSC | Dabrowski Igor | Misiak Mateusz | 
+2026-12-20 | 00:55 | night tournament OSP | Maszczynski Dariusz | Karpiuk Mateusz | 
+2026-12-20 | 00:55 | night tournament OSP2 | Kaminski Bogdan | Cierpial Maciej | 
+2026-12-20 | 01:05 | evening tournament POCZESNA | Wiza Roman | Sikon Mateusz | 
+2026-12-20 | 01:10 | night tournament BLACHOWNIA | Mucha Grzegorz | Skorupa Jakub | 
+2026-12-20 | 01:20 | night tournament HSC | Piotrowski Tadeusz | Mugowski Arkadiusz | 
+2026-12-20 | 01:20 | night tournament OSP | Gesiarz Piotr | Malcher Krzysztof | 
+2026-12-20 | 01:20 | night tournament OSP2 | Bladziak Krzysztof | Pabjanczyk Slawomir | 
+2026-12-20 | 01:30 | night tournament POCZESNA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-20 | 01:35 | night tournament BLACHOWNIA | Zmijewski Artur | Oracz Jacek | 
+2026-12-20 | 01:45 | night tournament HSC | Dabrowski Igor | Gronowski Wojciech | 
+2026-12-20 | 01:45 | night tournament OSP | Natkaniec Michal | Maszczynski Dariusz | 
+2026-12-20 | 01:45 | night tournament OSP2 | Kaminski Bogdan | Barton Aleksander | 
+2026-12-20 | 01:55 | night tournament POCZESNA | Szymik Robert | Sikon Mateusz | 
+2026-12-20 | 02:00 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Mucha Grzegorz | 
+2026-12-20 | 02:10 | night tournament HSC | Piotrowski Tadeusz | Dabrowski Igor | 
+2026-12-20 | 02:10 | night tournament OSP | Panczyk Adrian | Karpiuk Mateusz | 
+2026-12-20 | 02:10 | night tournament OSP2 | Bladziak Krzysztof | Kaminski Bogdan | 
+2026-12-20 | 02:20 | night tournament POCZESNA | Fira Damian | Wiza Roman | 
+2026-12-20 | 02:25 | night tournament BLACHOWNIA | Pawlik Cezary | Skorupa Jakub | 
+2026-12-20 | 02:35 | night tournament HSC | Gronowski Wojciech | Misiak Mateusz | 
+2026-12-20 | 02:35 | night tournament OSP | Gesiarz Piotr | Maszczynski Dariusz | 
+2026-12-20 | 02:35 | night tournament OSP2 | Barton Aleksander | Cierpial Maciej | 
+2026-12-20 | 02:45 | night tournament BLACHOWNIA | Zmijewski Artur | Mucha Grzegorz | 
+2026-12-20 | 02:45 | night tournament POCZESNA | Sawicki Grzegorz | Szymik Robert | 
+2026-12-20 | 03:00 | night tournament OSP | Natkaniec Michal | Panczyk Adrian | 
+2026-12-20 | 03:10 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Pawlik Cezary | 
+2026-12-20 | 03:10 | night tournament POCZESNA | Wiza Roman | Adach Rafal | 
+2026-12-20 | 03:25 | night tournament OSP | Karpiuk Mateusz | Malcher Krzysztof | 
+2026-12-20 | 03:30 | night tournament POCZESNA | Fira Damian | Sikon Mateusz | 
+2026-12-20 | 03:35 | night tournament BLACHOWNIA | Skorupa Jakub | Oracz Jacek | 
+2026-12-20 | 03:45 | night tournament OSP | Gesiarz Piotr | Panczyk Adrian | 
+2026-12-20 | 03:55 | night tournament POCZESNA | Szymik Robert | Adach Rafal | 
+2026-12-20 | 04:00 | night tournament BLACHOWNIA | Zmijewski Artur | Pawlik Cezary | 
+2026-12-20 | 04:10 | night tournament OSP | Maszczynski Dariusz | Malcher Krzysztof | 
+2026-12-20 | 04:20 | night tournament BLACHOWNIA | Mucha Grzegorz | Oracz Jacek | 
+2026-12-20 | 04:20 | night tournament POCZESNA | Sawicki Grzegorz | Fira Damian | 
+2026-12-20 | 04:35 | night tournament OSP | Natkaniec Michal | Karpiuk Mateusz | 
+2026-12-20 | 04:45 | night tournament BLACHOWNIA | Kwiatkowski Kacper | Skorupa Jakub | 
+2026-12-20 | 04:45 | night tournament POCZESNA | Wiza Roman | Sikon Mateusz | 
+2026-12-20 | 05:00 | morning tournament HSC | Petas Kacper | Malachowski Michal | 
+2026-12-20 | 05:00 | morning tournament HSC2 | Marchlewski Marcin | Kolek Maciej | 
+2026-12-20 | 05:00 | morning tournament OSP | Buczynski Witold | Piechnik Roman | 
+2026-12-20 | 05:00 | morning tournament OSP2 | Sinicki Maciej | Eliasz Adrian | 
+2026-12-20 | 05:05 | night tournament POCZESNA | Szymik Robert | Fira Damian | 
+2026-12-20 | 05:10 | morning tournament BLACHOWNIA | Kowalczyk Marcin | Juszczyk Krzysztof | 
+2026-12-20 | 05:20 | morning tournament HSC2 | Stapor Rafal | Staszczyk Konrad | 
+2026-12-20 | 05:25 | morning tournament HSC | Kolodziej Krystian | Spanik Tibor | 
+2026-12-20 | 05:25 | morning tournament OSP | Juzek Sebastian | Baron Mariusz | 
+2026-12-20 | 05:25 | morning tournament OSP2 | Poloszczanski Dawid | Kotwica Dawid | 
+2026-12-20 | 05:30 | night tournament POCZESNA | Sawicki Grzegorz | Wiza Roman | 
+2026-12-20 | 05:35 | morning tournament BLACHOWNIA | Wydmuch Mateusz | Wydmuch Lukasz | 
+2026-12-20 | 05:40 | morning tournament HSC2 | Krcil Frantisek | Kukawka Milosz | 
+2026-12-20 | 05:45 | morning tournament HSC | Adamiak Grzegorz | Jadczyk Marcin | 
+2026-12-20 | 05:50 | morning tournament OSP | Wieczerzak Jacek | Oracz Michal | 
+2026-12-20 | 05:50 | morning tournament OSP2 | Staniszewski Piotr | Oracz Lukasz | 
+2026-12-20 | 05:55 | night tournament POCZESNA | Sikon Mateusz | Adach Rafal | 
+2026-12-20 | 06:00 | morning tournament BLACHOWNIA | Urban Wojciech | Koczyba Mariusz | 
+2026-12-20 | 06:00 | morning tournament HSC2 | Marchlewski Marcin | Stapor Rafal | 
+2026-12-20 | 06:10 | morning tournament HSC | Petas Kacper | Kolodziej Krystian | 
+2026-12-20 | 06:10 | morning tournament OSP | Buczynski Witold | Juzek Sebastian | 
+2026-12-20 | 06:10 | morning tournament OSP2 | Sinicki Maciej | Poloszczanski Dawid | 
+2026-12-20 | 06:20 | night tournament POCZESNA | Szymik Robert | Wiza Roman | 
+2026-12-20 | 06:25 | morning tournament BLACHOWNIA | Kowalczyk Marcin | Wydmuch Mateusz | 
+2026-12-20 | 06:25 | morning tournament HSC2 | Kukawka Milosz | Kolek Maciej | 
+2026-12-20 | 06:30 | morning tournament HSC | Jadczyk Marcin | Malachowski Michal | 
+2026-12-20 | 06:30 | morning tournament OSP | Oracz Michal | Piechnik Roman | 
+2026-12-20 | 06:30 | morning tournament OSP2 | Oracz Lukasz | Eliasz Adrian | 
+2026-12-20 | 06:40 | night tournament POCZESNA | Fira Damian | Adach Rafal | 
+2026-12-20 | 06:50 | morning tournament BLACHOWNIA | Koczyba Mariusz | Juszczyk Krzysztof | 
+2026-12-20 | 06:50 | morning tournament HSC2 | Krcil Frantisek | Staszczyk Konrad | 
+2026-12-20 | 06:55 | morning tournament HSC | Adamiak Grzegorz | Spanik Tibor | 
+2026-12-20 | 06:55 | morning tournament OSP | Wieczerzak Jacek | Baron Mariusz | 
+2026-12-20 | 06:55 | morning tournament OSP2 | Staniszewski Piotr | Kotwica Dawid | 
+2026-12-20 | 07:05 | night tournament POCZESNA | Sawicki Grzegorz | Sikon Mateusz | 
+2026-12-20 | 07:10 | morning tournament BLACHOWNIA | Urban Wojciech | Wydmuch Lukasz | 
+2026-12-20 | 07:15 | morning tournament HSC | Kolodziej Krystian | Malachowski Michal | 
+2026-12-20 | 07:15 | morning tournament HSC2 | Stapor Rafal | Kolek Maciej | 
+2026-12-20 | 07:15 | morning tournament OSP | Juzek Sebastian | Piechnik Roman | 
+2026-12-20 | 07:15 | morning tournament OSP2 | Poloszczanski Dawid | Eliasz Adrian | 
+2026-12-20 | 07:30 | morning tournament POCZESNA | Lach Marcin | Goniowski Piotr | 
+2026-12-20 | 07:35 | morning tournament BLACHOWNIA | Wydmuch Mateusz | Juszczyk Krzysztof | 
+2026-12-20 | 07:35 | morning tournament HSC2 | Marchlewski Marcin | Krcil Frantisek | 
+2026-12-20 | 07:40 | morning tournament HSC | Petas Kacper | Adamiak Grzegorz | 
+2026-12-20 | 07:40 | morning tournament OSP | Buczynski Witold | Wieczerzak Jacek | 
+2026-12-20 | 07:40 | morning tournament OSP2 | Sinicki Maciej | Staniszewski Piotr | 
+2026-12-20 | 07:55 | morning tournament POCZESNA | Szostok Sebastian | Jesiek Jakub | 
+2026-12-20 | 08:00 | morning tournament BLACHOWNIA | Kowalczyk Marcin | Urban Wojciech | 
+2026-12-20 | 08:00 | morning tournament HSC2 | Kukawka Milosz | Staszczyk Konrad | 
+2026-12-20 | 08:05 | morning tournament HSC | Jadczyk Marcin | Spanik Tibor | 
+2026-12-20 | 08:05 | morning tournament OSP | Oracz Michal | Baron Mariusz | 
+2026-12-20 | 08:05 | morning tournament OSP2 | Oracz Lukasz | Kotwica Dawid | 
+2026-12-20 | 08:20 | morning tournament POCZESNA | Madry Michal | Krolak Arkadiusz | 
+2026-12-20 | 08:25 | morning tournament BLACHOWNIA | Koczyba Mariusz | Wydmuch Lukasz | 
+2026-12-20 | 08:25 | morning tournament HSC2 | Stapor Rafal | Krcil Frantisek | 
+2026-12-20 | 08:30 | morning tournament HSC | Kolodziej Krystian | Adamiak Grzegorz | 
+2026-12-20 | 08:30 | morning tournament OSP | Juzek Sebastian | Wieczerzak Jacek | 
+2026-12-20 | 08:30 | morning tournament OSP2 | Poloszczanski Dawid | Staniszewski Piotr | 
+2026-12-20 | 08:45 | morning tournament BLACHOWNIA | Wydmuch Mateusz | Urban Wojciech | 
+2026-12-20 | 08:45 | morning tournament POCZESNA | Lach Marcin | Szostok Sebastian | 
+2026-12-20 | 08:50 | morning tournament HSC2 | Marchlewski Marcin | Kukawka Milosz | 
+2026-12-20 | 08:55 | morning tournament HSC | Petas Kacper | Jadczyk Marcin | 
+2026-12-20 | 08:55 | morning tournament OSP | Buczynski Witold | Oracz Michal | 
+2026-12-20 | 08:55 | morning tournament OSP2 | Sinicki Maciej | Oracz Lukasz | 
+2026-12-20 | 09:10 | morning tournament BLACHOWNIA | Kowalczyk Marcin | Koczyba Mariusz | 
+2026-12-20 | 09:10 | morning tournament POCZESNA | Krolak Arkadiusz | Goniowski Piotr | 
+2026-12-20 | 09:15 | morning tournament HSC2 | Staszczyk Konrad | Kolek Maciej | 
+2026-12-20 | 09:20 | morning tournament HSC | Spanik Tibor | Malachowski Michal | 
+2026-12-20 | 09:20 | morning tournament OSP | Baron Mariusz | Piechnik Roman | 
+2026-12-20 | 09:20 | morning tournament OSP2 | Kotwica Dawid | Eliasz Adrian | 
+2026-12-20 | 09:30 | morning tournament POCZESNA | Madry Michal | Jesiek Jakub | 
+2026-12-20 | 09:35 | morning tournament BLACHOWNIA | Wydmuch Lukasz | Juszczyk Krzysztof | 
+2026-12-20 | 09:40 | morning tournament HSC2 | Stapor Rafal | Kukawka Milosz | 
+2026-12-20 | 09:40 | morning tournament OSP2 | Poloszczanski Dawid | Oracz Lukasz | 
+2026-12-20 | 09:45 | morning tournament HSC | Kolodziej Krystian | Jadczyk Marcin | 
+2026-12-20 | 09:45 | morning tournament OSP | Juzek Sebastian | Oracz Michal | 
+2026-12-20 | 09:55 | morning tournament POCZESNA | Szostok Sebastian | Goniowski Piotr | 
+2026-12-20 | 10:00 | morning tournament BLACHOWNIA | Wydmuch Mateusz | Koczyba Mariusz | 
+2026-12-20 | 10:05 | morning tournament HSC | Adamiak Grzegorz | Malachowski Michal | 
+2026-12-20 | 10:05 | morning tournament HSC2 | Krcil Frantisek | Kolek Maciej | 
+2026-12-20 | 10:10 | morning tournament OSP | Wieczerzak Jacek | Piechnik Roman | 
+2026-12-20 | 10:10 | morning tournament OSP2 | Staniszewski Piotr | Eliasz Adrian | 
+2026-12-20 | 10:20 | morning tournament BLACHOWNIA | Urban Wojciech | Juszczyk Krzysztof | 
+2026-12-20 | 10:20 | morning tournament POCZESNA | Lach Marcin | Madry Michal | 
+2026-12-20 | 10:30 | morning tournament HSC | Petas Kacper | Spanik Tibor | 
+2026-12-20 | 10:30 | morning tournament HSC2 | Marchlewski Marcin | Staszczyk Konrad | 
+2026-12-20 | 10:35 | morning tournament OSP | Buczynski Witold | Baron Mariusz | 
+2026-12-20 | 10:35 | morning tournament OSP2 | Sinicki Maciej | Kotwica Dawid | 
+2026-12-20 | 10:45 | morning tournament BLACHOWNIA | Kowalczyk Marcin | Wydmuch Lukasz | 
+2026-12-20 | 10:45 | morning tournament POCZESNA | Krolak Arkadiusz | Jesiek Jakub | 
+2026-12-20 | 11:00 | afternoon tournament HSC | Adamiak Grzegorz | Malachowski Michal | 
+2026-12-20 | 11:00 | afternoon tournament HSC2 | Krcil Frantisek | Kukawka Milosz | 
+2026-12-20 | 11:00 | afternoon tournament OSP | Oracz Michal | Piechnik Roman | 
+2026-12-20 | 11:00 | afternoon tournament OSP2 | Oracz Lukasz | Eliasz Adrian | 
+2026-12-20 | 11:05 | morning tournament POCZESNA | Szostok Sebastian | Madry Michal | 
+2026-12-20 | 11:20 | afternoon tournament HSC | Petas Kacper | Kolodziej Krystian | 
+2026-12-20 | 11:20 | afternoon tournament HSC2 | Marchlewski Marcin | Mleczko Bartlomiej | 
+2026-12-20 | 11:25 | afternoon tournament OSP | Juzek Sebastian | Baron Mariusz | 
+2026-12-20 | 11:25 | afternoon tournament OSP2 | Poloszczanski Dawid | Kotwica Dawid | 
+2026-12-20 | 11:30 | morning tournament POCZESNA | Lach Marcin | Krolak Arkadiusz | 
+2026-12-20 | 11:40 | afternoon tournament HSC | Spanik Tibor | Jadczyk Marcin | 
+2026-12-20 | 11:45 | afternoon tournament HSC2 | Staszczyk Konrad | Kolek Maciej | 
+2026-12-20 | 11:50 | afternoon tournament OSP | Wieczerzak Jacek | Buczynski Witold | 
+2026-12-20 | 11:50 | afternoon tournament OSP2 | Staniszewski Piotr | Sinicki Maciej | 
+2026-12-20 | 11:55 | morning tournament POCZESNA | Jesiek Jakub | Goniowski Piotr | 
+2026-12-20 | 12:00 | afternoon tournament HSC | Adamiak Grzegorz | Petas Kacper | 
+2026-12-20 | 12:05 | afternoon tournament HSC2 | Krcil Frantisek | Marchlewski Marcin | 
+2026-12-20 | 12:10 | afternoon tournament OSP | Oracz Michal | Juzek Sebastian | 
+2026-12-20 | 12:10 | afternoon tournament OSP2 | Oracz Lukasz | Poloszczanski Dawid | 
+2026-12-20 | 12:20 | morning tournament POCZESNA | Szostok Sebastian | Krolak Arkadiusz | 
+2026-12-20 | 12:25 | afternoon tournament HSC | Jadczyk Marcin | Malachowski Michal | 
+2026-12-20 | 12:30 | afternoon tournament HSC2 | Kolek Maciej | Kukawka Milosz | 
+2026-12-20 | 12:35 | afternoon tournament OSP | Buczynski Witold | Piechnik Roman | 
+2026-12-20 | 12:35 | afternoon tournament OSP2 | Sinicki Maciej | Eliasz Adrian | 
+2026-12-20 | 12:40 | morning tournament POCZESNA | Madry Michal | Goniowski Piotr | 
+2026-12-20 | 12:50 | afternoon tournament HSC | Spanik Tibor | Kolodziej Krystian | 
+2026-12-20 | 12:55 | afternoon tournament HSC2 | Staszczyk Konrad | Mleczko Bartlomiej | 
+2026-12-20 | 13:00 | afternoon tournament OSP | Wieczerzak Jacek | Baron Mariusz | 
+2026-12-20 | 13:00 | afternoon tournament OSP2 | Staniszewski Piotr | Kotwica Dawid | 
+2026-12-20 | 13:05 | morning tournament POCZESNA | Lach Marcin | Jesiek Jakub | 
+2026-12-20 | 13:15 | afternoon tournament HSC | Petas Kacper | Malachowski Michal | 
+2026-12-20 | 13:20 | afternoon tournament HSC2 | Marchlewski Marcin | Kukawka Milosz | 
+2026-12-20 | 13:25 | afternoon tournament OSP | Juzek Sebastian | Piechnik Roman | 
+2026-12-20 | 13:25 | afternoon tournament OSP2 | Poloszczanski Dawid | Eliasz Adrian | 
+2026-12-20 | 13:30 | afternoon tournament POCZESNA | Krolak Arkadiusz | Goniowski Piotr | 
+2026-12-20 | 13:40 | afternoon tournament HSC | Adamiak Grzegorz | Spanik Tibor | 
+2026-12-20 | 13:45 | afternoon tournament HSC2 | Krcil Frantisek | Staszczyk Konrad | 
+2026-12-20 | 13:50 | afternoon tournament OSP | Oracz Michal | Wieczerzak Jacek | 
+2026-12-20 | 13:50 | afternoon tournament OSP2 | Oracz Lukasz | Staniszewski Piotr | 
+2026-12-20 | 13:55 | afternoon tournament POCZESNA | Szostok Sebastian | Jesiek Jakub | 
+2026-12-20 | 14:05 | afternoon tournament HSC | Jadczyk Marcin | Kolodziej Krystian | 
+2026-12-20 | 14:10 | afternoon tournament HSC2 | Kolek Maciej | Mleczko Bartlomiej | 
+2026-12-20 | 14:15 | afternoon tournament OSP | Buczynski Witold | Baron Mariusz | 
+2026-12-20 | 14:15 | afternoon tournament OSP2 | Sinicki Maciej | Kotwica Dawid | 
+2026-12-20 | 14:20 | afternoon tournament POCZESNA | Madry Michal | Lach Marcin | 
+2026-12-20 | 14:30 | afternoon tournament HSC | Petas Kacper | Spanik Tibor | 
+2026-12-20 | 14:35 | afternoon tournament HSC2 | Marchlewski Marcin | Staszczyk Konrad | 
+2026-12-20 | 14:40 | afternoon tournament OSP | Juzek Sebastian | Wieczerzak Jacek | 
+2026-12-20 | 14:40 | afternoon tournament OSP2 | Poloszczanski Dawid | Staniszewski Piotr | 
+2026-12-20 | 14:45 | afternoon tournament POCZESNA | Krolak Arkadiusz | Szostok Sebastian | 
+2026-12-20 | 14:55 | afternoon tournament HSC | Adamiak Grzegorz | Jadczyk Marcin | 
+2026-12-20 | 15:00 | afternoon tournament HSC2 | Krcil Frantisek | Kolek Maciej | 
+2026-12-20 | 15:05 | afternoon tournament OSP | Oracz Michal | Buczynski Witold | 
+2026-12-20 | 15:05 | afternoon tournament OSP2 | Oracz Lukasz | Sinicki Maciej | 
+2026-12-20 | 15:10 | afternoon tournament POCZESNA | Lach Marcin | Goniowski Piotr | 
+2026-12-20 | 15:20 | afternoon tournament HSC | Kolodziej Krystian | Malachowski Michal | 
+2026-12-20 | 15:25 | afternoon tournament HSC2 | Mleczko Bartlomiej | Kukawka Milosz | 
+2026-12-20 | 15:30 | afternoon tournament OSP | Baron Mariusz | Piechnik Roman | 
+2026-12-20 | 15:30 | afternoon tournament OSP2 | Kotwica Dawid | Eliasz Adrian | 
+2026-12-20 | 15:30 | afternoon tournament POCZESNA | Madry Michal | Jesiek Jakub | 
+2026-12-20 | 15:45 | afternoon tournament HSC | Petas Kacper | Jadczyk Marcin | 
+2026-12-20 | 15:50 | afternoon tournament HSC2 | Marchlewski Marcin | Kolek Maciej | 
+2026-12-20 | 15:55 | afternoon tournament OSP | Juzek Sebastian | Buczynski Witold | 
+2026-12-20 | 15:55 | afternoon tournament OSP2 | Poloszczanski Dawid | Sinicki Maciej | 
+2026-12-20 | 15:55 | afternoon tournament POCZESNA | Szostok Sebastian | Goniowski Piotr | 
+2026-12-20 | 16:10 | afternoon tournament HSC | Spanik Tibor | Malachowski Michal | 
+2026-12-20 | 16:15 | afternoon tournament HSC2 | Staszczyk Konrad | Kukawka Milosz | 
+2026-12-20 | 16:20 | afternoon tournament OSP | Wieczerzak Jacek | Piechnik Roman | 
+2026-12-20 | 16:20 | afternoon tournament OSP2 | Staniszewski Piotr | Eliasz Adrian | 
+2026-12-20 | 16:20 | afternoon tournament POCZESNA | Krolak Arkadiusz | Madry Michal | 
+2026-12-20 | 16:35 | afternoon tournament HSC | Adamiak Grzegorz | Kolodziej Krystian | 
+2026-12-20 | 16:35 | afternoon tournament HSC2 | Krcil Frantisek | Mleczko Bartlomiej | 
+2026-12-20 | 16:40 | afternoon tournament OSP | Oracz Michal | Baron Mariusz | 
+2026-12-20 | 16:40 | afternoon tournament OSP2 | Oracz Lukasz | Kotwica Dawid | 
+2026-12-20 | 16:45 | afternoon tournament POCZESNA | Lach Marcin | Jesiek Jakub | 
+2026-12-20 | 17:00 | evening tournament HSC | Gronowski Wojciech | Stapor Rafal | 
+2026-12-20 | 17:00 | evening tournament OSP | Kubiak Artur | Kwiatkowski Kacper | 
+2026-12-20 | 17:00 | evening tournament OSP2 | Konopka Marcin | Zielinski Szymon | 
+2026-12-20 | 17:05 | afternoon tournament POCZESNA | Szostok Sebastian | Madry Michal | 
+2026-12-20 | 17:10 | evening tournament BLACHOWNIA | Guzik Michal | Fira Damian | 
+2026-12-20 | 17:25 | evening tournament HSC | Kujawa Filip | Sulkowski Karol | 
+2026-12-20 | 17:25 | evening tournament OSP | Mucha Grzegorz | Nocun Zbigniew | 
+2026-12-20 | 17:25 | evening tournament OSP2 | Zimnik Grzegorz | Cierpial Piotr | 
+2026-12-20 | 17:30 | afternoon tournament POCZESNA | Krolak Arkadiusz | Lach Marcin | 
+2026-12-20 | 17:35 | evening tournament BLACHOWNIA | Sawicki Grzegorz | Polok Pawel | 
+2026-12-20 | 17:45 | evening tournament HSC | Pietraszko Lukasz | Mleczko Bartlomiej | 
+2026-12-20 | 17:50 | evening tournament OSP | Karpiuk Mateusz | Panczyk Adrian | 
+2026-12-20 | 17:50 | evening tournament OSP2 | Kaminski Bogdan | Cierpial Maciej | 
+2026-12-20 | 17:55 | afternoon tournament POCZESNA | Jesiek Jakub | Goniowski Piotr | 
+2026-12-20 | 18:00 | evening tournament BLACHOWNIA | Adach Rafal | Sikon Mateusz | 
+2026-12-20 | 18:05 | evening tournament HSC | Gronowski Wojciech | Kujawa Filip | 
+2026-12-20 | 18:15 | evening tournament OSP | Kubiak Artur | Mucha Grzegorz | 
+2026-12-20 | 18:15 | evening tournament OSP2 | Konopka Marcin | Zimnik Grzegorz | 
+2026-12-20 | 18:20 | afternoon tournament POCZESNA | Szostok Sebastian | Lach Marcin | 
+2026-12-20 | 18:25 | evening tournament BLACHOWNIA | Guzik Michal | Sawicki Grzegorz | 
+2026-12-20 | 18:30 | evening tournament HSC | Mleczko Bartlomiej | Stapor Rafal | 
+2026-12-20 | 18:35 | evening tournament OSP | Panczyk Adrian | Kwiatkowski Kacper | 
+2026-12-20 | 18:35 | evening tournament OSP2 | Cierpial Maciej | Zielinski Szymon | 
+2026-12-20 | 18:40 | afternoon tournament POCZESNA | Madry Michal | Goniowski Piotr | 
+2026-12-20 | 18:50 | evening tournament BLACHOWNIA | Sikon Mateusz | Fira Damian | 
+2026-12-20 | 18:55 | evening tournament HSC | Pietraszko Lukasz | Sulkowski Karol | 
+2026-12-20 | 18:55 | evening tournament OSP | Karpiuk Mateusz | Nocun Zbigniew | 
+2026-12-20 | 18:55 | evening tournament OSP2 | Kaminski Bogdan | Cierpial Piotr | 
+2026-12-20 | 19:05 | afternoon tournament POCZESNA | Krolak Arkadiusz | Jesiek Jakub | 
+2026-12-20 | 19:10 | evening tournament BLACHOWNIA | Adach Rafal | Polok Pawel | 
+2026-12-20 | 19:20 | evening tournament HSC | Kujawa Filip | Stapor Rafal | 
+2026-12-20 | 19:20 | evening tournament OSP | Mucha Grzegorz | Kwiatkowski Kacper | 
+2026-12-20 | 19:20 | evening tournament OSP2 | Zimnik Grzegorz | Zielinski Szymon | 
+2026-12-20 | 19:30 | evening tournament POCZESNA | Paszkiewicz Michal | Vincenec Oliver | 
+2026-12-20 | 19:35 | evening tournament BLACHOWNIA | Sawicki Grzegorz | Fira Damian | 
+2026-12-20 | 19:40 | evening tournament HSC | Gronowski Wojciech | Pietraszko Lukasz | 
+2026-12-20 | 19:45 | evening tournament OSP | Kubiak Artur | Karpiuk Mateusz | 
+2026-12-20 | 19:45 | evening tournament OSP2 | Konopka Marcin | Kaminski Bogdan | 
+2026-12-20 | 19:55 | evening tournament POCZESNA | Dytko Dawid | Nowak Jakub | 
+2026-12-20 | 20:00 | evening tournament BLACHOWNIA | Guzik Michal | Adach Rafal | 
+2026-12-20 | 20:05 | evening tournament HSC | Mleczko Bartlomiej | Sulkowski Karol | 
+2026-12-20 | 20:10 | evening tournament OSP | Panczyk Adrian | Nocun Zbigniew | 
+2026-12-20 | 20:10 | evening tournament OSP2 | Cierpial Maciej | Cierpial Piotr | 
+2026-12-20 | 20:20 | evening tournament POCZESNA | Marud Grzegorz | Pruszkowski Jakub | 
+2026-12-20 | 20:25 | evening tournament BLACHOWNIA | Sikon Mateusz | Polok Pawel | 
+2026-12-20 | 20:30 | evening tournament HSC | Kujawa Filip | Pietraszko Lukasz | 
+2026-12-20 | 20:30 | evening tournament OSP | Mucha Grzegorz | Karpiuk Mateusz | 
+2026-12-20 | 20:30 | evening tournament OSP2 | Zimnik Grzegorz | Kaminski Bogdan | 
+2026-12-20 | 20:45 | evening tournament BLACHOWNIA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-20 | 20:45 | evening tournament POCZESNA | Paszkiewicz Michal | Dytko Dawid | 
+2026-12-20 | 20:50 | evening tournament HSC | Gronowski Wojciech | Mleczko Bartlomiej | 
+2026-12-20 | 20:55 | evening tournament OSP | Kubiak Artur | Panczyk Adrian | 
+2026-12-20 | 20:55 | evening tournament OSP2 | Konopka Marcin | Cierpial Maciej | 
+2026-12-20 | 21:10 | evening tournament BLACHOWNIA | Guzik Michal | Sikon Mateusz | 
+2026-12-20 | 21:10 | evening tournament POCZESNA | Pruszkowski Jakub | Vincenec Oliver | 
+2026-12-20 | 21:15 | evening tournament HSC | Sulkowski Karol | Stapor Rafal | 
+2026-12-20 | 21:20 | evening tournament OSP | Nocun Zbigniew | Kwiatkowski Kacper | 
+2026-12-20 | 21:20 | evening tournament OSP2 | Cierpial Piotr | Zielinski Szymon | 
+2026-12-20 | 21:30 | evening tournament POCZESNA | Marud Grzegorz | Nowak Jakub | 
+2026-12-20 | 21:35 | evening tournament BLACHOWNIA | Polok Pawel | Fira Damian | 
+2026-12-20 | 21:40 | evening tournament HSC | Kujawa Filip | Mleczko Bartlomiej | 
+2026-12-20 | 21:40 | evening tournament OSP | Mucha Grzegorz | Panczyk Adrian | 
+2026-12-20 | 21:40 | evening tournament OSP2 | Zimnik Grzegorz | Cierpial Maciej | 
+2026-12-20 | 21:55 | evening tournament POCZESNA | Dytko Dawid | Vincenec Oliver | 
+2026-12-20 | 22:00 | evening tournament BLACHOWNIA | Sawicki Grzegorz | Sikon Mateusz | 
+2026-12-20 | 22:05 | evening tournament HSC | Pietraszko Lukasz | Stapor Rafal | 
+2026-12-20 | 22:05 | evening tournament OSP | Karpiuk Mateusz | Kwiatkowski Kacper | 
+2026-12-20 | 22:05 | evening tournament OSP2 | Kaminski Bogdan | Zielinski Szymon | 
+2026-12-20 | 22:20 | evening tournament BLACHOWNIA | Adach Rafal | Fira Damian | 
+2026-12-20 | 22:20 | evening tournament POCZESNA | Paszkiewicz Michal | Marud Grzegorz | 
+2026-12-20 | 22:30 | evening tournament HSC | Gronowski Wojciech | Sulkowski Karol | 
+2026-12-20 | 22:30 | evening tournament OSP | Kubiak Artur | Nocun Zbigniew | 
+2026-12-20 | 22:30 | evening tournament OSP2 | Konopka Marcin | Cierpial Piotr | 
+2026-12-20 | 22:45 | evening tournament BLACHOWNIA | Guzik Michal | Polok Pawel | 
+2026-12-20 | 22:45 | evening tournament POCZESNA | Pruszkowski Jakub | Nowak Jakub | 
+2026-12-20 | 23:00 | night tournament HSC | Sulkowski Bartek | Gronowski Wojciech | 
+2026-12-20 | 23:00 | night tournament OSP | Panczyk Adrian | Kwiatkowski Kacper | 
+2026-12-20 | 23:05 | evening tournament POCZESNA | Dytko Dawid | Marud Grzegorz | 
+2026-12-20 | 23:05 | night tournament OSP2 | Zimnik Grzegorz | Zielinski Szymon | 
+2026-12-20 | 23:10 | night tournament BLACHOWNIA | Sikon Mateusz | Fira Damian | 
+2026-12-20 | 23:20 | night tournament OSP | Mucha Grzegorz | Nocun Zbigniew | 
+2026-12-20 | 23:25 | night tournament HSC | Sulkowski Karol | Kujawa Filip | 
+2026-12-20 | 23:30 | evening tournament POCZESNA | Paszkiewicz Michal | Pruszkowski Jakub | 
+2026-12-20 | 23:30 | night tournament OSP2 | Konopka Marcin | Cierpial Piotr | 
+2026-12-20 | 23:35 | night tournament BLACHOWNIA | Sawicki Grzegorz | Polok Pawel | 
+2026-12-20 | 23:45 | night tournament OSP | Karpiuk Mateusz | Kubiak Artur | 
+2026-12-20 | 23:50 | night tournament HSC | Sulkowski Karol | Pietraszko Lukasz | 
+2026-12-20 | 23:55 | evening tournament POCZESNA | Nowak Jakub | Vincenec Oliver | 
+2026-12-20 | 23:55 | night tournament OSP2 | Konopka Marcin | Kaminski Bogdan | 
+2026-12-21 | 00:00 | night tournament BLACHOWNIA | Adach Rafal | Guzik Michal | 
+2026-12-21 | 00:10 | night tournament HSC | Gronowski Wojciech | Kujawa Filip | 
+2026-12-21 | 00:10 | night tournament OSP | Panczyk Adrian | Mucha Grzegorz | 
+2026-12-21 | 00:15 | night tournament OSP2 | Zielinski Szymon | Cierpial Piotr | 
+2026-12-21 | 00:20 | evening tournament POCZESNA | Dytko Dawid | Pruszkowski Jakub | 
+2026-12-21 | 00:25 | night tournament BLACHOWNIA | Sikon Mateusz | Sawicki Grzegorz | 
+2026-12-21 | 00:35 | night tournament HSC | Pietraszko Lukasz | Gronowski Wojciech | 
+2026-12-21 | 00:35 | night tournament OSP | Kubiak Artur | Kwiatkowski Kacper | 
+2026-12-21 | 00:35 | night tournament OSP2 | Kaminski Bogdan | Zielinski Szymon | 
+2026-12-21 | 00:40 | evening tournament POCZESNA | Marud Grzegorz | Vincenec Oliver | 
+2026-12-21 | 00:50 | night tournament BLACHOWNIA | Guzik Michal | Fira Damian | 
+2026-12-21 | 00:55 | night tournament HSC | Sulkowski Bartek | Kujawa Filip | 
+2026-12-21 | 00:55 | night tournament OSP | Karpiuk Mateusz | Nocun Zbigniew | 
+2026-12-21 | 00:55 | night tournament OSP2 | Zimnik Grzegorz | Cierpial Piotr | 
+2026-12-21 | 01:05 | evening tournament POCZESNA | Paszkiewicz Michal | Nowak Jakub | 
+2026-12-21 | 01:10 | night tournament BLACHOWNIA | Adach Rafal | Polok Pawel | 
+2026-12-21 | 01:20 | night tournament HSC | Sulkowski Karol | Gronowski Wojciech | 
+2026-12-21 | 01:20 | night tournament OSP | Mucha Grzegorz | Kwiatkowski Kacper | 
+2026-12-21 | 01:20 | night tournament OSP2 | Konopka Marcin | Zielinski Szymon | 
+2026-12-21 | 01:30 | night tournament POCZESNA | Pruszkowski Jakub | Vincenec Oliver | 
+2026-12-21 | 01:35 | night tournament BLACHOWNIA | Sawicki Grzegorz | Fira Damian | 
+2026-12-21 | 01:45 | night tournament HSC | Sulkowski Bartek | Pietraszko Lukasz | 
+2026-12-21 | 01:45 | night tournament OSP | Panczyk Adrian | Karpiuk Mateusz | 
+2026-12-21 | 01:45 | night tournament OSP2 | Zimnik Grzegorz | Kaminski Bogdan | 
+2026-12-21 | 01:55 | night tournament POCZESNA | Dytko Dawid | Nowak Jakub | 
+2026-12-21 | 02:00 | night tournament BLACHOWNIA | Sikon Mateusz | Adach Rafal | 
+2026-12-21 | 02:10 | night tournament HSC | Sulkowski Karol | Sulkowski Bartek | 
+2026-12-21 | 02:10 | night tournament OSP | Kubiak Artur | Nocun Zbigniew | 
+2026-12-21 | 02:10 | night tournament OSP2 | Konopka Marcin | Zimnik Grzegorz | 
+2026-12-21 | 02:20 | night tournament POCZESNA | Marud Grzegorz | Paszkiewicz Michal | 
+2026-12-21 | 02:25 | night tournament BLACHOWNIA | Guzik Michal | Polok Pawel | 
+2026-12-21 | 02:35 | night tournament HSC | Pietraszko Lukasz | Kujawa Filip | 
+2026-12-21 | 02:35 | night tournament OSP | Mucha Grzegorz | Karpiuk Mateusz | 
+2026-12-21 | 02:35 | night tournament OSP2 | Kaminski Bogdan | Cierpial Piotr | 
+2026-12-21 | 02:45 | night tournament BLACHOWNIA | Sawicki Grzegorz | Adach Rafal | 
+2026-12-21 | 02:45 | night tournament POCZESNA | Pruszkowski Jakub | Dytko Dawid | 
+2026-12-21 | 03:00 | night tournament OSP | Panczyk Adrian | Kubiak Artur | 
+2026-12-21 | 03:10 | night tournament BLACHOWNIA | Sikon Mateusz | Guzik Michal | 
+2026-12-21 | 03:10 | night tournament POCZESNA | Paszkiewicz Michal | Vincenec Oliver | 
+2026-12-21 | 03:25 | night tournament OSP | Nocun Zbigniew | Kwiatkowski Kacper | 
+2026-12-21 | 03:30 | night tournament POCZESNA | Marud Grzegorz | Nowak Jakub | 
+2026-12-21 | 03:35 | night tournament BLACHOWNIA | Polok Pawel | Fira Damian | 
+2026-12-21 | 03:45 | night tournament OSP | Mucha Grzegorz | Kubiak Artur | 
+2026-12-21 | 03:55 | night tournament POCZESNA | Dytko Dawid | Vincenec Oliver | 
+2026-12-21 | 04:00 | night tournament BLACHOWNIA | Sawicki Grzegorz | Guzik Michal | 
+2026-12-21 | 04:10 | night tournament OSP | Karpiuk Mateusz | Kwiatkowski Kacper | 
+2026-12-21 | 04:20 | night tournament BLACHOWNIA | Adach Rafal | Fira Damian | 
+2026-12-21 | 04:20 | night tournament POCZESNA | Pruszkowski Jakub | Marud Grzegorz | 
+2026-12-21 | 04:35 | night tournament OSP | Panczyk Adrian | Nocun Zbigniew | 
+2026-12-21 | 04:45 | night tournament BLACHOWNIA | Sikon Mateusz | Polok Pawel | 
+2026-12-21 | 04:45 | night tournament POCZESNA | Paszkiewicz Michal | Nowak Jakub | 
+2026-12-21 | 05:00 | morning tournament HSC | Kolodziej Krystian | Staszczyk Konrad | 
+2026-12-21 | 05:00 | morning tournament HSC2 | Wos Alan | Kukawka Milosz | 
+2026-12-21 | 05:00 | morning tournament OSP | Lach Marcin | Niemiec Rafal | 
+2026-12-21 | 05:00 | morning tournament OSP2 | Piecowski Milosz | Wisniewski Bartlomiej | 
+2026-12-21 | 05:05 | night tournament POCZESNA | Dytko Dawid | Marud Grzegorz | 
+2026-12-21 | 05:10 | morning tournament BLACHOWNIA | Stechly Witold | Malcher Marcin | 
+2026-12-21 | 05:20 | morning tournament HSC2 | Linek Adam | Minda Michal | 
+2026-12-21 | 05:25 | morning tournament HSC | Poliniewicz Grzegorz | Wloczko Krzysztof | 
+2026-12-21 | 05:25 | morning tournament OSP | Pelka Jerzy | Krolak Arkadiusz | 
+2026-12-21 | 05:25 | morning tournament OSP2 | Warpas Blazej | Nosiadek Jakub | 
+2026-12-21 | 05:30 | night tournament POCZESNA | Pruszkowski Jakub | Paszkiewicz Michal | 
+2026-12-21 | 05:35 | morning tournament BLACHOWNIA | Janus Slawomir | Lamer Maciej | 
+2026-12-21 | 05:40 | morning tournament HSC2 | Sobel Artur | Zochniak Jakub | 
+2026-12-21 | 05:45 | morning tournament HSC | Sklensky Miroslav | Jadczyk Marcin | 
+2026-12-21 | 05:50 | morning tournament OSP | Wydmuch Mateusz | Przewlocki Piotr | 
+2026-12-21 | 05:50 | morning tournament OSP2 | Przewlocki Jacek | Ptak Wiktor | 
+2026-12-21 | 05:55 | night tournament POCZESNA | Nowak Jakub | Vincenec Oliver | 
+2026-12-21 | 06:00 | morning tournament BLACHOWNIA | Wolny Michal | Kordaszewski Tomasz | 
+2026-12-21 | 06:00 | morning tournament HSC2 | Wos Alan | Linek Adam | 
+2026-12-21 | 06:10 | morning tournament HSC | Kolodziej Krystian | Poliniewicz Grzegorz | 
+2026-12-21 | 06:10 | morning tournament OSP | Lach Marcin | Pelka Jerzy | 
+2026-12-21 | 06:10 | morning tournament OSP2 | Piecowski Milosz | Warpas Blazej | 
+2026-12-21 | 06:20 | night tournament POCZESNA | Dytko Dawid | Paszkiewicz Michal | 
+2026-12-21 | 06:25 | morning tournament BLACHOWNIA | Stechly Witold | Janus Slawomir | 
+2026-12-21 | 06:25 | morning tournament HSC2 | Zochniak Jakub | Kukawka Milosz | 
+2026-12-21 | 06:30 | morning tournament HSC | Jadczyk Marcin | Staszczyk Konrad | 
+2026-12-21 | 06:30 | morning tournament OSP | Przewlocki Piotr | Niemiec Rafal | 
+2026-12-21 | 06:30 | morning tournament OSP2 | Ptak Wiktor | Wisniewski Bartlomiej | 
+2026-12-21 | 06:40 | night tournament POCZESNA | Marud Grzegorz | Vincenec Oliver | 
+2026-12-21 | 06:50 | morning tournament BLACHOWNIA | Kordaszewski Tomasz | Malcher Marcin | 
+2026-12-21 | 06:50 | morning tournament HSC2 | Sobel Artur | Minda Michal | 
+2026-12-21 | 06:55 | morning tournament HSC | Sklensky Miroslav | Wloczko Krzysztof | 
+2026-12-21 | 06:55 | morning tournament OSP | Wydmuch Mateusz | Krolak Arkadiusz | 
+2026-12-21 | 06:55 | morning tournament OSP2 | Przewlocki Jacek | Nosiadek Jakub | 
+2026-12-21 | 07:05 | night tournament POCZESNA | Pruszkowski Jakub | Nowak Jakub | 
+2026-12-21 | 07:10 | morning tournament BLACHOWNIA | Wolny Michal | Lamer Maciej | 
+2026-12-21 | 07:15 | morning tournament HSC | Poliniewicz Grzegorz | Staszczyk Konrad | 
+2026-12-21 | 07:15 | morning tournament HSC2 | Linek Adam | Kukawka Milosz | 
+2026-12-21 | 07:15 | morning tournament OSP | Pelka Jerzy | Niemiec Rafal | 
+2026-12-21 | 07:15 | morning tournament OSP2 | Warpas Blazej | Wisniewski Bartlomiej | 
+2026-12-21 | 07:30 | morning tournament POCZESNA | Wieczerzak Jacek | Tobiasz Wojciech | 
+2026-12-21 | 07:35 | morning tournament BLACHOWNIA | Janus Slawomir | Malcher Marcin | 
+2026-12-21 | 07:35 | morning tournament HSC2 | Wos Alan | Sobel Artur | 
+2026-12-21 | 07:40 | morning tournament HSC | Kolodziej Krystian | Sklensky Miroslav | 
+2026-12-21 | 07:40 | morning tournament OSP | Lach Marcin | Wydmuch Mateusz | 
+2026-12-21 | 07:40 | morning tournament OSP2 | Piecowski Milosz | Przewlocki Jacek | 
+2026-12-21 | 07:55 | morning tournament POCZESNA | Wiciok Piotr | Wydmuch Lukasz | 
+2026-12-21 | 08:00 | morning tournament BLACHOWNIA | Stechly Witold | Wolny Michal | 
+2026-12-21 | 08:00 | morning tournament HSC2 | Zochniak Jakub | Minda Michal | 
+2026-12-21 | 08:05 | morning tournament HSC | Jadczyk Marcin | Wloczko Krzysztof | 
+2026-12-21 | 08:05 | morning tournament OSP | Przewlocki Piotr | Krolak Arkadiusz | 
+2026-12-21 | 08:05 | morning tournament OSP2 | Ptak Wiktor | Nosiadek Jakub | 
+2026-12-21 | 08:20 | morning tournament POCZESNA | Fomin Yurij | Skotniczny Rafal | 
+2026-12-21 | 08:25 | morning tournament BLACHOWNIA | Kordaszewski Tomasz | Lamer Maciej | 
+2026-12-21 | 08:25 | morning tournament HSC2 | Linek Adam | Sobel Artur | 
+2026-12-21 | 08:30 | morning tournament HSC | Poliniewicz Grzegorz | Sklensky Miroslav | 
+2026-12-21 | 08:30 | morning tournament OSP | Pelka Jerzy | Wydmuch Mateusz | 
+2026-12-21 | 08:30 | morning tournament OSP2 | Warpas Blazej | Przewlocki Jacek | 
+2026-12-21 | 08:45 | morning tournament BLACHOWNIA | Janus Slawomir | Wolny Michal | 
+2026-12-21 | 08:45 | morning tournament POCZESNA | Wieczerzak Jacek | Wiciok Piotr | 
+2026-12-21 | 08:50 | morning tournament HSC2 | Wos Alan | Zochniak Jakub | 
+2026-12-21 | 08:55 | morning tournament HSC | Kolodziej Krystian | Jadczyk Marcin | 
+2026-12-21 | 08:55 | morning tournament OSP | Lach Marcin | Przewlocki Piotr | 
+2026-12-21 | 08:55 | morning tournament OSP2 | Piecowski Milosz | Ptak Wiktor | 
+2026-12-21 | 09:10 | morning tournament BLACHOWNIA | Stechly Witold | Kordaszewski Tomasz | 
+2026-12-21 | 09:10 | morning tournament POCZESNA | Skotniczny Rafal | Tobiasz Wojciech | 
+2026-12-21 | 09:15 | morning tournament HSC2 | Minda Michal | Kukawka Milosz | 
+2026-12-21 | 09:20 | morning tournament HSC | Wloczko Krzysztof | Staszczyk Konrad | 
+2026-12-21 | 09:20 | morning tournament OSP | Krolak Arkadiusz | Niemiec Rafal | 
+2026-12-21 | 09:20 | morning tournament OSP2 | Nosiadek Jakub | Wisniewski Bartlomiej | 
+2026-12-21 | 09:30 | morning tournament POCZESNA | Fomin Yurij | Wydmuch Lukasz | 
+2026-12-21 | 09:35 | morning tournament BLACHOWNIA | Lamer Maciej | Malcher Marcin | 
+2026-12-21 | 09:40 | morning tournament HSC2 | Linek Adam | Zochniak Jakub | 
+2026-12-21 | 09:40 | morning tournament OSP2 | Warpas Blazej | Ptak Wiktor | 
+2026-12-21 | 09:45 | morning tournament HSC | Poliniewicz Grzegorz | Jadczyk Marcin | 
+2026-12-21 | 09:45 | morning tournament OSP | Pelka Jerzy | Przewlocki Piotr | 
+2026-12-21 | 09:55 | morning tournament POCZESNA | Wiciok Piotr | Tobiasz Wojciech | 
+2026-12-21 | 10:00 | morning tournament BLACHOWNIA | Janus Slawomir | Kordaszewski Tomasz | 
+2026-12-21 | 10:05 | morning tournament HSC | Sklensky Miroslav | Staszczyk Konrad | 
+2026-12-21 | 10:05 | morning tournament HSC2 | Sobel Artur | Kukawka Milosz | 
+2026-12-21 | 10:10 | morning tournament OSP | Wydmuch Mateusz | Niemiec Rafal | 
+2026-12-21 | 10:10 | morning tournament OSP2 | Przewlocki Jacek | Wisniewski Bartlomiej | 
+2026-12-21 | 10:20 | morning tournament BLACHOWNIA | Wolny Michal | Malcher Marcin | 
+2026-12-21 | 10:20 | morning tournament POCZESNA | Wieczerzak Jacek | Fomin Yurij | 
+2026-12-21 | 10:30 | morning tournament HSC | Kolodziej Krystian | Wloczko Krzysztof | 
+2026-12-21 | 10:30 | morning tournament HSC2 | Wos Alan | Minda Michal | 
+2026-12-21 | 10:35 | morning tournament OSP | Lach Marcin | Krolak Arkadiusz | 
+2026-12-21 | 10:35 | morning tournament OSP2 | Piecowski Milosz | Nosiadek Jakub | 
+2026-12-21 | 10:45 | morning tournament BLACHOWNIA | Stechly Witold | Lamer Maciej | 
+2026-12-21 | 10:45 | morning tournament POCZESNA | Skotniczny Rafal | Wydmuch Lukasz | 
+2026-12-21 | 11:00 | afternoon tournament HSC | Sklensky Miroslav | Kapik Krzysztof | 
+2026-12-21 | 11:00 | afternoon tournament HSC2 | Sobel Artur | Linek Adam | 
+2026-12-21 | 11:00 | afternoon tournament OSP | Przewlocki Piotr | Niemiec Rafal | 
+2026-12-21 | 11:00 | afternoon tournament OSP2 | Ptak Wiktor | Wisniewski Bartlomiej | 
+2026-12-21 | 11:05 | morning tournament POCZESNA | Wiciok Piotr | Fomin Yurij | 
+2026-12-21 | 11:20 | afternoon tournament HSC | Kolodziej Krystian | Kuzmicz Jakub | 
+2026-12-21 | 11:20 | afternoon tournament HSC2 | Wos Alan | Solilo Dominik | 
+2026-12-21 | 11:25 | afternoon tournament OSP | Pelka Jerzy | Krolak Arkadiusz | 
+2026-12-21 | 11:25 | afternoon tournament OSP2 | Warpas Blazej | Nosiadek Jakub | 
+2026-12-21 | 11:30 | morning tournament POCZESNA | Wieczerzak Jacek | Skotniczny Rafal | 
+2026-12-21 | 11:40 | afternoon tournament HSC | Wloczko Krzysztof | Jadczyk Marcin | 
+2026-12-21 | 11:45 | afternoon tournament HSC2 | Kukawka Milosz | Minda Michal | 
+2026-12-21 | 11:50 | afternoon tournament OSP | Wydmuch Mateusz | Lach Marcin | 
+2026-12-21 | 11:50 | afternoon tournament OSP2 | Przewlocki Jacek | Piecowski Milosz | 
+2026-12-21 | 11:55 | morning tournament POCZESNA | Wydmuch Lukasz | Tobiasz Wojciech | 
+2026-12-21 | 12:00 | afternoon tournament HSC | Sklensky Miroslav | Kolodziej Krystian | 
+2026-12-21 | 12:05 | afternoon tournament HSC2 | Sobel Artur | Wos Alan | 
+2026-12-21 | 12:10 | afternoon tournament OSP | Przewlocki Piotr | Pelka Jerzy | 
+2026-12-21 | 12:10 | afternoon tournament OSP2 | Ptak Wiktor | Warpas Blazej | 
+2026-12-21 | 12:20 | morning tournament POCZESNA | Wiciok Piotr | Skotniczny Rafal | 
+2026-12-21 | 12:25 | afternoon tournament HSC | Jadczyk Marcin | Kapik Krzysztof | 
+2026-12-21 | 12:30 | afternoon tournament HSC2 | Minda Michal | Linek Adam | 
+2026-12-21 | 12:35 | afternoon tournament OSP | Lach Marcin | Niemiec Rafal | 
+2026-12-21 | 12:35 | afternoon tournament OSP2 | Piecowski Milosz | Wisniewski Bartlomiej | 
+2026-12-21 | 12:40 | morning tournament POCZESNA | Fomin Yurij | Tobiasz Wojciech | 
+2026-12-21 | 12:50 | afternoon tournament HSC | Wloczko Krzysztof | Kuzmicz Jakub | 
+2026-12-21 | 12:55 | afternoon tournament HSC2 | Kukawka Milosz | Solilo Dominik | 
+2026-12-21 | 13:00 | afternoon tournament OSP | Wydmuch Mateusz | Krolak Arkadiusz | 
+2026-12-21 | 13:00 | afternoon tournament OSP2 | Przewlocki Jacek | Nosiadek Jakub | 
+2026-12-21 | 13:05 | morning tournament POCZESNA | Wieczerzak Jacek | Wydmuch Lukasz | 
+2026-12-21 | 13:15 | afternoon tournament HSC | Kolodziej Krystian | Kapik Krzysztof | 
+2026-12-21 | 13:20 | afternoon tournament HSC2 | Wos Alan | Linek Adam | 
+2026-12-21 | 13:25 | afternoon tournament OSP | Pelka Jerzy | Niemiec Rafal | 
+2026-12-21 | 13:25 | afternoon tournament OSP2 | Warpas Blazej | Wisniewski Bartlomiej | 
+2026-12-21 | 13:30 | afternoon tournament POCZESNA | Skotniczny Rafal | Tobiasz Wojciech | 
+2026-12-21 | 13:40 | afternoon tournament HSC | Sklensky Miroslav | Wloczko Krzysztof | 
+2026-12-21 | 13:45 | afternoon tournament HSC2 | Sobel Artur | Kukawka Milosz | 
+2026-12-21 | 13:50 | afternoon tournament OSP | Przewlocki Piotr | Wydmuch Mateusz | 
+2026-12-21 | 13:50 | afternoon tournament OSP2 | Ptak Wiktor | Przewlocki Jacek | 
+2026-12-21 | 13:55 | afternoon tournament POCZESNA | Wiciok Piotr | Wydmuch Lukasz | 
+2026-12-21 | 14:05 | afternoon tournament HSC | Jadczyk Marcin | Kuzmicz Jakub | 
+2026-12-21 | 14:10 | afternoon tournament HSC2 | Minda Michal | Solilo Dominik | 
+2026-12-21 | 14:15 | afternoon tournament OSP | Lach Marcin | Krolak Arkadiusz | 
+2026-12-21 | 14:15 | afternoon tournament OSP2 | Piecowski Milosz | Nosiadek Jakub | 
+2026-12-21 | 14:20 | afternoon tournament POCZESNA | Fomin Yurij | Wieczerzak Jacek | 
+2026-12-21 | 14:30 | afternoon tournament HSC | Kolodziej Krystian | Wloczko Krzysztof | 
+2026-12-21 | 14:35 | afternoon tournament HSC2 | Wos Alan | Kukawka Milosz | 
+2026-12-21 | 14:40 | afternoon tournament OSP | Pelka Jerzy | Wydmuch Mateusz | 
+2026-12-21 | 14:40 | afternoon tournament OSP2 | Warpas Blazej | Przewlocki Jacek | 
+2026-12-21 | 14:45 | afternoon tournament POCZESNA | Skotniczny Rafal | Wiciok Piotr | 
+2026-12-21 | 14:55 | afternoon tournament HSC | Sklensky Miroslav | Jadczyk Marcin | 
+2026-12-21 | 15:00 | afternoon tournament HSC2 | Sobel Artur | Minda Michal | 
+2026-12-21 | 15:05 | afternoon tournament OSP | Przewlocki Piotr | Krolak Arkadiusz | 
+2026-12-21 | 15:05 | afternoon tournament OSP2 | Ptak Wiktor | Piecowski Milosz | 
+2026-12-21 | 15:10 | afternoon tournament POCZESNA | Wieczerzak Jacek | Tobiasz Wojciech | 
+2026-12-21 | 15:20 | afternoon tournament HSC | Kuzmicz Jakub | Kapik Krzysztof | 
+2026-12-21 | 15:25 | afternoon tournament HSC2 | Solilo Dominik | Linek Adam | 
+2026-12-21 | 15:30 | afternoon tournament OSP | Krolak Arkadiusz | Niemiec Rafal | 
+2026-12-21 | 15:30 | afternoon tournament OSP2 | Nosiadek Jakub | Wisniewski Bartlomiej | 
+2026-12-21 | 15:30 | afternoon tournament POCZESNA | Fomin Yurij | Wydmuch Lukasz | 
+2026-12-21 | 15:45 | afternoon tournament HSC | Kolodziej Krystian | Jadczyk Marcin | 
+2026-12-21 | 15:50 | afternoon tournament HSC2 | Wos Alan | Minda Michal | 
+2026-12-21 | 15:55 | afternoon tournament OSP | Pelka Jerzy | Lach Marcin | 
+2026-12-21 | 15:55 | afternoon tournament OSP2 | Warpas Blazej | Piecowski Milosz | 
+2026-12-21 | 15:55 | afternoon tournament POCZESNA | Wiciok Piotr | Tobiasz Wojciech | 
+2026-12-21 | 16:10 | afternoon tournament HSC | Wloczko Krzysztof | Kapik Krzysztof | 
+2026-12-21 | 16:15 | afternoon tournament HSC2 | Kukawka Milosz | Linek Adam | 
+2026-12-21 | 16:20 | afternoon tournament OSP | Wydmuch Mateusz | Niemiec Rafal | 
+2026-12-21 | 16:20 | afternoon tournament OSP2 | Przewlocki Jacek | Wisniewski Bartlomiej | 
+2026-12-21 | 16:20 | afternoon tournament POCZESNA | Skotniczny Rafal | Fomin Yurij | 
+2026-12-21 | 16:35 | afternoon tournament HSC | Sklensky Miroslav | Kuzmicz Jakub | 
+2026-12-21 | 16:35 | afternoon tournament HSC2 | Sobel Artur | Solilo Dominik | 
+2026-12-21 | 16:40 | afternoon tournament OSP | Przewlocki Piotr | Lach Marcin | 
+2026-12-21 | 16:40 | afternoon tournament OSP2 | Ptak Wiktor | Nosiadek Jakub | 
+2026-12-21 | 16:45 | afternoon tournament POCZESNA | Wieczerzak Jacek | Wydmuch Lukasz | 
+2026-12-21 | 17:00 | evening tournament HSC | Kujawa Filip | Kolek Maciej | 
+2026-12-21 | 17:00 | evening tournament OSP | Oracz Jacek | Panczyk Adrian | 
+2026-12-21 | 17:00 | evening tournament OSP2 | Szoltysek Artur | Skorski Michal | 
+2026-12-21 | 17:05 | afternoon tournament POCZESNA | Wiciok Piotr | Fomin Yurij | 
+2026-12-21 | 17:10 | evening tournament BLACHOWNIA | Warzecha Miroslaw | Lamer Maciej | 
+2026-12-21 | 17:25 | evening tournament HSC | Sulkowski Bartek | Sulkowski Karol | 
+2026-12-21 | 17:25 | evening tournament OSP | Kubiak Artur | Fomin Andriej | 
+2026-12-21 | 17:25 | evening tournament OSP2 | Zwolinski Mariusz | Rolak Jaroslaw | 
+2026-12-21 | 17:30 | afternoon tournament POCZESNA | Skotniczny Rafal | Wieczerzak Jacek | 
+2026-12-21 | 17:35 | evening tournament BLACHOWNIA | Cyndera Jakub | Zmijewski Artur | 
+2026-12-21 | 17:45 | evening tournament HSC | Smoter Adam | Stapor Rafal | 
+2026-12-21 | 17:50 | evening tournament OSP | Lewczuk Miroslaw | Zelezik Jacek | 
+2026-12-21 | 17:50 | evening tournament OSP2 | Cioch Blazej | Juszczyk Krzysztof | 
+2026-12-21 | 17:55 | afternoon tournament POCZESNA | Wydmuch Lukasz | Tobiasz Wojciech | 
+2026-12-21 | 18:00 | evening tournament BLACHOWNIA | Gesiarz Piotr | Maszczynski Dariusz | 
+2026-12-21 | 18:05 | evening tournament HSC | Kujawa Filip | Sulkowski Bartek | 
+2026-12-21 | 18:15 | evening tournament OSP | Oracz Jacek | Kubiak Artur | 
+2026-12-21 | 18:15 | evening tournament OSP2 | Szoltysek Artur | Zwolinski Mariusz | 
+2026-12-21 | 18:20 | afternoon tournament POCZESNA | Wiciok Piotr | Wieczerzak Jacek | 
+2026-12-21 | 18:25 | evening tournament BLACHOWNIA | Warzecha Miroslaw | Cyndera Jakub | 
+2026-12-21 | 18:30 | evening tournament HSC | Stapor Rafal | Kolek Maciej | 
+2026-12-21 | 18:35 | evening tournament OSP | Zelezik Jacek | Panczyk Adrian | 
+2026-12-21 | 18:35 | evening tournament OSP2 | Juszczyk Krzysztof | Skorski Michal | 
+2026-12-21 | 18:40 | afternoon tournament POCZESNA | Fomin Yurij | Tobiasz Wojciech | 
+2026-12-21 | 18:50 | evening tournament BLACHOWNIA | Maszczynski Dariusz | Lamer Maciej | 
+2026-12-21 | 18:55 | evening tournament HSC | Smoter Adam | Sulkowski Karol | 
+2026-12-21 | 18:55 | evening tournament OSP | Lewczuk Miroslaw | Fomin Andriej | 
+2026-12-21 | 18:55 | evening tournament OSP2 | Cioch Blazej | Rolak Jaroslaw | 
+2026-12-21 | 19:05 | afternoon tournament POCZESNA | Skotniczny Rafal | Wydmuch Lukasz | 
+2026-12-21 | 19:10 | evening tournament BLACHOWNIA | Gesiarz Piotr | Zmijewski Artur | 
+2026-12-21 | 19:20 | evening tournament HSC | Sulkowski Bartek | Kolek Maciej | 
+2026-12-21 | 19:20 | evening tournament OSP | Kubiak Artur | Panczyk Adrian | 
+2026-12-21 | 19:20 | evening tournament OSP2 | Zwolinski Mariusz | Skorski Michal | 
+2026-12-21 | 19:30 | evening tournament POCZESNA | Marud Grzegorz | Sokolowski Oliwier | 
+2026-12-21 | 19:35 | evening tournament BLACHOWNIA | Cyndera Jakub | Lamer Maciej | 
+2026-12-21 | 19:40 | evening tournament HSC | Kujawa Filip | Smoter Adam | 
+2026-12-21 | 19:45 | evening tournament OSP | Oracz Jacek | Lewczuk Miroslaw | 
+2026-12-21 | 19:45 | evening tournament OSP2 | Szoltysek Artur | Cioch Blazej | 
+2026-12-21 | 19:55 | evening tournament POCZESNA | Nowak Jakub | Orszulik Jan | 
+2026-12-21 | 20:00 | evening tournament BLACHOWNIA | Warzecha Miroslaw | Gesiarz Piotr | 
+2026-12-21 | 20:05 | evening tournament HSC | Stapor Rafal | Sulkowski Karol | 
+2026-12-21 | 20:10 | evening tournament OSP | Zelezik Jacek | Fomin Andriej | 
+2026-12-21 | 20:10 | evening tournament OSP2 | Juszczyk Krzysztof | Rolak Jaroslaw | 
+2026-12-21 | 20:20 | evening tournament POCZESNA | Madry Michal | Adamus Kacper | 
+2026-12-21 | 20:25 | evening tournament BLACHOWNIA | Maszczynski Dariusz | Zmijewski Artur | 
+2026-12-21 | 20:30 | evening tournament HSC | Sulkowski Bartek | Smoter Adam | 
+2026-12-21 | 20:30 | evening tournament OSP | Kubiak Artur | Lewczuk Miroslaw | 
+2026-12-21 | 20:30 | evening tournament OSP2 | Zwolinski Mariusz | Cioch Blazej | 
+2026-12-21 | 20:45 | evening tournament BLACHOWNIA | Cyndera Jakub | Gesiarz Piotr | 
+2026-12-21 | 20:45 | evening tournament POCZESNA | Marud Grzegorz | Nowak Jakub | 
+2026-12-21 | 20:50 | evening tournament HSC | Kujawa Filip | Stapor Rafal | 
+2026-12-21 | 20:55 | evening tournament OSP | Oracz Jacek | Zelezik Jacek | 
+2026-12-21 | 20:55 | evening tournament OSP2 | Szoltysek Artur | Juszczyk Krzysztof | 
+2026-12-21 | 21:10 | evening tournament BLACHOWNIA | Warzecha Miroslaw | Maszczynski Dariusz | 
+2026-12-21 | 21:10 | evening tournament POCZESNA | Adamus Kacper | Sokolowski Oliwier | 
+2026-12-21 | 21:15 | evening tournament HSC | Sulkowski Karol | Kolek Maciej | 
+2026-12-21 | 21:20 | evening tournament OSP | Fomin Andriej | Panczyk Adrian | 
+2026-12-21 | 21:20 | evening tournament OSP2 | Rolak Jaroslaw | Skorski Michal | 
+2026-12-21 | 21:30 | evening tournament POCZESNA | Madry Michal | Orszulik Jan | 
+2026-12-21 | 21:35 | evening tournament BLACHOWNIA | Zmijewski Artur | Lamer Maciej | 
+2026-12-21 | 21:40 | evening tournament HSC | Sulkowski Bartek | Stapor Rafal | 
+2026-12-21 | 21:40 | evening tournament OSP | Kubiak Artur | Zelezik Jacek | 
+2026-12-21 | 21:40 | evening tournament OSP2 | Zwolinski Mariusz | Juszczyk Krzysztof | 
+2026-12-21 | 21:55 | evening tournament POCZESNA | Nowak Jakub | Sokolowski Oliwier | 
+2026-12-21 | 22:00 | evening tournament BLACHOWNIA | Cyndera Jakub | Maszczynski Dariusz | 
+2026-12-21 | 22:05 | evening tournament HSC | Smoter Adam | Kolek Maciej | 
+2026-12-21 | 22:05 | evening tournament OSP | Lewczuk Miroslaw | Panczyk Adrian | 
+2026-12-21 | 22:05 | evening tournament OSP2 | Cioch Blazej | Skorski Michal | 
+2026-12-21 | 22:20 | evening tournament BLACHOWNIA | Gesiarz Piotr | Lamer Maciej | 
+2026-12-21 | 22:20 | evening tournament POCZESNA | Marud Grzegorz | Madry Michal | 
+2026-12-21 | 22:30 | evening tournament HSC | Kujawa Filip | Sulkowski Karol | 
+2026-12-21 | 22:30 | evening tournament OSP | Oracz Jacek | Fomin Andriej | 
+2026-12-21 | 22:30 | evening tournament OSP2 | Szoltysek Artur | Rolak Jaroslaw | 
+2026-12-21 | 22:45 | evening tournament BLACHOWNIA | Warzecha Miroslaw | Zmijewski Artur | 
+2026-12-21 | 22:45 | evening tournament POCZESNA | Adamus Kacper | Orszulik Jan | 
+2026-12-21 | 23:00 | night tournament HSC | Kolek Maciej | Kujawa Filip | 
+2026-12-21 | 23:00 | night tournament OSP | Zelezik Jacek | Panczyk Adrian | 
+2026-12-21 | 23:05 | evening tournament POCZESNA | Nowak Jakub | Madry Michal | 
+2026-12-21 | 23:05 | night tournament OSP2 | Rolak Jaroslaw | Skorski Michal | 
+2026-12-21 | 23:10 | night tournament BLACHOWNIA | Konopka Marcin | Skorupa Jakub | 
+2026-12-21 | 23:20 | night tournament OSP | Kubiak Artur | Fomin Andriej | 
+2026-12-21 | 23:25 | night tournament HSC | Sulkowski Karol | Stapor Rafal | 
+2026-12-21 | 23:30 | evening tournament POCZESNA | Marud Grzegorz | Adamus Kacper | 
+2026-12-21 | 23:30 | night tournament OSP2 | Szoltysek Artur | Zwolinski Mariusz | 
+2026-12-21 | 23:35 | night tournament BLACHOWNIA | Cyndera Jakub | Zmijewski Artur | 
+2026-12-21 | 23:45 | night tournament OSP | Lewczuk Miroslaw | Oracz Jacek | 
+2026-12-21 | 23:50 | night tournament HSC | Sulkowski Karol | Smoter Adam | 
+2026-12-21 | 23:55 | evening tournament POCZESNA | Orszulik Jan | Sokolowski Oliwier | 
+2026-12-21 | 23:55 | night tournament OSP2 | Szoltysek Artur | Cioch Blazej | 
+2026-12-22 | 00:00 | night tournament BLACHOWNIA | Machelski Michal | Warzecha Miroslaw | 
+2026-12-22 | 00:10 | night tournament HSC | Kujawa Filip | Stapor Rafal | 
+2026-12-22 | 00:10 | night tournament OSP | Zelezik Jacek | Kubiak Artur | 
+2026-12-22 | 00:15 | night tournament OSP2 | Skorski Michal | Zwolinski Mariusz | 
+2026-12-22 | 00:20 | evening tournament POCZESNA | Nowak Jakub | Adamus Kacper | 
+2026-12-22 | 00:25 | night tournament BLACHOWNIA | Konopka Marcin | Cyndera Jakub | 
+2026-12-22 | 00:30 | night tournament OSP | Oracz Jacek | Panczyk Adrian | 
+2026-12-22 | 00:35 | night tournament HSC | Smoter Adam | Kujawa Filip | 
+2026-12-22 | 00:35 | night tournament OSP2 | Cioch Blazej | Skorski Michal | 
+2026-12-22 | 00:40 | evening tournament POCZESNA | Madry Michal | Sokolowski Oliwier | 
+2026-12-22 | 00:50 | night tournament BLACHOWNIA | Warzecha Miroslaw | Skorupa Jakub | 
+2026-12-22 | 00:50 | night tournament OSP | Lewczuk Miroslaw | Fomin Andriej | 
+2026-12-22 | 00:55 | night tournament HSC | Kolek Maciej | Stapor Rafal | 
+2026-12-22 | 00:55 | night tournament OSP2 | Rolak Jaroslaw | Zwolinski Mariusz | 
+2026-12-22 | 01:05 | evening tournament POCZESNA | Marud Grzegorz | Orszulik Jan | 
+2026-12-22 | 01:10 | night tournament BLACHOWNIA | Machelski Michal | Zmijewski Artur | 
+2026-12-22 | 01:10 | night tournament OSP | Kubiak Artur | Panczyk Adrian | 
+2026-12-22 | 01:20 | night tournament HSC | Sulkowski Karol | Kujawa Filip | 
+2026-12-22 | 01:20 | night tournament OSP2 | Szoltysek Artur | Skorski Michal | 
+2026-12-22 | 01:30 | night tournament OSP | Zelezik Jacek | Lewczuk Miroslaw | 
+2026-12-22 | 01:35 | night tournament BLACHOWNIA | Cyndera Jakub | Skorupa Jakub | 
+2026-12-22 | 01:45 | night tournament HSC | Kolek Maciej | Smoter Adam | 
+2026-12-22 | 01:45 | night tournament OSP2 | Rolak Jaroslaw | Cioch Blazej | 
+2026-12-22 | 01:50 | night tournament OSP | Oracz Jacek | Fomin Andriej | 
+2026-12-22 | 02:00 | night tournament BLACHOWNIA | Konopka Marcin | Machelski Michal | 
+2026-12-22 | 02:10 | night tournament HSC | Sulkowski Karol | Kolek Maciej | 
+2026-12-22 | 02:10 | night tournament OSP | Kubiak Artur | Lewczuk Miroslaw | 
+2026-12-22 | 02:10 | night tournament OSP2 | Szoltysek Artur | Rolak Jaroslaw | 
+2026-12-22 | 02:25 | night tournament BLACHOWNIA | Warzecha Miroslaw | Zmijewski Artur | 
+2026-12-22 | 02:30 | night tournament OSP | Zelezik Jacek | Oracz Jacek | 
+2026-12-22 | 02:35 | night tournament HSC | Smoter Adam | Stapor Rafal | 
+2026-12-22 | 02:35 | night tournament OSP2 | Cioch Blazej | Zwolinski Mariusz | 
+2026-12-22 | 02:45 | night tournament BLACHOWNIA | Cyndera Jakub | Machelski Michal | 
+2026-12-22 | 02:50 | night tournament OSP | Fomin Andriej | Panczyk Adrian | 
+2026-12-22 | 03:10 | night tournament BLACHOWNIA | Konopka Marcin | Warzecha Miroslaw | 
+2026-12-22 | 03:10 | night tournament OSP | Kubiak Artur | Oracz Jacek | 
+2026-12-22 | 03:30 | night tournament OSP | Lewczuk Miroslaw | Panczyk Adrian | 
+2026-12-22 | 03:35 | night tournament BLACHOWNIA | Zmijewski Artur | Skorupa Jakub | 
+2026-12-22 | 03:50 | night tournament OSP | Zelezik Jacek | Fomin Andriej | 
+2026-12-22 | 04:00 | night tournament BLACHOWNIA | Cyndera Jakub | Warzecha Miroslaw | 
+2026-12-22 | 04:20 | night tournament BLACHOWNIA | Machelski Michal | Skorupa Jakub | 
+2026-12-22 | 04:45 | night tournament BLACHOWNIA | Konopka Marcin | Zmijewski Artur | 

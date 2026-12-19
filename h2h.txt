@@ -1,5 +1,5 @@
-# Head-to-head from tt-series.com/h2h/. The win chance uses the full career series in this file.
-# updated 2026-11-04T18:55Z
+# Head-to-head from tt-series.com/ranking-test/ (ttes_h2h). The win chance uses the full career series in this file.
+# updated 2026-12-19T11:11Z
 # pair | Abbasi Amirreza | Braun Josef | 2026-11-01T00:28Z
 2023-06-16 | Abbasi Amirreza | Braun Josef | 3-0
 2023-06-16 | Braun Josef | Abbasi Amirreza | 3-2
@@ -9000,6 +9000,23 @@
 2026-07-16 | Pyrek Dawid | Barton Aleksander | 3-0
 2026-07-16 | Pyrek Dawid | Barton Aleksander | 3-0
 2026-10-22 | Pyrek Dawid | Barton Aleksander | 3-0
+# pair | Barton Aleksander | Skorupa Jakub | 2026-12-19T11:11Z
+2025-11-24 | Skorupa Jakub | Barton Aleksander | 3-0
+2025-11-24 | Skorupa Jakub | Barton Aleksander | 3-0
+2025-12-23 | Barton Aleksander | Skorupa Jakub | 3-2
+2025-12-23 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-05-25 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-06-25 | Barton Aleksander | Skorupa Jakub | 3-1
+2026-06-26 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-07-27 | Skorupa Jakub | Barton Aleksander | 3-2
+2026-07-31 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-08-18 | Barton Aleksander | Skorupa Jakub | 3-0
+2026-08-24 | Skorupa Jakub | Barton Aleksander | 3-2
+2026-08-27 | Skorupa Jakub | Barton Aleksander | 3-2
+2026-09-03 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-12-04 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-12-11 | Skorupa Jakub | Barton Aleksander | 3-0
+2026-12-18 | Skorupa Jakub | Barton Aleksander | 3-2
 # pair | Barton Aleksander | Staniczek Adam | 2026-10-21T07:48Z
 2025-12-23 | Staniczek Adam | Barton Aleksander | 3-0
 2025-12-23 | Staniczek Adam | Barton Aleksander | 3-0
@@ -9177,6 +9194,11 @@
 2026-10-15 | Nocun Zbigniew | Bartosik Dominik | 3-0
 2026-10-22 | Nocun Zbigniew | Bartosik Dominik | 3-2
 2026-10-23 | Nocun Zbigniew | Bartosik Dominik | 3-0
+# pair | Bartosik Dominik | Skorupa Jakub | 2026-12-19T11:11Z
+2026-12-03 | Skorupa Jakub | Bartosik Dominik | 3-2
+2026-12-04 | Skorupa Jakub | Bartosik Dominik | 3-0
+2026-12-17 | Skorupa Jakub | Bartosik Dominik | 3-0
+2026-12-18 | Skorupa Jakub | Bartosik Dominik | 3-0
 # pair | Bartosik Dominik | Skupinski Arkadiusz | 2026-10-23T14:42Z
 2026-10-07 | Bartosik Dominik | Skupinski Arkadiusz | 3-1
 2026-10-14 | Bartosik Dominik | Skupinski Arkadiusz | 3-0
@@ -14347,6 +14369,14 @@
 2023-11-08 | Cesarz Milosz | Fira Damian | 3-2
 2026-10-16 | Cesarz Milosz | Fira Damian | 3-2
 2026-10-16 | Fira Damian | Cesarz Milosz | 3-0
+# pair | Cesarz Milosz | Fomin Yurij | 2026-12-19T11:11Z
+2025-10-31 | Fomin Yurij | Cesarz Milosz | 3-1
+2026-05-08 | Fomin Yurij | Cesarz Milosz | 3-1
+2026-05-15 | Fomin Yurij | Cesarz Milosz | 3-0
+2026-05-29 | Fomin Yurij | Cesarz Milosz | 3-0
+2026-08-27 | Fomin Yurij | Cesarz Milosz | 3-2
+2026-12-11 | Cesarz Milosz | Fomin Yurij | 3-1
+2026-12-18 | Fomin Yurij | Cesarz Milosz | 3-0
 # pair | Cesarz Milosz | Gajda Rafal | 2026-10-28T11:45Z
 2026-07-14 | Gajda Rafal | Cesarz Milosz | 3-0
 2026-10-28 | Cesarz Milosz | Gajda Rafal | 3-2
@@ -17067,6 +17097,93 @@
 2026-10-11 | Cyrnek Piotr | Kolodziej Krystian | 3-2
 2026-10-22 | Cyrnek Piotr | Kolodziej Krystian | 3-0
 2026-10-22 | Cyrnek Piotr | Kolodziej Krystian | 3-1
+# pair | Cyrnek Piotr | Kosowski Jakub | 2026-12-19T11:11Z
+2024-01-09 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-01-09 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2024-01-22 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-01-22 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-01-23 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-01-23 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-02-17 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2024-02-17 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2024-02-23 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-02-23 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2024-02-24 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2024-02-24 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-03-27 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-03-27 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-03-28 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-03-28 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-06-12 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-06-18 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-06-18 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-07-10 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2024-07-10 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-07-11 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-07-11 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-07-16 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2024-07-16 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-07-17 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-07-17 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-07-18 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2024-07-18 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-08-07 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-08-07 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2024-08-08 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-08-08 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2024-08-13 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2024-08-13 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-08-14 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-08-14 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-10-02 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-10-02 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2024-10-03 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2024-10-03 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-02-26 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-06-24 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2025-06-25 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-06-25 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-07-20 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-07-20 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-07-21 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2025-07-21 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2025-07-30 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2025-07-30 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-08-11 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-08-11 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-08-12 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-08-12 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2025-08-20 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-08-20 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-08-21 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2025-08-21 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-10-07 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-10-07 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-10-08 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2025-10-08 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-11-03 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2025-11-03 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2025-11-04 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2025-11-04 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-12-03 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2025-12-03 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-12-08 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2025-12-08 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2025-12-09 | Cyrnek Piotr | Kosowski Jakub | 3-0
+2025-12-09 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2026-04-27 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2026-04-27 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2026-05-26 | Cyrnek Piotr | Kosowski Jakub | 3-2
+2026-05-26 | Kosowski Jakub | Cyrnek Piotr | 3-2
+2026-06-15 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2026-06-15 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2026-07-03 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2026-07-03 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2026-09-01 | Cyrnek Piotr | Kosowski Jakub | 3-1
+2026-09-01 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2026-12-18 | Kosowski Jakub | Cyrnek Piotr | 3-0
+2026-12-18 | Kosowski Jakub | Cyrnek Piotr | 3-1
+2026-12-19 | Kosowski Jakub | Cyrnek Piotr | 3-2
 # pair | Cyrnek Piotr | Kuzmicz Jakub | 2026-10-21T10:43Z
 2026-09-01 | Kuzmicz Jakub | Cyrnek Piotr | 3-1
 2026-10-21 | Kuzmicz Jakub | Cyrnek Piotr | 3-0
@@ -17156,6 +17273,9 @@
 2026-10-10 | Petas Kacper | Cyrnek Piotr | 3-0
 2026-10-11 | Cyrnek Piotr | Petas Kacper | 3-1
 2026-10-11 | Petas Kacper | Cyrnek Piotr | 3-0
+# pair | Cyrnek Piotr | Poliniewicz Grzegorz | 2026-12-19T11:11Z
+2026-06-25 | Cyrnek Piotr | Poliniewicz Grzegorz | 3-0
+2026-12-18 | Cyrnek Piotr | Poliniewicz Grzegorz | 3-0
 # pair | Cyrnek Piotr | Sklensky Miroslav | 2026-10-23T14:42Z
 2025-06-24 | Cyrnek Piotr | Sklensky Miroslav | 3-0
 2025-08-11 | Cyrnek Piotr | Sklensky Miroslav | 3-1
@@ -17173,6 +17293,8 @@
 2026-10-10 | Spanik Tibor | Cyrnek Piotr | 3-2
 2026-10-11 | Cyrnek Piotr | Spanik Tibor | 3-1
 2026-10-11 | Cyrnek Piotr | Spanik Tibor | 3-1
+# pair | Cyrnek Piotr | Staszczyk Konrad | 2026-12-19T11:11Z
+2026-12-18 | Cyrnek Piotr | Staszczyk Konrad | 3-2
 # pair | Cyrnek Piotr | Witkowski Antoni | 2026-10-08T23:01Z
 2023-08-18 | Witkowski Antoni | Cyrnek Piotr | 3-0
 2023-08-18 | Witkowski Antoni | Cyrnek Piotr | 3-1
@@ -17217,6 +17339,53 @@
 2026-10-21 | Cyrnek Piotr | Wloczko Krzysztof | 3-1
 2026-10-22 | Cyrnek Piotr | Wloczko Krzysztof | 3-1
 2026-10-22 | Wloczko Krzysztof | Cyrnek Piotr | 3-0
+# pair | Cyrnek Piotr | Zandecki Jan | 2026-12-19T11:11Z
+2023-02-15 | Zandecki Jan | Cyrnek Piotr | 3-1
+2023-02-17 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-03-27 | Zandecki Jan | Cyrnek Piotr | 3-0
+2023-03-27 | Zandecki Jan | Cyrnek Piotr | 3-2
+2023-03-28 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-03-28 | Zandecki Jan | Cyrnek Piotr | 3-1
+2023-03-29 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-03-29 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-08-18 | Cyrnek Piotr | Zandecki Jan | 3-2
+2023-08-19 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-08-19 | Zandecki Jan | Cyrnek Piotr | 3-1
+2023-08-20 | Cyrnek Piotr | Zandecki Jan | 3-1
+2023-08-20 | Zandecki Jan | Cyrnek Piotr | 3-1
+2024-01-09 | Cyrnek Piotr | Zandecki Jan | 3-1
+2024-01-09 | Zandecki Jan | Cyrnek Piotr | 3-0
+2024-01-10 | Cyrnek Piotr | Zandecki Jan | 3-2
+2024-01-10 | Zandecki Jan | Cyrnek Piotr | 3-1
+2024-02-24 | Zandecki Jan | Cyrnek Piotr | 3-1
+2024-02-24 | Zandecki Jan | Cyrnek Piotr | 3-2
+2024-03-27 | Cyrnek Piotr | Zandecki Jan | 3-1
+2024-04-12 | Cyrnek Piotr | Zandecki Jan | 3-2
+2024-04-13 | Cyrnek Piotr | Zandecki Jan | 3-1
+2024-08-30 | Cyrnek Piotr | Zandecki Jan | 3-1
+2024-08-30 | Cyrnek Piotr | Zandecki Jan | 3-2
+2024-09-28 | Cyrnek Piotr | Zandecki Jan | 3-2
+2024-11-23 | Cyrnek Piotr | Zandecki Jan | 3-1
+2024-11-23 | Zandecki Jan | Cyrnek Piotr | 3-1
+2025-03-01 | Cyrnek Piotr | Zandecki Jan | 3-2
+2025-04-13 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-04-13 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-05-04 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-05-04 | Zandecki Jan | Cyrnek Piotr | 3-2
+2025-05-14 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-05-14 | Zandecki Jan | Cyrnek Piotr | 3-2
+2025-05-26 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-11-03 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-11-03 | Zandecki Jan | Cyrnek Piotr | 3-1
+2025-12-08 | Cyrnek Piotr | Zandecki Jan | 3-1
+2025-12-08 | Cyrnek Piotr | Zandecki Jan | 3-2
+2026-06-24 | Cyrnek Piotr | Zandecki Jan | 3-1
+2026-06-24 | Cyrnek Piotr | Zandecki Jan | 3-2
+2026-06-25 | Cyrnek Piotr | Zandecki Jan | 3-2
+2026-06-25 | Zandecki Jan | Cyrnek Piotr | 3-2
+2026-12-18 | Cyrnek Piotr | Zandecki Jan | 3-2
+2026-12-18 | Zandecki Jan | Cyrnek Piotr | 3-1
+2026-12-19 | Zandecki Jan | Cyrnek Piotr | 3-1
 # pair | Czerwinski Bartosz | Filbrandt Tomasz | 2026-10-09T20:29Z
 2023-10-02 | Filbrandt Tomasz | Czerwinski Bartosz | 3-0
 2023-11-17 | Czerwinski Bartosz | Filbrandt Tomasz | 3-2
@@ -21645,6 +21814,11 @@
 2026-10-13 | Dlugaj Rafal | Jozefiak Michal | 3-2
 # pair | Dlugaj Rafal | Juszczyk Krzysztof | 2026-10-24T10:31Z
 # pair | Dlugaj Rafal | Juzek Sebastian | 2026-10-13T03:34Z
+# pair | Dlugaj Rafal | Kurek Pawel | 2026-12-19T11:11Z
+2026-11-06 | Dlugaj Rafal | Kurek Pawel | 3-1
+2026-11-06 | Kurek Pawel | Dlugaj Rafal | 3-1
+2026-12-18 | Dlugaj Rafal | Kurek Pawel | 3-0
+2026-12-18 | Dlugaj Rafal | Kurek Pawel | 3-1
 # pair | Dlugaj Rafal | Madej Boguslaw | 2026-10-21T10:43Z
 # pair | Dlugaj Rafal | Mecik Patryk | 2026-10-23T16:16Z
 # pair | Dlugaj Rafal | Nowak Jakub | 2026-10-09T20:29Z
@@ -21663,6 +21837,11 @@
 2026-10-13 | Skotniczny Rafal | Dlugaj Rafal | 3-2
 2026-10-13 | Skotniczny Rafal | Dlugaj Rafal | 3-2
 2026-10-21 | Dlugaj Rafal | Skotniczny Rafal | 3-2
+# pair | Dlugaj Rafal | Tobiasz Wojciech | 2026-12-19T11:11Z
+2026-12-07 | Dlugaj Rafal | Tobiasz Wojciech | 3-0
+2026-12-07 | Tobiasz Wojciech | Dlugaj Rafal | 3-1
+2026-12-18 | Dlugaj Rafal | Tobiasz Wojciech | 3-0
+2026-12-18 | Dlugaj Rafal | Tobiasz Wojciech | 3-1
 # pair | Dlugaj Rafal | Wichowski Grzegorz | 2026-10-09T20:29Z
 2026-10-09 | Dlugaj Rafal | Wichowski Grzegorz | 3-1
 2026-10-09 | Wichowski Grzegorz | Dlugaj Rafal | 3-2
@@ -24599,6 +24778,10 @@
 2026-09-05 | Kuzmicz Jakub | Filbrandt Tomasz | 3-2
 2026-09-12 | Kuzmicz Jakub | Filbrandt Tomasz | 3-0
 2026-10-20 | Filbrandt Tomasz | Kuzmicz Jakub | 3-1
+# pair | Filbrandt Tomasz | Kwapis Jakub | 2026-12-19T11:11Z
+2026-08-27 | Filbrandt Tomasz | Kwapis Jakub | 3-1
+2026-12-18 | Filbrandt Tomasz | Kwapis Jakub | 3-0
+2026-12-18 | Kwapis Jakub | Filbrandt Tomasz | 3-1
 # pair | Filbrandt Tomasz | Kwodawski Bartosz | 2026-10-30T16:45Z
 2023-06-01 | Filbrandt Tomasz | Kwodawski Bartosz | 3-1
 2023-08-14 | Kwodawski Bartosz | Filbrandt Tomasz | 3-0
@@ -27956,6 +28139,9 @@
 2026-10-09 | Sokolowski Oliwier | Fomin Yurij | 3-1
 2026-10-23 | Fomin Yurij | Sokolowski Oliwier | 3-0
 2026-10-30 | Fomin Yurij | Sokolowski Oliwier | 3-0
+# pair | Fomin Yurij | Tkaczyk Henryk | 2026-12-19T11:11Z
+2026-12-04 | Fomin Yurij | Tkaczyk Henryk | 3-1
+2026-12-18 | Tkaczyk Henryk | Fomin Yurij | 3-2
 # pair | Fomin Yurij | Tobiasz Wojciech | 2026-11-01T06:49Z
 2023-10-09 | Fomin Yurij | Tobiasz Wojciech | 3-1
 2023-10-09 | Tobiasz Wojciech | Fomin Yurij | 3-2
@@ -35661,6 +35847,9 @@
 2026-09-28 | Hetnar Krzysztof | Przewlocki Piotr | 3-1
 2026-10-19 | Hetnar Krzysztof | Przewlocki Piotr | 3-0
 2026-10-19 | Przewlocki Piotr | Hetnar Krzysztof | 3-1
+# pair | Hetnar Krzysztof | Ptak Wiktor | 2026-12-19T11:11Z
+2026-12-18 | Hetnar Krzysztof | Ptak Wiktor | 3-1
+2026-12-18 | Hetnar Krzysztof | Ptak Wiktor | 3-1
 # pair | Hetnar Krzysztof | Pytlas Wojciech | 2026-10-11T04:59Z
 2025-06-28 | Pytlas Wojciech | Hetnar Krzysztof | 3-1
 2025-07-19 | Hetnar Krzysztof | Pytlas Wojciech | 3-1
@@ -48301,11 +48490,29 @@
 2026-10-28 | Klocek Kamil | Myszewski Adrian | 3-0
 # pair | Klocek Kamil | Nosiadek Jakub | 2026-10-30T16:45Z
 2026-10-30 | Klocek Kamil | Nosiadek Jakub | 3-1
+# pair | Klocek Kamil | Piecowski Miroslaw | 2026-12-19T11:11Z
+2026-02-14 | Piecowski Miroslaw | Klocek Kamil | 3-2
+2026-02-15 | Klocek Kamil | Piecowski Miroslaw | 3-1
+2026-02-18 | Piecowski Miroslaw | Klocek Kamil | 3-0
+2026-04-07 | Klocek Kamil | Piecowski Miroslaw | 3-2
+2026-04-14 | Klocek Kamil | Piecowski Miroslaw | 3-2
+2026-04-28 | Piecowski Miroslaw | Klocek Kamil | 3-2
+2026-05-15 | Klocek Kamil | Piecowski Miroslaw | 3-1
+2026-07-17 | Klocek Kamil | Piecowski Miroslaw | 3-0
+2026-07-17 | Piecowski Miroslaw | Klocek Kamil | 3-1
+2026-11-13 | Klocek Kamil | Piecowski Miroslaw | 3-1
+2026-11-14 | Piecowski Miroslaw | Klocek Kamil | 3-2
+2026-12-01 | Klocek Kamil | Piecowski Miroslaw | 3-0
+2026-12-01 | Klocek Kamil | Piecowski Miroslaw | 3-1
+2026-12-08 | Klocek Kamil | Piecowski Miroslaw | 3-2
+2026-12-18 | Klocek Kamil | Piecowski Miroslaw | 3-0
 # pair | Klocek Kamil | Piotrowski Tadeusz | 2026-10-11T23:31Z
 2026-02-14 | Piotrowski Tadeusz | Klocek Kamil | 3-1
 2026-02-15 | Klocek Kamil | Piotrowski Tadeusz | 3-2
 2026-10-10 | Piotrowski Tadeusz | Klocek Kamil | 3-2
 2026-10-11 | Piotrowski Tadeusz | Klocek Kamil | 3-0
+# pair | Klocek Kamil | Pisarczyk Tomasz | 2026-12-19T11:11Z
+2026-12-18 | Klocek Kamil | Pisarczyk Tomasz | 3-0
 # pair | Klocek Kamil | Poloszczanski Dawid | 2026-10-30T09:57Z
 2026-04-17 | Klocek Kamil | Poloszczanski Dawid | 3-1
 2026-04-17 | Klocek Kamil | Poloszczanski Dawid | 3-2
@@ -48539,6 +48746,8 @@
 2026-08-13 | Warpas Blazej | Klocek Kamil | 3-1
 2026-10-21 | Klocek Kamil | Warpas Blazej | 3-1
 2026-10-22 | Warpas Blazej | Klocek Kamil | 3-1
+# pair | Klocek Kamil | Wasilewski Damian | 2026-12-19T11:11Z
+2026-12-18 | Wasilewski Damian | Klocek Kamil | 3-0
 # pair | Klocek Kamil | Wisniewski Bartlomiej | 2026-11-04T03:15Z
 2026-02-14 | Wisniewski Bartlomiej | Klocek Kamil | 3-1
 2026-02-23 | Wisniewski Bartlomiej | Klocek Kamil | 3-2
@@ -50431,6 +50640,27 @@
 2026-09-29 | Kolek Maciej | Wloczko Krzysztof | 3-1
 2026-10-16 | Wloczko Krzysztof | Kolek Maciej | 3-0
 2026-10-20 | Kolek Maciej | Wloczko Krzysztof | 3-1
+# pair | Kolek Maciej | Wos Alan | 2026-12-19T11:11Z
+2026-02-14 | Wos Alan | Kolek Maciej | 3-0
+2026-02-21 | Kolek Maciej | Wos Alan | 3-0
+2026-04-11 | Wos Alan | Kolek Maciej | 3-0
+2026-05-10 | Kolek Maciej | Wos Alan | 3-1
+2026-05-23 | Wos Alan | Kolek Maciej | 3-1
+2026-05-24 | Wos Alan | Kolek Maciej | 3-1
+2026-06-13 | Kolek Maciej | Wos Alan | 3-1
+2026-06-27 | Wos Alan | Kolek Maciej | 3-2
+2026-07-04 | Wos Alan | Kolek Maciej | 3-1
+2026-07-10 | Kolek Maciej | Wos Alan | 3-1
+2026-07-25 | Wos Alan | Kolek Maciej | 3-1
+2026-07-25 | Wos Alan | Kolek Maciej | 3-2
+2026-07-26 | Wos Alan | Kolek Maciej | 3-1
+2026-08-30 | Kolek Maciej | Wos Alan | 3-1
+2026-09-20 | Kolek Maciej | Wos Alan | 3-0
+2026-09-26 | Kolek Maciej | Wos Alan | 3-2
+2026-12-06 | Kolek Maciej | Wos Alan | 3-1
+2026-12-13 | Kolek Maciej | Wos Alan | 3-0
+2026-12-18 | Wos Alan | Kolek Maciej | 3-1
+2026-12-19 | Kolek Maciej | Wos Alan | 3-1
 # pair | Kolek Maciej | Woskowicz Mateusz | 2026-10-18T05:37Z
 2026-09-18 | Kolek Maciej | Woskowicz Mateusz | 3-0
 2026-10-17 | Kolek Maciej | Woskowicz Mateusz | 3-2
@@ -50940,6 +51170,81 @@
 2026-08-03 | Kolodziej Krystian | Pietraszko Lukasz | 3-1
 2026-08-05 | Kolodziej Krystian | Pietraszko Lukasz | 3-0
 2026-10-25 | Kolodziej Krystian | Pietraszko Lukasz | 3-1
+# pair | Kolodziej Krystian | Poliniewicz Grzegorz | 2026-12-19T11:11Z
+2023-07-03 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2023-07-03 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2023-07-04 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-07-15 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-07-23 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-07-24 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-07-27 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2023-07-31 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-07-31 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-08-03 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-08-04 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-08-07 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-08-08 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-08-09 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-08-28 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-08-29 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-08-30 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2023-08-31 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-04 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-06 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2023-09-07 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-07 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-09-08 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-09-10 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2023-09-12 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-16 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-19 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-23 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-26 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-09-27 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-10-04 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2023-10-08 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2023-11-12 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2023-12-20 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2024-11-02 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2024-11-15 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2025-02-23 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-03-14 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-03-14 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2025-04-02 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-04-02 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2025-04-02 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-0
+2025-04-03 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2025-04-09 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2025-04-09 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-0
+2025-04-09 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2025-04-11 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-04-13 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-1
+2025-04-23 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-04-23 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2025-05-25 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-07-14 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2025-07-14 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2025-07-17 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-07-17 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2025-07-17 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2025-09-07 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-09-07 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2025-10-19 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2025-10-19 | Poliniewicz Grzegorz | Kolodziej Krystian | 3-2
+2025-11-16 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-04-29 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-07-21 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2026-07-31 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-08-12 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2026-08-14 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2026-09-30 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2026-12-02 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2026-12-09 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-12-12 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-12-12 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-1
+2026-12-13 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-2
+2026-12-17 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
+2026-12-18 | Kolodziej Krystian | Poliniewicz Grzegorz | 3-0
 # pair | Kolodziej Krystian | Rutkowski Mateusz | 2026-10-09T20:29Z
 2023-01-01 | Kolodziej Krystian | Rutkowski Mateusz | 3-0
 2023-01-01 | Kolodziej Krystian | Rutkowski Mateusz | 3-1
@@ -52819,6 +53124,10 @@
 2026-09-28 | Petas Kacper | Kosowski Jakub | 3-1
 2026-10-26 | Kosowski Jakub | Petas Kacper | 3-1
 2026-10-26 | Kosowski Jakub | Petas Kacper | 3-2
+# pair | Kosowski Jakub | Poliniewicz Grzegorz | 2026-12-19T11:11Z
+2026-07-20 | Poliniewicz Grzegorz | Kosowski Jakub | 3-1
+2026-09-07 | Kosowski Jakub | Poliniewicz Grzegorz | 3-0
+2026-12-18 | Kosowski Jakub | Poliniewicz Grzegorz | 3-1
 # pair | Kosowski Jakub | Sklensky Miroslav | 2026-11-02T20:19Z
 2023-06-23 | Kosowski Jakub | Sklensky Miroslav | 3-1
 2023-06-23 | Kosowski Jakub | Sklensky Miroslav | 3-2
@@ -52863,6 +53172,9 @@
 2026-09-28 | Spanik Tibor | Kosowski Jakub | 3-1
 2026-10-26 | Kosowski Jakub | Spanik Tibor | 3-2
 2026-10-26 | Spanik Tibor | Kosowski Jakub | 3-1
+# pair | Kosowski Jakub | Staszczyk Konrad | 2026-12-19T11:11Z
+2023-12-29 | Kosowski Jakub | Staszczyk Konrad | 3-0
+2026-12-18 | Staszczyk Konrad | Kosowski Jakub | 3-1
 # pair | Kosowski Jakub | Wiecek Adrian | 2026-11-02T09:59Z
 2022-11-07 | Kosowski Jakub | Wiecek Adrian | 3-2
 2022-12-12 | Kosowski Jakub | Wiecek Adrian | 3-1
@@ -53228,6 +53540,107 @@
 2026-10-26 | Kosowski Jakub | Wloczko Krzysztof | 3-2
 2026-10-27 | Kosowski Jakub | Wloczko Krzysztof | 3-1
 2026-10-27 | Kosowski Jakub | Wloczko Krzysztof | 3-2
+# pair | Kosowski Jakub | Zandecki Jan | 2026-12-19T11:11Z
+2024-01-09 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-01-29 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-01-29 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-01-30 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-01-30 | Zandecki Jan | Kosowski Jakub | 3-0
+2024-02-06 | Zandecki Jan | Kosowski Jakub | 3-0
+2024-02-06 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-02-07 | Zandecki Jan | Kosowski Jakub | 3-0
+2024-02-07 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-02-24 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-02-24 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-02-25 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-02-25 | Zandecki Jan | Kosowski Jakub | 3-0
+2024-03-27 | Zandecki Jan | Kosowski Jakub | 3-1
+2024-04-14 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-04-14 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-05-22 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-05-22 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-05-23 | Zandecki Jan | Kosowski Jakub | 3-1
+2024-05-23 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-06-02 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-06-02 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-07-12 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-08-22 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-08-22 | Zandecki Jan | Kosowski Jakub | 3-0
+2024-09-17 | Zandecki Jan | Kosowski Jakub | 3-1
+2024-09-17 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-10-07 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-10-07 | Zandecki Jan | Kosowski Jakub | 3-1
+2024-10-09 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-10-09 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-11-07 | Zandecki Jan | Kosowski Jakub | 3-2
+2024-11-13 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-11-13 | Zandecki Jan | Kosowski Jakub | 3-1
+2024-11-25 | Kosowski Jakub | Zandecki Jan | 3-1
+2024-12-03 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-12-27 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-12-27 | Kosowski Jakub | Zandecki Jan | 3-2
+2024-12-28 | Kosowski Jakub | Zandecki Jan | 3-0
+2024-12-28 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-01-03 | Zandecki Jan | Kosowski Jakub | 3-0
+2025-01-03 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-01-27 | Zandecki Jan | Kosowski Jakub | 3-0
+2025-01-27 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-02-03 | Kosowski Jakub | Zandecki Jan | 3-1
+2025-02-04 | Kosowski Jakub | Zandecki Jan | 3-0
+2025-02-04 | Zandecki Jan | Kosowski Jakub | 3-1
+2025-05-29 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-05-29 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-05-30 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-05-30 | Zandecki Jan | Kosowski Jakub | 3-1
+2025-06-12 | Kosowski Jakub | Zandecki Jan | 3-1
+2025-06-12 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-06-13 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-06-13 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-07-28 | Kosowski Jakub | Zandecki Jan | 3-0
+2025-07-28 | Kosowski Jakub | Zandecki Jan | 3-1
+2025-10-01 | Zandecki Jan | Kosowski Jakub | 3-2
+2025-11-03 | Kosowski Jakub | Zandecki Jan | 3-1
+2025-11-03 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-12-08 | Kosowski Jakub | Zandecki Jan | 3-1
+2025-12-08 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-12-23 | Zandecki Jan | Kosowski Jakub | 3-1
+2025-12-23 | Zandecki Jan | Kosowski Jakub | 3-1
+2025-12-24 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-12-29 | Kosowski Jakub | Zandecki Jan | 3-2
+2025-12-29 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-03-10 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-03-10 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-04-16 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-04-16 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-05-11 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-05-11 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-07-13 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-07-13 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-07-14 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-07-14 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-08-05 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-08-05 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-08-06 | Kosowski Jakub | Zandecki Jan | 3-1
+2026-08-06 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-08-15 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-08-24 | Kosowski Jakub | Zandecki Jan | 3-1
+2026-08-24 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-08-25 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-08-25 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-09-17 | Kosowski Jakub | Zandecki Jan | 3-1
+2026-09-17 | Kosowski Jakub | Zandecki Jan | 3-1
+2026-09-18 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-09-18 | Zandecki Jan | Kosowski Jakub | 3-2
+2026-09-23 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-09-23 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-09-29 | Kosowski Jakub | Zandecki Jan | 3-0
+2026-09-29 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-11-11 | Kosowski Jakub | Zandecki Jan | 3-0
+2026-11-11 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-12-18 | Kosowski Jakub | Zandecki Jan | 3-2
+2026-12-18 | Zandecki Jan | Kosowski Jakub | 3-0
+2026-12-19 | Zandecki Jan | Kosowski Jakub | 3-1
+2026-12-19 | Zandecki Jan | Kosowski Jakub | 3-1
 # pair | Kostal Daniel | Kuzmicz Jakub | 2026-10-14T05:19Z
 2026-09-26 | Kostal Daniel | Kuzmicz Jakub | 3-0
 2026-09-26 | Kuzmicz Jakub | Kostal Daniel | 3-2
@@ -58563,6 +58976,42 @@
 2026-10-13 | Marud Grzegorz | Kurek Pawel | 3-1
 2026-10-27 | Kurek Pawel | Marud Grzegorz | 3-0
 2026-10-28 | Marud Grzegorz | Kurek Pawel | 3-2
+# pair | Kurek Pawel | Nowak Jakub | 2026-12-19T11:11Z
+2025-11-08 | Nowak Jakub | Kurek Pawel | 3-2
+2026-03-21 | Kurek Pawel | Nowak Jakub | 3-1
+2026-04-12 | Kurek Pawel | Nowak Jakub | 3-2
+2026-04-12 | Nowak Jakub | Kurek Pawel | 3-0
+2026-04-22 | Kurek Pawel | Nowak Jakub | 3-1
+2026-04-23 | Kurek Pawel | Nowak Jakub | 3-0
+2026-05-03 | Nowak Jakub | Kurek Pawel | 3-1
+2026-05-26 | Kurek Pawel | Nowak Jakub | 3-2
+2026-06-03 | Kurek Pawel | Nowak Jakub | 3-1
+2026-06-07 | Kurek Pawel | Nowak Jakub | 3-1
+2026-06-10 | Kurek Pawel | Nowak Jakub | 3-1
+2026-06-17 | Nowak Jakub | Kurek Pawel | 3-1
+2026-06-30 | Kurek Pawel | Nowak Jakub | 3-1
+2026-07-16 | Kurek Pawel | Nowak Jakub | 3-1
+2026-07-21 | Kurek Pawel | Nowak Jakub | 3-0
+2026-07-21 | Nowak Jakub | Kurek Pawel | 3-2
+2026-07-25 | Kurek Pawel | Nowak Jakub | 3-1
+2026-07-25 | Nowak Jakub | Kurek Pawel | 3-1
+2026-07-30 | Kurek Pawel | Nowak Jakub | 3-0
+2026-07-30 | Kurek Pawel | Nowak Jakub | 3-2
+2026-07-31 | Kurek Pawel | Nowak Jakub | 3-0
+2026-07-31 | Nowak Jakub | Kurek Pawel | 3-1
+2026-09-07 | Kurek Pawel | Nowak Jakub | 3-0
+2026-09-08 | Kurek Pawel | Nowak Jakub | 3-0
+2026-10-04 | Kurek Pawel | Nowak Jakub | 3-1
+2026-10-05 | Kurek Pawel | Nowak Jakub | 3-0
+2026-11-24 | Nowak Jakub | Kurek Pawel | 3-1
+2026-11-25 | Kurek Pawel | Nowak Jakub | 3-0
+2026-12-02 | Kurek Pawel | Nowak Jakub | 3-0
+2026-12-06 | Kurek Pawel | Nowak Jakub | 3-0
+2026-12-07 | Nowak Jakub | Kurek Pawel | 3-1
+2026-12-15 | Nowak Jakub | Kurek Pawel | 3-1
+2026-12-16 | Kurek Pawel | Nowak Jakub | 3-0
+2026-12-18 | Kurek Pawel | Nowak Jakub | 3-0
+2026-12-18 | Nowak Jakub | Kurek Pawel | 3-1
 # pair | Kurek Pawel | Oracz Lukasz | 2026-11-02T09:59Z
 2026-05-03 | Kurek Pawel | Oracz Lukasz | 3-1
 2026-05-12 | Oracz Lukasz | Kurek Pawel | 3-0
@@ -58931,6 +59380,9 @@
 2026-09-29 | Tkocz Marek | Kurek Pawel | 3-1
 2026-10-08 | Tkocz Marek | Kurek Pawel | 3-1
 2026-10-16 | Kurek Pawel | Tkocz Marek | 3-1
+# pair | Kurek Pawel | Tobiasz Wojciech | 2026-12-19T11:11Z
+2026-12-18 | Kurek Pawel | Tobiasz Wojciech | 3-0
+2026-12-18 | Tobiasz Wojciech | Kurek Pawel | 3-0
 # pair | Kurek Pawel | Urban Wojciech | 2026-10-27T14:27Z
 2025-11-28 | Kurek Pawel | Urban Wojciech | 3-0
 2025-12-26 | Kurek Pawel | Urban Wojciech | 3-0
@@ -58990,6 +59442,9 @@
 2026-10-09 | Vincenec Oliver | Kurek Pawel | 3-0
 2026-10-12 | Vincenec Oliver | Kurek Pawel | 3-1
 2026-10-13 | Kurek Pawel | Vincenec Oliver | 3-2
+# pair | Kurek Pawel | Wiciok Piotr | 2026-12-19T11:11Z
+2026-12-18 | Kurek Pawel | Wiciok Piotr | 3-2
+2026-12-18 | Wiciok Piotr | Kurek Pawel | 3-1
 # pair | Kurek Pawel | Wrzalik Tomasz | 2026-10-08T04:39Z
 2025-11-04 | Wrzalik Tomasz | Kurek Pawel | 3-2
 2026-04-28 | Kurek Pawel | Wrzalik Tomasz | 3-0
@@ -59626,6 +60081,8 @@
 2023-12-23 | Kwapis Jakub | Staszczyk Konrad | 3-0
 2026-11-03 | Kwapis Jakub | Staszczyk Konrad | 3-1
 2026-11-03 | Staszczyk Konrad | Kwapis Jakub | 3-2
+# pair | Kwapis Jakub | Sulkowski Bartek | 2026-12-19T11:11Z
+2026-12-18 | Kwapis Jakub | Sulkowski Bartek | 3-2
 # pair | Kwapis Jakub | Wisniewski Karol | 2026-11-01T06:49Z
 2022-11-30 | Kwapis Jakub | Wisniewski Karol | 3-0
 2022-12-01 | Wisniewski Karol | Kwapis Jakub | 3-2
@@ -59736,6 +60193,13 @@
 2026-10-02 | Kwapis Jakub | Wloczko Krzysztof | 3-2
 2026-10-14 | Wloczko Krzysztof | Kwapis Jakub | 3-1
 2026-10-15 | Wloczko Krzysztof | Kwapis Jakub | 3-1
+# pair | Kwapis Jakub | Wos Alan | 2026-12-19T11:11Z
+2026-12-18 | Kwapis Jakub | Wos Alan | 3-1
+2026-12-18 | Kwapis Jakub | Wos Alan | 3-2
+# pair | Kwapis Jakub | Zochniak Jakub | 2026-12-19T11:11Z
+2026-09-24 | Kwapis Jakub | Zochniak Jakub | 3-0
+2026-12-18 | Zochniak Jakub | Kwapis Jakub | 3-2
+2026-12-18 | Zochniak Jakub | Kwapis Jakub | 3-2
 # pair | Kwiatkowski Kacper | Mucha Grzegorz | 2026-10-26T06:13Z
 2026-07-04 | Kwiatkowski Kacper | Mucha Grzegorz | 3-2
 2026-07-05 | Kwiatkowski Kacper | Mucha Grzegorz | 3-1
@@ -74004,6 +74468,8 @@
 # pair | Mrugala Bartlomiej | Nosiadek Jakub | 2026-10-30T21:31Z
 2026-09-07 | Mrugala Bartlomiej | Nosiadek Jakub | 3-2
 2026-10-30 | Nosiadek Jakub | Mrugala Bartlomiej | 3-2
+# pair | Mrugala Bartlomiej | Pisarczyk Tomasz | 2026-12-19T11:11Z
+2026-12-18 | Pisarczyk Tomasz | Mrugala Bartlomiej | 3-1
 # pair | Mrugala Bartlomiej | Poloszczanski Dawid | 2026-10-31T17:59Z
 2026-03-22 | Mrugala Bartlomiej | Poloszczanski Dawid | 3-1
 2026-10-24 | Mrugala Bartlomiej | Poloszczanski Dawid | 3-2
@@ -74213,6 +74679,8 @@
 2026-10-13 | Trela Mateusz | Mrugala Bartlomiej | 3-1
 2026-10-22 | Mrugala Bartlomiej | Trela Mateusz | 3-1
 2026-10-22 | Mrugala Bartlomiej | Trela Mateusz | 3-2
+# pair | Mrugala Bartlomiej | Wasilewski Damian | 2026-12-19T11:11Z
+2026-12-18 | Wasilewski Damian | Mrugala Bartlomiej | 3-2
 # pair | Mrugala Bartlomiej | Wisniewski Bartlomiej | 2026-10-21T23:06Z
 2026-01-15 | Mrugala Bartlomiej | Wisniewski Bartlomiej | 3-2
 2026-01-16 | Wisniewski Bartlomiej | Mrugala Bartlomiej | 3-2
@@ -78186,6 +78654,39 @@
 2026-09-25 | Nowak Jakub | Tkocz Marek | 3-0
 2026-10-06 | Tkocz Marek | Nowak Jakub | 3-0
 2026-10-06 | Tkocz Marek | Nowak Jakub | 3-0
+# pair | Nowak Jakub | Tobiasz Wojciech | 2026-12-19T11:11Z
+2023-10-24 | Nowak Jakub | Tobiasz Wojciech | 3-1
+2023-10-24 | Tobiasz Wojciech | Nowak Jakub | 3-0
+2023-11-28 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2024-11-17 | Nowak Jakub | Tobiasz Wojciech | 3-2
+2024-11-17 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2024-11-22 | Nowak Jakub | Tobiasz Wojciech | 3-1
+2024-11-22 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2024-12-23 | Nowak Jakub | Tobiasz Wojciech | 3-0
+2024-12-23 | Tobiasz Wojciech | Nowak Jakub | 3-0
+2025-01-05 | Tobiasz Wojciech | Nowak Jakub | 3-2
+2025-01-05 | Tobiasz Wojciech | Nowak Jakub | 3-2
+2025-03-18 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2025-03-18 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2025-05-04 | Nowak Jakub | Tobiasz Wojciech | 3-0
+2025-05-04 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2025-07-31 | Nowak Jakub | Tobiasz Wojciech | 3-2
+2025-08-14 | Nowak Jakub | Tobiasz Wojciech | 3-0
+2025-08-14 | Tobiasz Wojciech | Nowak Jakub | 3-2
+2025-09-05 | Nowak Jakub | Tobiasz Wojciech | 3-2
+2025-09-05 | Tobiasz Wojciech | Nowak Jakub | 3-2
+2025-09-15 | Nowak Jakub | Tobiasz Wojciech | 3-2
+2025-10-04 | Nowak Jakub | Tobiasz Wojciech | 3-1
+2025-10-04 | Nowak Jakub | Tobiasz Wojciech | 3-2
+2025-10-17 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2025-10-17 | Tobiasz Wojciech | Nowak Jakub | 3-2
+2026-01-05 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2026-01-05 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2026-03-16 | Nowak Jakub | Tobiasz Wojciech | 3-1
+2026-08-10 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2026-08-10 | Tobiasz Wojciech | Nowak Jakub | 3-1
+2026-12-18 | Nowak Jakub | Tobiasz Wojciech | 3-0
+2026-12-18 | Tobiasz Wojciech | Nowak Jakub | 3-2
 # pair | Nowak Jakub | Urban Wojciech | 2026-10-31T07:00Z
 2025-09-18 | Urban Wojciech | Nowak Jakub | 3-0
 2025-09-18 | Urban Wojciech | Nowak Jakub | 3-2
@@ -80626,6 +81127,9 @@
 2026-05-26 | Vincenec Oliver | Orszulik Jan | 3-2
 2026-10-16 | Vincenec Oliver | Orszulik Jan | 3-0
 2026-10-17 | Vincenec Oliver | Orszulik Jan | 3-2
+# pair | Paszkiewicz Michal | Piechnik Roman | 2026-12-19T11:11Z
+2026-12-18 | Paszkiewicz Michal | Piechnik Roman | 3-2
+2026-12-18 | Piechnik Roman | Paszkiewicz Michal | 3-0
 # pair | Paszkiewicz Michal | Polok Pawel | 2026-10-28T11:45Z
 2026-08-07 | Polok Pawel | Paszkiewicz Michal | 3-1
 2026-08-15 | Paszkiewicz Michal | Polok Pawel | 3-1
@@ -80649,6 +81153,12 @@
 2026-07-31 | Paszkiewicz Michal | Pruszkowski Jakub | 3-0
 2026-11-03 | Paszkiewicz Michal | Pruszkowski Jakub | 3-1
 2026-11-04 | Paszkiewicz Michal | Pruszkowski Jakub | 3-0
+# pair | Paszkiewicz Michal | Ptak Wiktor | 2026-12-19T11:11Z
+2026-06-17 | Ptak Wiktor | Paszkiewicz Michal | 3-2
+2026-11-17 | Paszkiewicz Michal | Ptak Wiktor | 3-1
+2026-11-17 | Ptak Wiktor | Paszkiewicz Michal | 3-2
+2026-12-18 | Ptak Wiktor | Paszkiewicz Michal | 3-0
+2026-12-18 | Ptak Wiktor | Paszkiewicz Michal | 3-2
 # pair | Paszkiewicz Michal | Ruszkiewicz Adam | 2026-10-14T00:05Z
 2025-08-06 | Ruszkiewicz Adam | Paszkiewicz Michal | 3-2
 2025-08-08 | Paszkiewicz Michal | Ruszkiewicz Adam | 3-1
@@ -82032,6 +82542,11 @@
 2026-10-14 | Petas Kacper | Zandecki Jan | 3-1
 2026-10-31 | Petas Kacper | Zandecki Jan | 3-2
 2026-10-31 | Zandecki Jan | Petas Kacper | 3-0
+# pair | Piechnik Roman | Pruszkowski Jakub | 2026-12-19T11:11Z
+2026-09-04 | Piechnik Roman | Pruszkowski Jakub | 3-0
+2026-09-04 | Pruszkowski Jakub | Piechnik Roman | 3-1
+2026-12-18 | Piechnik Roman | Pruszkowski Jakub | 3-0
+2026-12-18 | Piechnik Roman | Pruszkowski Jakub | 3-1
 # pair | Piechnik Roman | Przewlocki Piotr | 2026-10-20T04:40Z
 2026-10-19 | Piechnik Roman | Przewlocki Piotr | 3-1
 2026-10-19 | Przewlocki Piotr | Piechnik Roman | 3-1
@@ -82040,6 +82555,9 @@
 2026-10-17 | Piechnik Roman | Ptak Wiktor | 3-2
 2026-10-18 | Piechnik Roman | Ptak Wiktor | 3-1
 2026-10-18 | Ptak Wiktor | Piechnik Roman | 3-0
+# pair | Piechnik Roman | Ruszkiewicz Adam | 2026-12-19T11:11Z
+2026-12-18 | Ruszkiewicz Adam | Piechnik Roman | 3-0
+2026-12-18 | Ruszkiewicz Adam | Piechnik Roman | 3-1
 # pair | Piechnik Roman | Sawicki Grzegorz | 2026-10-18T04:40Z
 2026-08-08 | Piechnik Roman | Sawicki Grzegorz | 3-1
 2026-08-08 | Piechnik Roman | Sawicki Grzegorz | 3-2
@@ -82314,6 +82832,10 @@
 2025-07-13 | Piotrowski Tadeusz | Piecowski Miroslaw | 3-1
 2026-10-31 | Piotrowski Tadeusz | Piecowski Miroslaw | 3-1
 2026-10-31 | Piotrowski Tadeusz | Piecowski Miroslaw | 3-2
+# pair | Piecowski Miroslaw | Pisarczyk Tomasz | 2026-12-19T11:11Z
+2025-06-15 | Pisarczyk Tomasz | Piecowski Miroslaw | 3-0
+2026-12-18 | Piecowski Miroslaw | Pisarczyk Tomasz | 3-1
+2026-12-18 | Pisarczyk Tomasz | Piecowski Miroslaw | 3-0
 # pair | Piecowski Miroslaw | Poloszczanski Dawid | 2026-10-31T17:59Z
 2022-11-19 | Poloszczanski Dawid | Piecowski Miroslaw | 3-0
 2022-11-19 | Poloszczanski Dawid | Piecowski Miroslaw | 3-2
@@ -82745,6 +83267,9 @@
 2026-04-23 | Piecowski Miroslaw | Warpas Blazej | 3-0
 2026-05-15 | Piecowski Miroslaw | Warpas Blazej | 3-1
 2026-10-13 | Warpas Blazej | Piecowski Miroslaw | 3-0
+# pair | Piecowski Miroslaw | Wasilewski Damian | 2026-12-19T11:11Z
+2026-12-18 | Wasilewski Damian | Piecowski Miroslaw | 3-0
+2026-12-18 | Wasilewski Damian | Piecowski Miroslaw | 3-2
 # pair | Piecowski Miroslaw | Wisniewski Bartlomiej | 2026-11-01T19:12Z
 2023-01-29 | Piecowski Miroslaw | Wisniewski Bartlomiej | 3-1
 2025-02-25 | Wisniewski Bartlomiej | Piecowski Miroslaw | 3-0
@@ -82813,6 +83338,27 @@
 2026-09-13 | Piecowski Miroslaw | Wisniewski Bartlomiej | 3-1
 2026-09-13 | Wisniewski Bartlomiej | Piecowski Miroslaw | 3-1
 2026-10-31 | Piecowski Miroslaw | Wisniewski Bartlomiej | 3-1
+# pair | Piecowski Miroslaw | Wrobel Dariusz | 2026-12-19T11:11Z
+2025-02-26 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2025-06-14 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2025-07-22 | Wrobel Dariusz | Piecowski Miroslaw | 3-0
+2025-07-22 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2025-08-11 | Piecowski Miroslaw | Wrobel Dariusz | 3-1
+2025-08-11 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2025-09-19 | Piecowski Miroslaw | Wrobel Dariusz | 3-1
+2025-09-19 | Wrobel Dariusz | Piecowski Miroslaw | 3-0
+2025-09-19 | Wrobel Dariusz | Piecowski Miroslaw | 3-0
+2025-12-16 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2025-12-16 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2026-01-02 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2026-01-02 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2026-01-28 | Piecowski Miroslaw | Wrobel Dariusz | 3-0
+2026-01-28 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2026-02-06 | Wrobel Dariusz | Piecowski Miroslaw | 3-1
+2026-07-17 | Wrobel Dariusz | Piecowski Miroslaw | 3-2
+2026-07-18 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2026-08-03 | Piecowski Miroslaw | Wrobel Dariusz | 3-2
+2026-12-18 | Wrobel Dariusz | Piecowski Miroslaw | 3-0
 # pair | Piecowski Miroslaw | Zochniak Jakub | 2026-10-13T21:39Z
 2022-10-11 | Zochniak Jakub | Piecowski Miroslaw | 3-0
 2022-12-11 | Zochniak Jakub | Piecowski Miroslaw | 3-1
@@ -84079,6 +84625,10 @@
 2026-08-22 | Zochniak Jakub | Piotrowski Tadeusz | 3-1
 2026-09-26 | Zochniak Jakub | Piotrowski Tadeusz | 3-0
 2026-10-10 | Piotrowski Tadeusz | Zochniak Jakub | 3-1
+# pair | Pisarczyk Tomasz | Skorski Michal | 2026-12-19T11:11Z
+2026-09-27 | Pisarczyk Tomasz | Skorski Michal | 3-2
+2026-12-18 | Pisarczyk Tomasz | Skorski Michal | 3-0
+2026-12-18 | Pisarczyk Tomasz | Skorski Michal | 3-2
 # pair | Pisarczyk Tomasz | Szurlej Kacper | 2026-10-24T19:08Z
 2026-10-24 | Szurlej Kacper | Pisarczyk Tomasz | 3-0
 2026-10-24 | Szurlej Kacper | Pisarczyk Tomasz | 3-0
@@ -84155,6 +84705,29 @@
 2026-09-27 | Wasilewski Damian | Pisarczyk Tomasz | 3-2
 2026-10-24 | Wasilewski Damian | Pisarczyk Tomasz | 3-0
 2026-10-24 | Wasilewski Damian | Pisarczyk Tomasz | 3-0
+# pair | Pisarczyk Tomasz | Wisniewski Bartlomiej | 2026-12-19T11:11Z
+2025-08-23 | Wisniewski Bartlomiej | Pisarczyk Tomasz | 3-0
+2026-02-21 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 3-2
+2026-03-29 | Wisniewski Bartlomiej | Pisarczyk Tomasz | 3-1
+2026-05-02 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 3-2
+2026-06-04 | Wisniewski Bartlomiej | Pisarczyk Tomasz | 3-1
+2026-08-15 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 3-0
+2026-08-15 | Wisniewski Bartlomiej | Pisarczyk Tomasz | 3-2
+2026-12-18 | Pisarczyk Tomasz | Wisniewski Bartlomiej | 3-2
+# pair | Pisarczyk Tomasz | Wrobel Dariusz | 2026-12-19T11:11Z
+2025-07-05 | Pisarczyk Tomasz | Wrobel Dariusz | 3-2
+2025-07-12 | Pisarczyk Tomasz | Wrobel Dariusz | 3-0
+2025-08-02 | Wrobel Dariusz | Pisarczyk Tomasz | 3-2
+2025-08-30 | Pisarczyk Tomasz | Wrobel Dariusz | 3-1
+2025-10-25 | Wrobel Dariusz | Pisarczyk Tomasz | 3-0
+2025-10-29 | Pisarczyk Tomasz | Wrobel Dariusz | 3-1
+2025-10-29 | Wrobel Dariusz | Pisarczyk Tomasz | 3-1
+2026-02-21 | Wrobel Dariusz | Pisarczyk Tomasz | 3-1
+2026-05-02 | Pisarczyk Tomasz | Wrobel Dariusz | 3-1
+2026-06-04 | Pisarczyk Tomasz | Wrobel Dariusz | 3-2
+2026-06-04 | Wrobel Dariusz | Pisarczyk Tomasz | 3-1
+2026-08-15 | Wrobel Dariusz | Pisarczyk Tomasz | 3-2
+2026-12-18 | Wrobel Dariusz | Pisarczyk Tomasz | 3-0
 # pair | Poliniewicz Grzegorz | Rutkowski Mateusz | 2026-11-02T20:19Z
 2023-02-12 | Rutkowski Mateusz | Poliniewicz Grzegorz | 3-0
 2023-02-15 | Rutkowski Mateusz | Poliniewicz Grzegorz | 3-2
@@ -84736,6 +85309,18 @@
 2026-10-12 | Poliniewicz Grzegorz | Wloczko Krzysztof | 3-0
 2026-10-16 | Poliniewicz Grzegorz | Wloczko Krzysztof | 3-1
 2026-11-02 | Wloczko Krzysztof | Poliniewicz Grzegorz | 3-1
+# pair | Poliniewicz Grzegorz | Wos Alan | 2026-12-19T11:11Z
+2026-01-04 | Wos Alan | Poliniewicz Grzegorz | 3-1
+2026-02-22 | Poliniewicz Grzegorz | Wos Alan | 3-2
+2026-03-29 | Poliniewicz Grzegorz | Wos Alan | 3-0
+2026-03-29 | Poliniewicz Grzegorz | Wos Alan | 3-1
+2026-04-05 | Poliniewicz Grzegorz | Wos Alan | 3-1
+2026-04-05 | Wos Alan | Poliniewicz Grzegorz | 3-2
+2026-04-12 | Poliniewicz Grzegorz | Wos Alan | 3-1
+2026-04-12 | Poliniewicz Grzegorz | Wos Alan | 3-1
+2026-05-24 | Poliniewicz Grzegorz | Wos Alan | 3-2
+2026-08-21 | Wos Alan | Poliniewicz Grzegorz | 3-2
+2026-12-18 | Wos Alan | Poliniewicz Grzegorz | 3-0
 # pair | Poliniewicz Grzegorz | Zandecki Jan | 2026-10-30T16:45Z
 2026-06-25 | Zandecki Jan | Poliniewicz Grzegorz | 3-1
 2026-06-29 | Zandecki Jan | Poliniewicz Grzegorz | 3-1
@@ -86168,6 +86753,11 @@
 2026-10-12 | Pruszkowski Jakub | Przewlocki Piotr | 3-2
 2026-10-13 | Pruszkowski Jakub | Przewlocki Piotr | 3-2
 2026-10-13 | Przewlocki Piotr | Pruszkowski Jakub | 3-0
+# pair | Pruszkowski Jakub | Ptak Wiktor | 2026-12-19T11:11Z
+2026-06-26 | Pruszkowski Jakub | Ptak Wiktor | 3-0
+2026-06-26 | Pruszkowski Jakub | Ptak Wiktor | 3-0
+2026-12-18 | Ptak Wiktor | Pruszkowski Jakub | 3-1
+2026-12-18 | Ptak Wiktor | Pruszkowski Jakub | 3-2
 # pair | Pruszkowski Jakub | Rus Maksymilian | 2026-10-28T14:02Z
 2026-01-20 | Pruszkowski Jakub | Rus Maksymilian | 3-0
 2026-01-20 | Pruszkowski Jakub | Rus Maksymilian | 3-1
@@ -86176,6 +86766,16 @@
 2026-10-21 | Pruszkowski Jakub | Rus Maksymilian | 3-0
 2026-10-21 | Pruszkowski Jakub | Rus Maksymilian | 3-2
 2026-10-28 | Rus Maksymilian | Pruszkowski Jakub | 3-1
+# pair | Pruszkowski Jakub | Ruszkiewicz Adam | 2026-12-19T11:11Z
+2025-07-20 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-0
+2025-07-20 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-1
+2025-09-26 | Ruszkiewicz Adam | Pruszkowski Jakub | 3-0
+2026-02-27 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-0
+2026-03-30 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-0
+2026-03-30 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-2
+2026-05-28 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-2
+2026-12-18 | Pruszkowski Jakub | Ruszkiewicz Adam | 3-0
+2026-12-18 | Ruszkiewicz Adam | Pruszkowski Jakub | 3-2
 # pair | Pruszkowski Jakub | Schaniel Krzysztof | 2026-10-27T13:31Z
 2024-06-05 | Schaniel Krzysztof | Pruszkowski Jakub | 3-1
 2024-06-05 | Schaniel Krzysztof | Pruszkowski Jakub | 3-2
@@ -93132,6 +93732,9 @@
 2026-07-06 | Warpas Blazej | Skorski Michal | 3-1
 2026-07-08 | Skorski Michal | Warpas Blazej | 3-0
 2026-10-09 | Warpas Blazej | Skorski Michal | 3-1
+# pair | Skorski Michal | Wasilewski Damian | 2026-12-19T11:11Z
+2026-12-18 | Wasilewski Damian | Skorski Michal | 3-0
+2026-12-18 | Wasilewski Damian | Skorski Michal | 3-1
 # pair | Skorski Michal | Wisniewski Bartlomiej | 2026-11-02T20:19Z
 2023-01-26 | Skorski Michal | Wisniewski Bartlomiej | 3-0
 2023-10-05 | Skorski Michal | Wisniewski Bartlomiej | 3-1
@@ -93412,6 +94015,48 @@
 2026-07-24 | Wnek Stanislaw | Skorski Michal | 3-1
 2026-07-25 | Skorski Michal | Wnek Stanislaw | 3-0
 2026-07-25 | Wnek Stanislaw | Skorski Michal | 3-2
+# pair | Skorski Michal | Wrobel Dariusz | 2026-12-19T11:11Z
+2025-04-16 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-04-18 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-04-23 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-05-05 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-05-11 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-05-11 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-05-23 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-06-13 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-06-13 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-07-01 | Wrobel Dariusz | Skorski Michal | 3-0
+2025-07-01 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-07-04 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-07-04 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-07-29 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-07-29 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-08-06 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-08-06 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-08-19 | Skorski Michal | Wrobel Dariusz | 3-1
+2025-08-19 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-09-10 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-09-10 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-10-31 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-10-31 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-11-24 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-12-05 | Skorski Michal | Wrobel Dariusz | 3-0
+2025-12-05 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-12-08 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-12-18 | Wrobel Dariusz | Skorski Michal | 3-1
+2025-12-18 | Wrobel Dariusz | Skorski Michal | 3-2
+2025-12-31 | Wrobel Dariusz | Skorski Michal | 3-1
+2026-01-15 | Skorski Michal | Wrobel Dariusz | 3-1
+2026-01-15 | Wrobel Dariusz | Skorski Michal | 3-2
+2026-04-06 | Skorski Michal | Wrobel Dariusz | 3-0
+2026-04-06 | Skorski Michal | Wrobel Dariusz | 3-1
+2026-07-24 | Wrobel Dariusz | Skorski Michal | 3-2
+2026-07-25 | Wrobel Dariusz | Skorski Michal | 3-2
+2026-08-03 | Skorski Michal | Wrobel Dariusz | 3-1
+2026-11-30 | Wrobel Dariusz | Skorski Michal | 3-1
+2026-12-04 | Skorski Michal | Wrobel Dariusz | 3-0
+2026-12-07 | Skorski Michal | Wrobel Dariusz | 3-1
+2026-12-18 | Skorski Michal | Wrobel Dariusz | 3-0
 # pair | Skorupa Jakub | Skupinski Arkadiusz | 2026-10-28T17:49Z
 2025-12-23 | Skorupa Jakub | Skupinski Arkadiusz | 3-1
 2025-12-23 | Skupinski Arkadiusz | Skorupa Jakub | 3-2
@@ -93464,6 +94109,9 @@
 2026-09-07 | Skorupa Jakub | Zelezik Jacek | 3-1
 2026-09-07 | Zelezik Jacek | Skorupa Jakub | 3-1
 2026-09-07 | Zelezik Jacek | Skorupa Jakub | 3-2
+# pair | Skorupa Jakub | Zielinski Marcin | 2026-12-19T11:11Z
+2026-12-18 | Zielinski Marcin | Skorupa Jakub | 3-1
+2026-12-18 | Zielinski Marcin | Skorupa Jakub | 3-1
 # pair | Skorupa Jakub | Zmijewski Artur | 2026-11-03T23:18Z
 2026-08-05 | Skorupa Jakub | Zmijewski Artur | 3-2
 2026-08-06 | Zmijewski Artur | Skorupa Jakub | 3-2
@@ -94661,6 +95309,18 @@
 2026-07-26 | Sokolowski Oliwier | Szymanski Igor | 3-1
 2026-07-26 | Szymanski Igor | Sokolowski Oliwier | 3-1
 2026-10-27 | Szymanski Igor | Sokolowski Oliwier | 3-1
+# pair | Sokolowski Oliwier | Tkaczyk Henryk | 2026-12-19T11:11Z
+2026-12-04 | Sokolowski Oliwier | Tkaczyk Henryk | 3-1
+2026-12-08 | Sokolowski Oliwier | Tkaczyk Henryk | 3-1
+2026-12-08 | Tkaczyk Henryk | Sokolowski Oliwier | 3-1
+2026-12-10 | Sokolowski Oliwier | Tkaczyk Henryk | 3-0
+2026-12-10 | Tkaczyk Henryk | Sokolowski Oliwier | 3-1
+2026-12-13 | Tkaczyk Henryk | Sokolowski Oliwier | 3-1
+2026-12-14 | Sokolowski Oliwier | Tkaczyk Henryk | 3-2
+2026-12-14 | Tkaczyk Henryk | Sokolowski Oliwier | 3-1
+2026-12-15 | Sokolowski Oliwier | Tkaczyk Henryk | 3-1
+2026-12-17 | Tkaczyk Henryk | Sokolowski Oliwier | 3-1
+2026-12-18 | Sokolowski Oliwier | Tkaczyk Henryk | 3-1
 # pair | Sokolowski Oliwier | Tkocz Marek | 2026-11-02T09:59Z
 2026-06-09 | Tkocz Marek | Sokolowski Oliwier | 3-0
 2026-06-10 | Tkocz Marek | Sokolowski Oliwier | 3-0
@@ -95915,6 +96575,11 @@
 2026-10-09 | Staszczyk Konrad | Wozniak Jakub | 3-1
 2026-10-09 | Staszczyk Konrad | Wozniak Jakub | 3-1
 2026-10-13 | Staszczyk Konrad | Wozniak Jakub | 3-1
+# pair | Staszczyk Konrad | Zandecki Jan | 2026-12-19T11:11Z
+2023-08-29 | Zandecki Jan | Staszczyk Konrad | 3-1
+2023-12-20 | Zandecki Jan | Staszczyk Konrad | 3-2
+2023-12-21 | Zandecki Jan | Staszczyk Konrad | 3-2
+2026-12-18 | Zandecki Jan | Staszczyk Konrad | 3-1
 # pair | Staszczyk Konrad | Zochniak Jakub | 2026-10-31T07:00Z
 2023-06-08 | Staszczyk Konrad | Zochniak Jakub | 3-0
 2023-06-12 | Staszczyk Konrad | Zochniak Jakub | 3-2
@@ -97733,6 +98398,59 @@
 2026-10-23 | Wiciok Piotr | Tobiasz Wojciech | 3-1
 2026-10-30 | Tobiasz Wojciech | Wiciok Piotr | 3-1
 2026-10-30 | Tobiasz Wojciech | Wiciok Piotr | 3-2
+# pair | Tobiasz Wojciech | Wrzalik Tomasz | 2026-12-19T11:11Z
+2024-10-25 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2024-10-25 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2024-11-08 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2024-11-08 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2024-11-29 | Tobiasz Wojciech | Wrzalik Tomasz | 3-0
+2024-11-29 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2024-12-13 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2024-12-13 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2025-01-03 | Tobiasz Wojciech | Wrzalik Tomasz | 3-0
+2025-01-03 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-01-24 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2025-01-24 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2025-02-07 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-02-07 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2025-02-14 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-02-14 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2025-02-21 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-02-21 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2025-04-18 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-04-18 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2025-05-09 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2025-05-09 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2025-06-13 | Tobiasz Wojciech | Wrzalik Tomasz | 3-0
+2025-06-13 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2025-07-11 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2025-07-11 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2025-07-18 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-07-18 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2025-10-17 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-10-17 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2025-10-24 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-10-24 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2025-11-21 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-11-21 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2025-12-12 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2025-12-12 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2026-01-23 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2026-01-23 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
+2026-02-20 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2026-02-20 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2026-04-24 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2026-04-24 | Tobiasz Wojciech | Wrzalik Tomasz | 3-2
+2026-05-29 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2026-05-29 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2026-07-31 | Tobiasz Wojciech | Wrzalik Tomasz | 3-0
+2026-07-31 | Wrzalik Tomasz | Tobiasz Wojciech | 3-1
+2026-08-21 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2026-08-21 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2026-11-27 | Tobiasz Wojciech | Wrzalik Tomasz | 3-0
+2026-11-27 | Wrzalik Tomasz | Tobiasz Wojciech | 3-0
+2026-12-18 | Tobiasz Wojciech | Wrzalik Tomasz | 3-1
+2026-12-18 | Wrzalik Tomasz | Tobiasz Wojciech | 3-2
 # pair | Trela Mateusz | Wisniewski Bartlomiej | 2026-11-02T20:19Z
 2024-05-06 | Wisniewski Bartlomiej | Trela Mateusz | 3-1
 2024-05-08 | Trela Mateusz | Wisniewski Bartlomiej | 3-1
@@ -98189,6 +98907,17 @@
 2026-09-27 | Wos Alan | Wasilewski Damian | 3-0
 2026-09-27 | Wos Alan | Wasilewski Damian | 3-0
 2026-10-17 | Wos Alan | Wasilewski Damian | 3-0
+# pair | Wasilewski Damian | Wrobel Dariusz | 2026-12-19T11:11Z
+2025-07-12 | Wasilewski Damian | Wrobel Dariusz | 3-1
+2025-08-02 | Wrobel Dariusz | Wasilewski Damian | 3-2
+2025-08-30 | Wasilewski Damian | Wrobel Dariusz | 3-1
+2025-10-25 | Wrobel Dariusz | Wasilewski Damian | 3-1
+2025-10-29 | Wasilewski Damian | Wrobel Dariusz | 3-2
+2025-10-29 | Wrobel Dariusz | Wasilewski Damian | 3-1
+2026-01-31 | Wasilewski Damian | Wrobel Dariusz | 3-1
+2026-01-31 | Wrobel Dariusz | Wasilewski Damian | 3-1
+2026-02-28 | Wasilewski Damian | Wrobel Dariusz | 3-2
+2026-12-18 | Wrobel Dariusz | Wasilewski Damian | 3-0
 # pair | Wederlich Damian | Witkowski Antoni | 2026-10-09T19:57Z
 2022-12-13 | Witkowski Antoni | Wederlich Damian | 3-0
 2022-12-14 | Witkowski Antoni | Wederlich Damian | 3-0
@@ -99380,6 +100109,22 @@
 2026-09-19 | Wos Alan | Woskowicz Mateusz | 3-1
 2026-09-20 | Wos Alan | Woskowicz Mateusz | 3-2
 2026-10-17 | Wos Alan | Woskowicz Mateusz | 3-0
+# pair | Wos Alan | Zochniak Jakub | 2026-12-19T11:11Z
+2026-02-21 | Wos Alan | Zochniak Jakub | 3-2
+2026-02-27 | Wos Alan | Zochniak Jakub | 3-1
+2026-02-27 | Zochniak Jakub | Wos Alan | 3-2
+2026-05-09 | Zochniak Jakub | Wos Alan | 3-1
+2026-05-23 | Wos Alan | Zochniak Jakub | 3-1
+2026-06-28 | Zochniak Jakub | Wos Alan | 3-1
+2026-06-29 | Zochniak Jakub | Wos Alan | 3-2
+2026-07-10 | Zochniak Jakub | Wos Alan | 3-2
+2026-07-26 | Wos Alan | Zochniak Jakub | 3-2
+2026-08-21 | Zochniak Jakub | Wos Alan | 3-0
+2026-08-22 | Wos Alan | Zochniak Jakub | 3-2
+2026-08-23 | Zochniak Jakub | Wos Alan | 3-1
+2026-08-30 | Zochniak Jakub | Wos Alan | 3-1
+2026-12-18 | Zochniak Jakub | Wos Alan | 3-1
+2026-12-18 | Zochniak Jakub | Wos Alan | 3-1
 # pair | Woskowicz Mateusz | Zochniak Jakub | 2026-10-17T05:08Z
 2025-09-14 | Woskowicz Mateusz | Zochniak Jakub | 3-2
 2026-10-16 | Zochniak Jakub | Woskowicz Mateusz | 3-1

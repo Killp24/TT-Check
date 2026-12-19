@@ -1,33 +1,34 @@
 """Save full head-to-head lists from the official tt-series page.
 
-Player profiles only keep the last 30 matches, so older meetings never land in
-official.txt. The head-to-head page still has them. The win chance reads the
-full career series in this file. It does not use a recent slice of it.
+Player profiles only keep the last ~100 matches, so older meetings never land in
+official.txt. The ranking head-to-head view still has them. The win chance reads
+the full career series in this file. It does not use a recent slice of it.
+
+Pairs are fetched from /ranking-test/?ttes_player=ID&ttes_h2h=OPP_ID.
 """
 import html
+import os
 import re
 import sys
 import time
-import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 
-BASE = "https://www.tt-series.com/h2h/"
+BASE = "https://www.tt-series.com/"
+RANK = BASE + "ranking-test/"
 UA = {"User-Agent": "Mozilla/5.0 (TT-Check data updater)"}
 
 
-def _request(data=None, tries=3):
-    # A shared opener deadlocks when several pairs are read at once.
-    body = data.encode() if isinstance(data, str) else data
+def _get(url, tries=3):
     for i in range(tries):
         try:
-            req = urllib.request.Request(BASE, data=body, headers=UA)
-            with urllib.request.build_opener().open(req, timeout=30) as res:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.build_opener().open(req, timeout=45) as res:
                 return res.read().decode("utf-8", "replace")
         except Exception as e:
             if i == tries - 1:
-                print("FAILED h2h", e, flush=True)
+                print("FAILED h2h", url, e, flush=True)
                 return ""
             time.sleep(2 + i)
 
@@ -38,53 +39,69 @@ def _cells(tr):
     return [re.sub(r"\s+", " ", c).strip() for c in cells]
 
 
-def page_setup(page):
-    nonce = re.search(r'name="two_players_nonce" value="([^"]+)"', page)
-    names = re.findall(r'<option value="([^"]+)">', page)
-    return (nonce.group(1) if nonce else ""), set(html.unescape(n) for n in names if n)
+def load_player_ids(ratings_path="ratings.txt", page=None):
+    """Map canonical name -> site player id."""
+    ids = {}
+    try:
+        for line in open(ratings_path, encoding="utf-8"):
+            if line.startswith("#"):
+                continue
+            p = line.rstrip("\n").split("\t")
+            if len(p) >= 4 and p[3].isdigit():
+                ids[p[1]] = p[3]
+    except FileNotFoundError:
+        pass
+    if ids:
+        return ids
+    # Fresh ranking page when ratings.txt has no ids yet.
+    page = page if page is not None else _get(RANK)
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page or "", flags=re.S | re.I):
+        link = re.search(r'href="[^"]*\?ttes_player=(\d+)"[^>]*>([^<]+)<', tr)
+        if link:
+            ids[html.unescape(link.group(2)).strip()] = link.group(1)
+    return ids
 
 
-def parse_h2h_html(page, p1, p2):
-    """Rows of (date, winner, loser, score), or None when the page is not that pair."""
-    title = re.search(r"<h3>\s*Matches between (.*?) and (.*?):\s*</h3>", page, flags=re.S)
-    empty = re.search(r"No matches found between (.*?) and ([^<]+)", page, flags=re.S)
-    if title:
-        a = html.unescape(re.sub(r"<[^>]+>", "", title.group(1))).strip()
-        b = html.unescape(re.sub(r"<[^>]+>", "", title.group(2))).strip()
-    elif empty:
-        a = html.unescape(re.sub(r"<[^>]+>", "", empty.group(1))).strip()
-        b = html.unescape(re.sub(r"<[^>]+>", "", empty.group(2))).strip()
-    else:
+def parse_h2h_page(page, p1, p2):
+    """Rows of (date, winner, loser, score) from a filtered player history table.
+
+    Scores are from p1's point of view on that page.
+    """
+    if not page:
         return None
-    if a != p1 or b != p2:
-        return None
-    if not title:
-        return []
-    chunk = page.split("Matches between", 1)[1]
+    # Confirm the filter is for this opponent when the summary line is present.
+    summary = re.search(
+        r"H2H vs\s+" + re.escape(p2) + r"\s*:\s*(\d+)\s+wins\s*·\s*(\d+)\s+losses",
+        page, flags=re.I)
+    chunk = re.search(r'<table class="ttes-ranking__history">(.*?)</table>', page, flags=re.S | re.I)
+    if not chunk:
+        return [] if summary else None
     rows = []
-    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", chunk, flags=re.S | re.I):
-        c = _cells(tr)
-        if len(c) < 5 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[3]):
+    for c in (_cells(tr) for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", chunk.group(1), flags=re.S | re.I)):
+        if len(c) < 3 or not re.match(r"\d{4}-\d{2}-\d{2}", c[0]):
             continue
-        if not re.fullmatch(r"\d+:\d+", c[1]) or c[4] not in (c[0], c[2]):
+        if re.sub(r"\s+", " ", c[1]).strip() != p2:
             continue
-        left, right = (int(x) for x in c[1].split(":"))
-        winner, loser = c[4], (c[2] if c[4] == c[0] else c[0])
-        rows.append((c[3], winner, loser, f"{max(left, right)}-{min(left, right)}"))
+        m = re.match(r"(\d)[:\-/](\d)", re.sub(r"\s", "", c[2] or ""))
+        if not m:
+            continue
+        a, b = int(m.group(1)), int(m.group(2))
+        if a == b or 3 not in (a, b):
+            continue
+        winner, loser = (p1, p2) if a > b else (p2, p1)
+        rows.append((c[0][:10], winner, loser, f"{max(a, b)}-{min(a, b)}"))
+    if summary is None and not rows:
+        return None
     return rows
 
 
-def fetch_pair(p1, p2, nonce):
-    body = urllib.parse.urlencode({
-        "two_players_nonce": nonce,
-        "_wp_http_referer": "/h2h/",
-        "player1_select": p1,
-        "player2_select": p2,
-    })
-    page = _request(body)
-    if not page:
+def fetch_pair(p1, p2, ids):
+    a, b = ids.get(p1), ids.get(p2)
+    if not a or not b:
         return None
-    return parse_h2h_html(page, p1, p2)
+    page = _get(f"{RANK}?ttes_player={a}&ttes_h2h={b}")
+    time.sleep(0.15)
+    return parse_h2h_page(page, p1, p2)
 
 
 def pair_key(a, b):
@@ -141,7 +158,7 @@ def write_h2h(path, fetched, rows):
     keys = sorted(set(fetched) | set(by_pair))
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     out = [
-        "# Head-to-head from tt-series.com/h2h/. The win chance uses the full career series in this file.\n",
+        "# Head-to-head from tt-series.com/ranking-test/ (ttes_h2h). The win chance uses the full career series in this file.\n",
         f"# updated {now}\n",
     ]
     for key in keys:
@@ -152,16 +169,14 @@ def write_h2h(path, fetched, rows):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         f.writelines(out)
-    import os
     os.replace(tmp, path)
 
 
 def refresh_h2h(schedule_path="schedule.txt", h2h_path="h2h.txt", limit=60, max_age_hours=18, workers=4):
     """Refresh up to `limit` scheduled pairs older than `max_age_hours`. Returns how many were fetched."""
-    page = _request()
-    nonce, names = page_setup(page)
-    if not nonce:
-        print("Head-to-head: no form token, left the saved file alone.")
+    ids = load_player_ids()
+    if not ids:
+        print("Head-to-head: no player ids, left the saved file alone.")
         return 0
     fetched, rows = load_h2h(h2h_path)
     now = datetime.now(timezone.utc)
@@ -186,9 +201,8 @@ def refresh_h2h(schedule_path="schedule.txt", h2h_path="h2h.txt", limit=60, max_
 
     def one(key):
         a, b = key
-        if a not in names or b not in names:
-            return key, []
-        got = fetch_pair(a, b, nonce)
+        # Fetch with the first name as the page player so scores are from that side.
+        got = fetch_pair(a, b, ids)
         return key, got
 
     done = 0

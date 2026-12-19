@@ -2,9 +2,15 @@ name: Fast update (schedule)
 
 on:
   schedule:
-    # Every 30 minutes, off the top of the hour so a busy :00 slot is not the only chance.
+    # Backup only. GitHub has been dropping most scheduled runs, so
+    # keep-updating.yml starts the next collection after this one finishes.
     - cron: "8,38 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/fast-update.yml"
+      - "fast_update.py"
 
 permissions:
   contents: write
